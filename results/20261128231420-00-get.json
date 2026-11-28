@@ -1,0 +1,54 @@
+{
+  "file": "20261128231420-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-28T23:14:38+00:00",
+  "response": [
+    {
+      "id": 386378,
+      "date": "2026-11-28T23:59:06",
+      "status": "publish",
+      "link": "https://zonawrestling.net/commenta-survivor-series-wargames-2026-live/",
+      "title": {
+        "rendered": "Commenta Survivor Series WarGames 2026 Live!"
+      }
+    },
+    {
+      "id": 386375,
+      "date": "2026-11-28T23:54:47",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-survivor-series-wargames-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Survivor Series WarGames 2026"
+      }
+    },
+    {
+      "id": 386356,
+      "date": "2026-11-28T11:08:40",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-cm-punk-cody-rhodes-e-seth-rollins-le-tensioni-nel-team-usa-esplodono-a-smackdown/",
+      "title": {
+        "rendered": "WWE: CM Punk, Cody Rhodes e Seth Rollins, le tensioni nel Team USA esplodono a SmackDown"
+      }
+    },
+    {
+      "id": 386353,
+      "date": "2026-11-28T10:39:21",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-alexa-bliss-e-tatum-paxley-conquistano-nuovamente-i-womens-tag-team-titles/",
+      "title": {
+        "rendered": "WWE: Alexa Bliss e Tatum Paxley conquistano nuovamente i Women’s Tag Team Titles"
+      }
+    },
+    {
+      "id": 386347,
+      "date": "2026-11-28T10:11:12",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-si-ferma-la-corsa-di-blake-monroe-chelsea-green-le-infligge-la-prima-sconfitta-nel-main-roster/",
+      "title": {
+        "rendered": "WWE: Si ferma la corsa di Blake Monroe, Chelsea Green le infligge la prima sconfitta nel main roster"
+      }
+    }
+  ]
+}
