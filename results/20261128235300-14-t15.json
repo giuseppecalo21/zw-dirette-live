@@ -1,0 +1,44 @@
+{
+  "file": "20261128235300-14-t15.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-28T23:53:28+00:00",
+  "response": [
+    {
+      "date": "2026-11-28T23:54:47",
+      "link": "https://zonawrestling.net/risultati-wwe-survivor-series-wargames-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Survivor Series WarGames 2026"
+      }
+    },
+    {
+      "date": "2026-11-28T23:42:04",
+      "link": "https://zonawrestling.net/triple-h-ricorda-bronson-reed-abbiamo-perso-un-pezzo-della-nostra-famiglia/",
+      "title": {
+        "rendered": "Triple H ricorda Bronson Reed: &#8220;Abbiamo perso un pezzo della nostra famiglia&#8221;"
+      }
+    },
+    {
+      "date": "2026-11-28T19:42:49",
+      "link": "https://zonawrestling.net/wwe-triple-h-riunisce-wrestler-e-staff-dopo-la-morte-di-bronson-reed-per-smentire-voci/",
+      "title": {
+        "rendered": "WWE: Triple H riunisce wrestler e staff dopo la morte di Bronson Reed per smentire voci"
+      }
+    },
+    {
+      "date": "2026-11-28T19:03:35",
+      "link": "https://zonawrestling.net/la-vedova-di-pac-per-bronson-reed-il-mio-cuore-e-con-sua-moglie/",
+      "title": {
+        "rendered": "La vedova di PAC per Bronson Reed: &#8220;Il mio cuore è con sua moglie&#8221;"
+      }
+    },
+    {
+      "date": "2026-11-28T18:54:33",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-28-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 28.11.2026"
+      }
+    }
+  ]
+}

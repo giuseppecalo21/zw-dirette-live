@@ -1,0 +1,59 @@
+{
+  "file": "20261128235300-01-t2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-28T23:53:14+00:00",
+  "response": [
+    {
+      "id": 17450,
+      "count": 1,
+      "name": "#iMPACT"
+    },
+    {
+      "id": 16080,
+      "count": 349,
+      "name": "#TNAiMPACT"
+    },
+    {
+      "id": 17872,
+      "count": 0,
+      "name": "#TNAiMPACTCross The Line"
+    },
+    {
+      "id": 18528,
+      "count": 1,
+      "name": "#TNAiMPACTl"
+    },
+    {
+      "id": 7530,
+      "count": 8,
+      "name": "Analisi Impact"
+    },
+    {
+      "id": 7617,
+      "count": 11,
+      "name": "Analisi Impact Wrestling"
+    },
+    {
+      "id": 7570,
+      "count": 3,
+      "name": "Analisti Impact Wrestling"
+    },
+    {
+      "id": 6714,
+      "count": 28,
+      "name": "Ascolti Impact"
+    },
+    {
+      "id": 10187,
+      "count": 2,
+      "name": "AWE and Impact Wrestling"
+    },
+    {
+      "id": 12940,
+      "count": 130,
+      "name": "Before The Impact"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "file": "20261128235300-03-t4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-28T23:53:16+00:00",
+  "response": [
+    {
+      "id": 7021,
+      "count": 224,
+      "name": "moose"
+    },
+    {
+      "id": 8500,
+      "count": 1,
+      "name": "moose nation"
+    },
+    {
+      "id": 5581,
+      "count": 1,
+      "name": "WWE Jay Lethal Gunner Moose Adam Cole ROH"
+    }
+  ]
+}
