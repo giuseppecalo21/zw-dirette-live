@@ -81,6 +81,24 @@
       "fonte": {
         "tipo": "wrestleview"
       }
+    },
+    "survivorseries": {
+      "nome": "WWE Survivor Series WarGames 2026",
+      "titolo_articolo": "RISULTATI: WWE Survivor Series WarGames 2026",
+      "federazione": "WWE",
+      "categoria_fed": 53,
+      "logo_media_id": 0,
+      "giorno_us": "sabato 28.11.2026 (PLE)",
+      "inizio_italia": "00:00",
+      "durata_ore": 4,
+      "evento_speciale": true,
+      "parole": [
+        "survivor series"
+      ],
+      "fonte": {
+        "tipo": "wrestleview"
+      },
+      "_nota": "Diretta dentro l'articolo risultati 386375, già creato e attivato da Giuseppe: non creare articoli."
     }
   }
 }
