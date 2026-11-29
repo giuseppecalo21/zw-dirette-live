@@ -1,0 +1,49 @@
+{
+  "file": "20261129175314-28-t29.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:53:55+00:00",
+  "response": [
+    {
+      "id": 386363,
+      "date": "2026-11-28T18:54:33",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-28-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 28.11.2026"
+      }
+    },
+    {
+      "id": 386384,
+      "date": "2026-11-28T04:57:00",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-athens-27-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event Athens 27.11.2026"
+      }
+    },
+    {
+      "id": 386310,
+      "date": "2026-11-27T18:54:52",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-27-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 27.11.2026"
+      }
+    },
+    {
+      "id": 386303,
+      "date": "2026-11-27T15:43:04",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-27-29-novembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Survivor Series WarGames, World Tag League, Goddesses of STARDOM e tanto altro"
+      }
+    },
+    {
+      "id": 386278,
+      "date": "2026-11-27T08:23:53",
+      "link": "https://zonawrestling.net/collision-26-11-2026-la-risposta-e-no/",
+      "title": {
+        "rendered": "Collision 26.11.2026 La risposta è no"
+      }
+    }
+  ]
+}

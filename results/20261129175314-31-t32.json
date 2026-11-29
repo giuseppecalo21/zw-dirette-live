@@ -1,0 +1,49 @@
+{
+  "file": "20261129175314-31-t32.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:54:03+00:00",
+  "response": [
+    {
+      "id": 385938,
+      "date": "2026-11-21T19:14:21",
+      "link": "https://zonawrestling.net/risultati-roh-fortnite-to-final-battle-20-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH Fortnight to Final Battle 20.11.2026"
+      }
+    },
+    {
+      "id": 378922,
+      "date": "2026-08-13T10:38:20",
+      "link": "https://zonawrestling.net/aew-kris-statlander-e-hikaru-shida-sfidano-maya-world-per-il-tbs-championship/",
+      "title": {
+        "rendered": "AEW: Kris Statlander e Hikaru Shida sfidano Maya World per il TBS Championship"
+      }
+    },
+    {
+      "id": 376970,
+      "date": "2026-07-12T07:52:50",
+      "link": "https://zonawrestling.net/aew-buona-la-prima-per-hikaru-shida-campionessa-ma-a-fine-match-serve-qualcuno-per-fermarla/",
+      "title": {
+        "rendered": "AEW: Buona la prima per Hikaru Shida campionessa, ma a fine match serve qualcuno per fermarla"
+      }
+    },
+    {
+      "id": 376491,
+      "date": "2026-07-04T09:21:40",
+      "link": "https://zonawrestling.net/dynamite-01-07-2026/",
+      "title": {
+        "rendered": "Dynamite 01.07.2026 Guns Up"
+      }
+    },
+    {
+      "id": 376387,
+      "date": "2026-07-02T10:02:03",
+      "link": "https://zonawrestling.net/aew-hikaru-shida-trionfa-nel-survival-of-the-fittest-e-conquista-il-tbs-championship/",
+      "title": {
+        "rendered": "AEW: Hikaru Shida trionfa nel Survival of the Fittest e conquista il TBS Championship"
+      }
+    }
+  ]
+}

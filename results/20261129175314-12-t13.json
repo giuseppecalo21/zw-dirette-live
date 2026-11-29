@@ -1,0 +1,29 @@
+{
+  "file": "20261129175314-12-t13.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:53:31+00:00",
+  "response": [
+    {
+      "id": 3025,
+      "count": 1,
+      "name": "GREAT SANADA"
+    },
+    {
+      "id": 1313,
+      "count": 43,
+      "name": "Sanada"
+    },
+    {
+      "id": 698,
+      "count": 15,
+      "name": "SEIYA SANADA"
+    },
+    {
+      "id": 5176,
+      "count": 1,
+      "name": "WRESTLE-1 SEIYA SANADA"
+    }
+  ]
+}

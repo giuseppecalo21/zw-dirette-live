@@ -1,0 +1,14 @@
+{
+  "file": "20261129175314-20-t21.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:53:38+00:00",
+  "response": [
+    {
+      "id": 14910,
+      "count": 55,
+      "name": "Mina Shirakawa"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "20261129175314-22-t23.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:53:39+00:00",
+  "response": [
+    {
+      "id": 19012,
+      "count": 1,
+      "name": "Brady Booker"
+    }
+  ]
+}

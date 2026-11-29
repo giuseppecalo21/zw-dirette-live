@@ -1,0 +1,49 @@
+{
+  "file": "20261129175314-26-t27.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:53:49+00:00",
+  "response": [
+    {
+      "id": 380768,
+      "date": "2026-09-14T07:22:25",
+      "link": "https://zonawrestling.net/risultati-aaa-triplemania-34-night-2-a-citta-del-messico-tre-cinture-cambiano-padrone/",
+      "title": {
+        "rendered": "RISULTATI: AAA TripleMania 34 Night 2 &#8211; A Città del Messico tre cinture cambiano padrone"
+      }
+    },
+    {
+      "id": 380660,
+      "date": "2026-09-11T16:12:32",
+      "link": "https://zonawrestling.net/aaa-triplemania-34-la-card-della-prima-notte-rey-mysterio-sfida-omos-in-palio-anche-il-futuro-di-the-nigerian-giant/",
+      "title": {
+        "rendered": "AAA: TripleMania 34, la card della prima notte: Rey Mysterio sfida Omos, in palio anche il futuro di The Nigerian Giant"
+      }
+    },
+    {
+      "id": 377824,
+      "date": "2026-07-26T14:17:09",
+      "link": "https://zonawrestling.net/wwe-dopo-la-sconfitta-in-aaa-lola-vice-sembra-pronta-per-il-grande-salto-nel-main-roster/",
+      "title": {
+        "rendered": "WWE: Dopo la sconfitta in AAA, Lola Vice sembra pronta per il grande salto nel main roster"
+      }
+    },
+    {
+      "id": 377804,
+      "date": "2026-07-26T09:47:01",
+      "link": "https://zonawrestling.net/aaa-nuovi-campioni-in-aaa-la-hiedra-e-laredo-kid-detronizzano-lola-vice-e-mr-iguana/",
+      "title": {
+        "rendered": "AAA: Nuovi campioni in AAA, La Hiedra e Laredo Kid detronizzano Lola Vice e Mr. Iguana"
+      }
+    },
+    {
+      "id": 376974,
+      "date": "2026-07-12T08:26:53",
+      "link": "https://zonawrestling.net/aaa-dominik-mysterio-salva-el-grande-americano-dai-perros-del-mal-ma-il-motivo-non-ha-niente-di-nobile/",
+      "title": {
+        "rendered": "AAA: Dominik Mysterio salva El Grande Americano dai Perros del Mal, ma il motivo non ha niente di nobile"
+      }
+    }
+  ]
+}

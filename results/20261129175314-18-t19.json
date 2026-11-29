@@ -1,0 +1,14 @@
+{
+  "file": "20261129175314-18-t19.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:53:36+00:00",
+  "response": [
+    {
+      "id": 355,
+      "count": 52,
+      "name": "AR FOX"
+    }
+  ]
+}

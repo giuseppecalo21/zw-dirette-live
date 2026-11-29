@@ -1,0 +1,49 @@
+{
+  "file": "20261129175314-32-t33.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:54:06+00:00",
+  "response": [
+    {
+      "id": 385938,
+      "date": "2026-11-21T19:14:21",
+      "link": "https://zonawrestling.net/risultati-roh-fortnite-to-final-battle-20-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH Fortnight to Final Battle 20.11.2026"
+      }
+    },
+    {
+      "id": 385203,
+      "date": "2026-11-08T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-07-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 07.11.2026"
+      }
+    },
+    {
+      "id": 384845,
+      "date": "2026-11-06T09:10:13",
+      "link": "https://zonawrestling.net/wwe-stephanie-vaquer-torna-sul-ring-dopo-i-problemi-di-salute-ma-resta-incerto-il-rientro-a-raw/",
+      "title": {
+        "rendered": "WWE: Stephanie Vaquer torna sul ring dopo i problemi di salute, ma resta incerto il rientro a Raw"
+      }
+    },
+    {
+      "id": 384165,
+      "date": "2026-10-28T15:00:00",
+      "link": "https://zonawrestling.net/wwe-aggiornamenti-su-stephanie-vaquer-rimossa-allultimo-dal-suo-match-nella-scorsa-edizione-di-raw/",
+      "title": {
+        "rendered": "WWE: Aggiornamenti su Stephanie Vaquer, rimossa all&#8217;ultimo dal suo match nella scorsa edizione di RAW"
+      }
+    },
+    {
+      "id": 381903,
+      "date": "2026-10-02T09:16:42",
+      "link": "https://zonawrestling.net/risultati-roh-tv-01-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH TV 01.10.2026"
+      }
+    }
+  ]
+}

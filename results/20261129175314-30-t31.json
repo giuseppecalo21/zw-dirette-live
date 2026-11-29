@@ -1,0 +1,49 @@
+{
+  "file": "20261129175314-30-t31.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:54:01+00:00",
+  "response": [
+    {
+      "id": 385123,
+      "date": "2026-11-09T01:26:30",
+      "link": "https://zonawrestling.net/collision-07-11-2026-in-crociera-con-chris-jericho/",
+      "title": {
+        "rendered": "Collision 07.11.2026 In crociera con Chris Jericho"
+      }
+    },
+    {
+      "id": 385040,
+      "date": "2026-11-08T07:18:16",
+      "link": "https://zonawrestling.net/risultati-aew-collision-07-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Collision Rock &#038; Wrestling Rager 07.11.2026"
+      }
+    },
+    {
+      "id": 382488,
+      "date": "2026-10-08T10:46:08",
+      "link": "https://zonawrestling.net/road-dogg-torna-sul-ring-dopo-oltre-11-anni-il-sorprendente-annuncio/",
+      "title": {
+        "rendered": "Road Dogg torna sul ring dopo oltre 11 anni, il sorprendente annuncio"
+      }
+    },
+    {
+      "id": 381893,
+      "date": "2026-10-02T07:08:42",
+      "link": "https://zonawrestling.net/video-ex-wrestler-wwe-si-taglia-il-pollice-con-un-machete-durante-un-reality/",
+      "title": {
+        "rendered": "VIDEO: Ex wrestler WWE si taglia il pollice con un machete durante un reality"
+      }
+    },
+    {
+      "id": 345613,
+      "date": "2025-02-27T08:06:39",
+      "link": "https://zonawrestling.net/nxt-25-02-2025-nxtna/",
+      "title": {
+        "rendered": "NXT 25.02.2025 NXTNA"
+      }
+    }
+  ]
+}

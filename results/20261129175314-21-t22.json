@@ -1,0 +1,14 @@
+{
+  "file": "20261129175314-21-t22.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:53:38+00:00",
+  "response": [
+    {
+      "id": 17495,
+      "count": 12,
+      "name": "Zayda Steel"
+    }
+  ]
+}

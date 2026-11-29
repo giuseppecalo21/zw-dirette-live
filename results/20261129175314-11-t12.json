@@ -1,0 +1,19 @@
+{
+  "file": "20261129175314-11-t12.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:53:31+00:00",
+  "response": [
+    {
+      "id": 13073,
+      "count": 63,
+      "name": "THE UNITED EMPIRE"
+    },
+    {
+      "id": 14612,
+      "count": 20,
+      "name": "united empire"
+    }
+  ]
+}
