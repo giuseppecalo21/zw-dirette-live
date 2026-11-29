@@ -1,0 +1,30 @@
+{
+  "file": "20261129175425-01-t52.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:54:34+00:00",
+  "response": [
+    {
+      "date": "2026-11-28T12:55:55",
+      "link": "https://zonawrestling.net/risultati-cmll-leyenda-azul-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Leyenda Azul 2026"
+      }
+    },
+    {
+      "date": "2026-11-22T12:54:33",
+      "link": "https://zonawrestling.net/risultati-west-coast-pro-new-texas-pro-marvelous-pro-wrestling-2026/",
+      "title": {
+        "rendered": "RISULTATI: West Coast Pro e New Texas Pro presentano Marvelous Pro Wrestling 2026"
+      }
+    },
+    {
+      "date": "2026-11-21T19:14:21",
+      "link": "https://zonawrestling.net/risultati-roh-fortnite-to-final-battle-20-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH Fortnight to Final Battle 20.11.2026"
+      }
+    }
+  ]
+}
