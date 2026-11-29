@@ -1,0 +1,1 @@
+{"action": "get", "path": "wp/v2/posts?search=AAA%20titoli%20di%20coppia%20misti&per_page=5&_fields=id,title,link,date"}
