@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+            
+        <!-- START email detection/removal script -->
+        <script>
+            !function(){"use strict";function e(e){const t=e.match(/((?=([a-z0-9._!#$%+^&*()[\]<>-]+))@[a-z0-9._-]+\.[a-z0-9._-]+)/gi);return t?t[0]:""}function t(t){return e(a(t.toLowerCase()))}function a(e){return e.replace(/\s/g,"")}async function n(e){const t={sha256Hash:"",sha1Hash:""};if(!("msCrypto"in window)&&"https:"===location.protocol&&"crypto"in window&&"TextEncoder"in window){const a=(new TextEncoder).encode(e),[n,c]=await Promise.all([s("SHA-256",a),s("SHA-1",a)]);t.sha256Hash=n,t.sha1Hash=c}return t}async function s(e,t){const a=await crypto.subtle.digest(e,t);return Array.from(new Uint8Array(a)).map(e=>("00"+e.toString(16)).slice(-2)).join("")}function c(e){let t=!0;return Object.keys(e).forEach(a=>{0===e[a].length&&(t=!1)}),t}function i(e,t,a){e.splice(t,1);const n="?"+e.join("&")+a.hash;history.replaceState(null,"",n)}var o={checkEmail:e,validateEmail:t,trimInput:a,hashEmail:n,hasHashes:c,removeEmailAndReplaceHistory:i,detectEmails:async function(){const e=new URL(window.location.href),a=Array.from(e.searchParams.entries()).map(e=>`=`);let s,o;const r=["adt_eih","sh_kit"];if(a.forEach((e,t)=>{const a=decodeURIComponent(e),[n,c]=a.split("=");if("adt_ei"===n&&(s={value:c,index:t,emsrc:"url"}),r.includes(n)){o={value:c,index:t,emsrc:"sh_kit"===n?"urlhck":"urlh"}}}),s)t(s.value)&&n(s.value).then(e=>{if(c(e)){const t={value:e,created:Date.now()};localStorage.setItem("adt_ei",JSON.stringify(t)),localStorage.setItem("adt_emsrc",s.emsrc)}});else if(o){const e={value:{sha256Hash:o.value,sha1Hash:""},created:Date.now()};localStorage.setItem("adt_ei",JSON.stringify(e)),localStorage.setItem("adt_emsrc",o.emsrc)}s&&i(a,s.index,e),o&&i(a,o.index,e)},cb:"adthrive"};const{detectEmails:r,cb:l}=o;r()}();
+        </script>
+        <!-- END email detection/removal script -->
+        <!-- AdThrive Head Tag Manual -->
+        <script data-no-optimize="1" data-cfasync="false">
+            (function(w, d) {
+                w.adthrive = w.adthrive || {};
+                w.adthrive.cmd = w.
+                    adthrive.cmd || [];
+                w.adthrive.plugin = 'adthrive-ads-manual';
+                w.adthrive.host = 'ads.adthrive.com';var s = d.createElement('script');
+                s.async = true;
+                s.referrerpolicy='no-referrer-when-downgrade';
+                s.src = 'https://' + w.adthrive.host + '/sites/5ebc2d5abf40e50d3c3e8153/ads.min.js?referrer=' + w.encodeURIComponent(w.location.href) + '&cb=' + (Math.floor(Math.random() * 100) + 1);
+                var n = d.getElementsByTagName('script')[0];
+                n.parentNode.insertBefore(s, n);
+            })(window, document);
+        </script>
+        <!-- End of AdThrive Head Tag -->
+        <script async preferred-sources-control="manual" src="https://news.google.com/swg/js/v1/publisher.js"></script>            <link rel="preload" href="/wp-content/themes/unified/css/article.wrestlinginc.min.css?design=3&v=1792688283" as="style"><link rel="preload" href="https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/intro-1795840948.sm.webp" as="image">
+<link class="preloadFont" rel="preload" href="https://www.wrestlinginc.com/font/urw-din-regular.woff2" as="font" crossorigin>
+<link class="preloadFont" rel="preload" href="https://www.wrestlinginc.com/font/urw-din-bold.woff2" as="font" crossorigin>
+<link class="preloadFont" rel="preload" href="https://www.wrestlinginc.com/font/urw-din-condensed-black.woff2" as="font" crossorigin>
+<link rel="preconnect" href="//wrestlinginc.disqus.com" crossorigin>
+
+        <link rel="stylesheet" type="text/css" href="/wp-content/themes/unified/css/article.wrestlinginc.min.css?design=3&v=1792688283" />
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="Content-Security-Policy" content="block-all-mixed-content" />
+        <meta http-equiv="X-UA-Compatible" content="IE=10" />
+        
+        
+                <meta name="robots" content="max-image-preview:large">
+        <meta name="thumbnail" content="https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/l-intro-1795840948.jpg">
+        <title>WWE Survivor Series: WarGames 11/28/26 W/ Live Updates</title>
+        <meta name='description' content="This is Wrestling Inc.’s live blog for WWE Survivor Series: WarGames 2026, with the 2026 Men&apos;s &amp; Women&apos;s WarGames matches &amp; a 5-On-5 Survivor Series Match!" />
+        <meta property="mrf:tags" content="Content Type:Liveblog;Primary Category:WWE News;Category:WWE News;Headline Approver:Olivia Quinlan;Trello Board:News;Pitcher:Olivia Quinlan;Ideation Source:Liveblog;Intent:Liveblog;Important Topic:False" />
+        
+                <meta property="og:site_name" content="Wrestling Inc." />
+        <meta property="og:title" content="WWE Survivor Series: WarGames 11/28/26 W/ Live Updates - Wrestling Inc.">
+        <meta property="og:image" content="https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/l-intro-1795840948.jpg" />
+        <meta property="og:description" content="This is Wrestling Inc.’s live blog for WWE Survivor Series: WarGames 2026, with the 2026 Men&apos;s &amp; Women&apos;s WarGames matches &amp; a 5-On-5 Survivor Series Match!">
+        <meta property="og:type" content="article">
+        <meta property="og:url" content="https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/">
+                <meta name="twitter:title" content="WWE Survivor Series: WarGames 11/28/26 W/ Live Updates - Wrestling Inc.">
+        <meta name="twitter:description" content="This is Wrestling Inc.’s live blog for WWE Survivor Series: WarGames 2026, with the 2026 Men&apos;s &amp; Women&apos;s WarGames matches &amp; a 5-On-5 Survivor Series Match!">
+        <meta name="twitter:site" content="@wrestlinginc">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:image" content="https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/l-intro-1795840948.jpg">
+            <meta property="article:published_time" content="2026-11-28T20:00:00+00:00" />
+    <meta property="article:modified_time" content="2026-11-29T03:16:50+00:00" />
+    <meta property="article:author" content="Olivia Quinlan" />
+        
+        <link rel="shortcut icon" href="https://www.wrestlinginc.com/img/winc-favicon-448x448.png">
+        <link rel="icon" href="https://www.wrestlinginc.com/img/winc-favicon-448x448.png">
+        <link rel="canonical" href="https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/"/>
+        <link rel="alternate" type="application/rss+xml" title="WWE News - Wrestling Inc." href="https://www.wrestlinginc.com/category/wwe-news/feed/" />
+
+        
+        <script type="application/ld+json">{"@context":"http://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.wrestlinginc.com/category/wwe-news/","name":"WWE News"}}]}},"isAccessibleForFree":true,"headline":"WWE Survivor Series: WarGames 11/28/26 W/ Live Updates","image":{"@type":"ImageObject","url":"https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/l-intro-1795840948.jpg","height":898,"width":1600},"datePublished":"2026-11-28T20:00:00+00:00","dateModified":"2026-11-29T03:16:50+00:00","author":[{"@type":"Person","name":"Olivia Quinlan","description":"Joining the Wrestling Inc. team in 2022, Olivia has honed her craft as a writer and grasped the ins and outs of doing live coverage for weekly professional wrestling shows.","url":"https://www.wrestlinginc.com/author/oliviaquinlan/","knowsAbout":["AEW","Canadian Wrestling","Women's Wrestling"],"alumniOf":{"@type":"Organization","name":"Brock University"},"sameAs":["https://www.linkedin.com/in/olivia-quinlan-47a1a927a"]},{"@type":"Person","name":"Nick Miller","description":"Nick has written for Wrestling Inc. since September 2022, utilizing his experience as a lifelong wrestling fan to provide accurate coverage for stories big and small.","url":"https://www.wrestlinginc.com/author/nicholasmiller/","knowsAbout":["AEW","WWE","American Independent Wrestling"],"alumniOf":{"@type":"Organization","name":"Oakland University"},"sameAs":["https://www.linkedin.com/in/n-miller"]}],"publisher":{"@type":"Organization","address":{"@type":"PostalAddress","streetAddress":"11787 Lantern Road #201","addressLocality":"Fishers","addressRegion":"IN","postalCode":"46038","addressCountry":"US"},"contactPoint":{"@type":"ContactPoint","telephone":"(908) 514-8038","contactType":"customer support","email":"staff@wrestlinginc.com"},"publishingPrinciples":"https://www.wrestlinginc.com/policies/","@id":"https://www.wrestlinginc.com/","name":"Wrestling Inc.","url":"https://www.wrestlinginc.com/","logo":{"@type":"ImageObject","url":"https://www.wrestlinginc.com/img/winc-share-image-1280x720.png","caption":"Wrestling Inc. Logo"},"description":"The latest WWE, AEW, NJPW real-time results, news, exclusive interviews, live coverage, and more - since 1997.","sameAs":["https://www.facebook.com/WrestlingINC","https://x.com/wrestlinginc","https://subscribe.wrestlinginc.com/newsletter","https://www.youtube.com/@WrestlingINC","https://flipboard.com/@wrestleinc","https://profile.google.com/@wrestlinginc"]},"description":"This is Wrestling Inc.’s live blog for WWE Survivor Series: WarGames 2026, with the 2026 Men's & Women's WarGames matches & a 5-On-5 Survivor Series Match!"}</script>
+<script type="application/ld+json">{"@context":"http://schema.org","@type":"LiveBlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.wrestlinginc.com/category/wwe-news/","name":"WWE News"}}]}},"isAccessibleForFree":true,"headline":"WWE Survivor Series: WarGames 11/28/26 W/ Live Updates","image":{"@type":"ImageObject","url":"https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/l-intro-1795840948.jpg","height":898,"width":1600},"datePublished":"2026-11-28T20:00:00+00:00","dateModified":"2026-11-29T03:16:50+00:00","author":[{"@type":"Person","name":"Olivia Quinlan","description":"Joining the Wrestling Inc. team in 2022, Olivia has honed her craft as a writer and grasped the ins and outs of doing live coverage for weekly professional wrestling shows.","url":"https://www.wrestlinginc.com/author/oliviaquinlan/","knowsAbout":["AEW","Canadian Wrestling","Women's Wrestling"],"alumniOf":{"@type":"Organization","name":"Brock University"},"sameAs":["https://www.linkedin.com/in/olivia-quinlan-47a1a927a"]},{"@type":"Person","name":"Nick Miller","description":"Nick has written for Wrestling Inc. since September 2022, utilizing his experience as a lifelong wrestling fan to provide accurate coverage for stories big and small.","url":"https://www.wrestlinginc.com/author/nicholasmiller/","knowsAbout":["AEW","WWE","American Independent Wrestling"],"alumniOf":{"@type":"Organization","name":"Oakland University"},"sameAs":["https://www.linkedin.com/in/n-miller"]}],"publisher":{"@type":"Organization","address":{"@type":"PostalAddress","streetAddress":"11787 Lantern Road #201","addressLocality":"Fishers","addressRegion":"IN","postalCode":"46038","addressCountry":"US"},"contactPoint":{"@type":"ContactPoint","telephone":"(908) 514-8038","contactType":"customer support","email":"staff@wrestlinginc.com"},"publishingPrinciples":"https://www.wrestlinginc.com/policies/","@id":"https://www.wrestlinginc.com/","name":"Wrestling Inc.","url":"https://www.wrestlinginc.com/","logo":{"@type":"ImageObject","url":"https://www.wrestlinginc.com/img/winc-share-image-1280x720.png","caption":"Wrestling Inc. Logo"},"description":"The latest WWE, AEW, NJPW real-time results, news, exclusive interviews, live coverage, and more - since 1997.","sameAs":["https://www.facebook.com/WrestlingINC","https://x.com/wrestlinginc","https://subscribe.wrestlinginc.com/newsletter","https://www.youtube.com/@WrestlingINC","https://flipboard.com/@wrestleinc","https://profile.google.com/@wrestlinginc"]},"description":"This is Wrestling Inc.’s live blog for WWE Survivor Series: WarGames 2026, with the 2026 Men's & Women's WarGames matches & a 5-On-5 Survivor Series Match!","coverageStartTime":"2026-11-28T22:30:00+00:00","articleBody":"Welcome to Wrestling Inc.'s live coverage for WWE Survivor Series: WarGames on November 28, 2026, coming to you live from Daikin Park in Houston, Texas! The main show begins at 6 PM ET and can be streamed on ESPN Unlimited in the US and Netflix internationally.\nThe 2026 Men's WarGames Match will see The Bloodline's Jacob Fatu, Jey Uso, Jimmy Uso, Solo Sikoa, and World Heavyweight Champion Roman Reigns join forces with one another to take on Royce Keys, Lucien Price, Bronco Nima, Carmelo Hayes, and Cruz Montana of The 946 (who will have the advantage after winning a WarGames Advantage Tag Team Match on the November 16 episode of &quot;WWE Raw&quot;). Tensions between the two stables have boiled over the course of the past several weeks, with them getting into an explosive brawl with one another in the closing moments of this past Monday's episodes of &quot;Raw&quot;.\nBayley, Stephanie Vaquer, Charlotte Flair, and brand new WWE Women's Tag Team Champions Tatum Paxley and Alexa Bliss will be squaring off against Fatal Influence's Lainey Reid, Fallon Henley, and Women's United States Champion Jacy Jayne, Michin, and Jade Cargill in the 2026 Women's WarGames Match. Cargill defeated Flair in a WarGames Advantage Match on the November 20 episode of &quot;WWE SmackDown&quot; to win the advantage for her team amidst the plethora of issues between the two women, with their respective allies Michin, B-Fab, Bliss, and Paxley becoming involved.\nTeam USA's CM Punk, Seth Rollins, Je'Von Evans, LA Knight, and captain Cody Rhodes will be colliding with Team Mexico's Dragon Lee, AAA Mega Champion El Grande Americano, AAA Cruiserweight Champion Rey Fenix, 2026 Men's Money In The Bank briefcase holder Penta, and Team Captain/AAA General Manager Rey Mysterio. While United States Champion Trick Williams was originally supposed to be the fifth member of Team USA, an attack at the hands of Damian Priest on November 20 took him out of commission. Rhodes placed a call that same night, which was later revealed to be to Rollins when Rollins made his return this past Monday much to the anger of his longtime rival Punk.\nLiv Morgan of Judgment Day will be putting her Women's World Championship on the line as she defends against Becky Lynch. While Lynch previously challenged Morgan for the Women's World Championship on the October 26 episode of &quot;Raw&quot;, the match ultimately ended with Morgan retaining via disqualification when her stablemates Roxanne Perez and Raquel Rodriguez became involved.\nAdditionally, John Cena will be featured on tonight's Premium Live Event ahead of The John Cena Classic on December 14. The Rock will also be on tonight's Premium Live Event as he celebrates 30 years in the professional wrestling business.\n","liveBlogUpdate":[{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5488","articleBody":"In the words of one William Regal, WARGAAAAAAAAMES! It’s that time of year again, so welcome to Wrestling Inc.’s live blog for Survivor Series: WarGames 2026. ","datePublished":"2026-11-28T22:30:38+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5489","articleBody":"Here are my predictions for what we will see go down on tonight’s show:\r\nThe 946 will defeat The Bloodline in the Men’s WarGames MatchTeam Flair will defeat Team Cargill in the Women’s WarGames MatchTeam Mexico will defeat Team USA because of the Team USA in-fightingLiv Morgan will retain the Women’s World ChampionshipDuring The Rock’s segment, he will receive the news that he will be the first inductee into the 2027 WWE Hall of Fame\r\nIt’s also worth noting that World Tag Team Champions Penta and Je’Von Evans were both invited to take part in the 2026 John Cena Classic on the Countdown to Survivor Series: WarGames pre-show.\r\nNow that you’ve heard from me, it’s your turn: pop your predictions for tonight’s show down below in the comments section. ","datePublished":"2026-11-28T22:47:20+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5490","articleBody":"Welcome everybody!&nbsp;Thanks for joining us on what is sure to be an emotional night.","datePublished":"2026-11-28T23:00:01+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5491","articleBody":"We are live on the main show! Michael Cole, Wade Barrett, and Corey Graves greet audiences at home as we see the likes of Fatal Influence, Jade Cargill, B-Fab, Michin, Team USA, Team Mexico, The 946, and The Bloodline (without Roman Reigns) arrive at the arena.&nbsp;I'm not sure if I love the idea of bringing back a three man commentary team for this show, but we'll see how it goes.&nbsp;\r\nWe then head over to a video paying homage to the history of Survivor Series narrated by The Undertaker. \r\nBefore the action gets underway, I wanted to include the video that WWE aired on the Countdown to Survivor Series: WarGames pre-show paying tribute to Bronson Reed following the news of his death as I thought it was quite well done:&nbsp;\r\n[embed=https://x.com/WWE/status/2126788490377429179]\r\nCharlotte Flair and Jacy Jayne (who are both sporting Bronson Reed armbands in a beautiful little tribute) then make their way to the ring, revealing themselves as the first two entrants in the 2026 Women's WarGames Match. Remember that Team Cargill has the advantage in this match!","datePublished":"2026-11-28T23:03:57+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5492","articleBody":"After making a faux pas with the AI-narrated tribute they posted to social media last night, it was at least nice to see WWE open up the show with a 10-bell salute to the late Bronson Reed.\r\n[embed=https://x.com/WWE/status/2126815331003871281]","datePublished":"2026-11-28T23:09:06+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5493","articleBody":"With the 5 minute countdown before the next entrant beginning, Flair sends Jayne crashing into two of the top turnbuckles face first. Flair delivers a boot to Jayne and monkey flips her around the ring using her legs, but Jayne sends Flair crashing into the top rope and sends her crashing into the steel between the two rings face first three times. Jayne gloats, but Flair sends her crashing into the steel between the two rings and ascends to the top rope. She lands a dropkick on Jayne to send her crashing into the side of the cage three times. ","datePublished":"2026-11-28T23:17:22+00:00","headline":"Bayley, Stephanie Vaquer, Tatum Paxley, Alexa Bliss, and Charlotte Flair vs. Fatal Influence, Michin, and Jade Cargill in the 2026 Women’s WarGames Match","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5494","articleBody":"Fallon Henley enters the match next for Team Cargill, and she takes a moment to find the weapons she’s looking for on the outside. She gets in the ring when she can’t find them and rains down right hands on Flair, but Flair fires off chops on Henley and Jayne. Jayne delivers a running knee to Flair. \r\nNext up in the match for Team Flair is Tatum Paxley, but Henley prevents her from getting in by holding the door to the cage shut. Jayne takes down Paxley with a boot using the door of the cage, but Paxley ascends up to the top rope and lands a nice looking double senton on Jayne and Henley. ","datePublished":"2026-11-28T23:21:46+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5495","articleBody":"Lainey Reid enters the match next for Team Cargill and delivers a crossbody to Flair off the top rope. She delivers a twisting neckbreaker to Paxley and rocks Flair with a superkick, but Flair and Reid teeter on the top rope and Flair delivers a beautiful Spanish Fly to Reid. Paxley flies off the top rope to keep down Reid, but Jayne and Henley go after the two women. Jayne uses the lid of a trash can to land a running knee on Paxley, and jams her boot into Flair as Henley fires off stomps on Paxley and Reid uses the bottom rope to wears down Paxley. \r\nAlexa Bliss is next in the match for Team Flair, and she sends Henley crashing into the middle turnbuckle face first. She lands a shotgun dropkick on Jayne and fires off right hands and a knee on Reid, then catches Reid with a DDT. Although this has felt a little formulaic so far with the team with the freshest member gaining the upperhand, all six women currently in the ring have been doing a stellar job so far. ","datePublished":"2026-11-28T23:28:55+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5496","articleBody":"Commenter Peekatchu says, \"I liked it better when they would do everyone's entrance and keep them in a shark cage, this feels more like a Rumble.\" I tend to agree -- it was something that helped these matches stand apart and added a little more tension for those who weren't in the match yet.","datePublished":"2026-11-28T23:29:36+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5497","articleBody":"Fatal Influence try to escape the cage, but Paxley, Flair, and Bliss pull them back inside in a great spot as Michin enters at number four for Team Cargill bringing a garbage can full of kendo sticks in with her. Michin grabs one of the kendo sticks to hit Paxley, Bliss, and Flair within their midsections and spines. She uses the kendo stick to land a Russian Leg Sweep on Flair, then hits Paxley with the kendo stick once more and wears her down in the corner. She takes down Flair when Flair goes after her and hands out kendo sticks to her teammates. Jayne, Henley, and Reid hit Paxley and Flair with the kendo sticks, but Bliss fights back when Jayne looks to do the same to her. I know there’s only a certain level fo violence that WWE does, but I will say I am very much appreciating the ladies in this match bringing as much violence into this as they can to make this feel like a brutal match.","datePublished":"2026-11-28T23:31:44+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5498","articleBody":"Bayley is next up in the match for Team Flair, and brings a couple of very shiny garbage cans attached by a chain and a chair into the cage with her. Bayley sends Jayne crashing into the chair face first with a drop toe hold, then grabs one end of the two garbage cans attacked by a chain while Paxley grabs the other. They use the chain to take down Henley and Reid to make for something different and creative before Bayley delivers an elbow drop to Henley and Jayne off the top rope as Paxley holds them in place. \r\nFlair looks to land a handspring back elbow on Jayne, Reid, and Michin but Henley takes them down and Bliss jumps on Henley’s spine. Henley and Michin land a double superplex on Bliss as Flair ascends to the top of the cage…which means you know something cool is about to go down. Flair takes down Michin and Fatal Influence with a moonsault off the top of the cage, but there is no time for celebration as Jade Cargill enters into the match as the final member of her team. ","datePublished":"2026-11-28T23:36:16+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5499","articleBody":"Cargill lands a double Fallaway Slam on Bliss and Paxley, then kips up and basks in her own glory. Flair joins Cargill in the first ring closest to the door, then rains down forearm shots on Cargill. She fires off chops on her and delivers a Fallaway Slam to Cargill, then kips up. Cargill grabs one of the kendo sticks and hits Flair with it repeatedly, but Michin joins in and jams the kendo stick into Flair’s throat. Cargill continues to hit Flair with the kendo stick as Michin goes the same to Paxley, then slides a garbage can on Paxley’s head and continues to hit her with the kendo stick. \r\nStephanie Vaquer is the final entrant into the match. I know that WWE always positions the team who can have entrants in first as the advantage, but I’ve always thought it wasn’t really an advantage because the opposing team will have the freshest person in the entire match. ","datePublished":"2026-11-28T23:39:55+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5500","articleBody":"So it looks like Charlotte Flair is given the honor of the first high-octane moment of the night!\r\n[embed=https://x.com/WWE/status/2126823015958585497]","datePublished":"2026-11-28T23:44:40+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5501","articleBody":"Back to the action though, and Vaquer delivers a running knee to B-Fab using the ring steps when B-Fab tries to interfere. With everyone inside the ring, the bell rings to officially kick off this match and Vaquer lands a boot on the side of Reid’s head as Reid is draped through the middle rope. Vaquer ascends to the top rope and lands a crossbody on Henley using Reid to hang onto for inadvertent assistance. \r\nMichin delivers Eat Defeat to Bayley, but Paxley levels Michin with a flipping kick. Henley takes down Paxley with a Sling blade before Flair spears Reid and Cargill lands a Sidewalk Slam on Flair. Cargill delivers a chokeslam to Vaquer, but Vaquer lands the Devil’s Kiss on Cargill using the steel in between the two rings, but Paxley levels Henley and Reid wedges a chair between the top turnbuckle and the middle turnbuckle. Bayley sends Reid crashing into the chair spine first and pins her, but Reid kicks out and Paxley connects with a Cemetery Drive on Michin. ","datePublished":"2026-11-28T23:45:58+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5502","articleBody":"Flair sets up for a Figure Eight Leg Lock on Cargill, and Vaquer ascends to the top rope. She lands a corkscrew moonsault on Cargill and pins her for the win. I do wish this match got a little more time for these women to continue to show the world what they can do, but that aside, I did enjoy the overall vibes of this match. \r\nWinners: Bayley, Stephanie Vaquer, Tatum Paxley, Alexa Bliss, and Charlotte Flair \r\nCorey Graves also notes that Alexa Bliss’ sustained an injury to her nose when Cargill did the double Fallaway Slam to her and Paxley, which is why Bliss didn’t participate in the latter moments of this match. ","datePublished":"2026-11-28T23:48:58+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5503","articleBody":"We see a member of the Houston Astros in the crowd and the Borreego Family have had seats upgraded. Congratulations to their family!\r\nJohn Cena then makes his way to the ring.","datePublished":"2026-11-28T23:57:17+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5504","articleBody":"Any last-minute guesses on the final John Cena Classic entrants? I have a feeling someone like Logan Paul might interrupt the segment and shoehorn himself in.","datePublished":"2026-11-29T00:01:08+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5505","articleBody":"Cena (who hugs The Rock’s mother in the crowd before getting in the ring) says The John Cena Championship is here as he holds it up. He says the fans know why he’s here and says all the invites to The John Cena Classic have been handed out except for one (which I did not know but now do). He says “the time is now” and introduces the final invitee. ","datePublished":"2026-11-29T00:01:45+00:00","headline":"We Hear From John Cena","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5506","articleBody":"Kevin Owens’ music hits and he makes his way out to reveal himself as the man taking the spot. I will say that Owens is a big enough name for him to be revealed on the Premium Live Event and it makes sense to put him in The John Cena Classic given his history with Cena, but I also don’t understand why WWE didn’t save The John Cena Classic invitee announcements for Penta and Je’Von Evans as well. \r\nCena says invitee #1 Cody Rhodes is the ideal student, then recalls Owens answering his 2015 Open Challenge for the United States Championship. He says that was an example of an opportunity defining an individual in one night, then says Owens opened his eyes being among a group of young talent who forced him to do better. He says Owens has always been a better wrestler than him and says he needs Owens in The John Cena Classic as one of the brave ones to step up and be himself. ","datePublished":"2026-11-29T00:08:52+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5507","articleBody":"Owens tells Cena that what he’s meant to him personally and professionally is more than he can put into words. He recalls his son being a giant Cena fan 10 years ago and recalls Cena writing his son a two page handwritten letter when he first met her. He also recalls Cena answering a FaceTime call for his daughter on career day and says he started his career in WWE. He says he wrestled Cena for months all over the world and learned from him, then says he went back to his hotel room thinking he couldn’t believe this was his life. He says when he got injured last year, the worst part was knowing he couldn’t wrestle Cena one more time before he retired. He says he tried to get cleared before but he couldn’t, then says this is a special moment for them because of where they are. He says he’s said a lot of crappy things about Texas, but Texas has always been very good in his career and rattles off special moments in his career that have taken place in Texas. \r\nOwens thanks Cena and says without him, there would be no Owens. The two men embrace, and Cena raises Owens’ arm. Owens raises Cena’s arm to bring an end to a sweet moment shared between the pair. ","datePublished":"2026-11-29T00:11:21+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5508","articleBody":"We hear music play, but the sound of chains interrupts it and the lights go out. Green lights begin flashing as I begin to piece together this is an advertisement to Avengers: Doomsday, and a real life version of Doctor Doom says everyone is witness to what he can do and that he is doom. \r\nThis has nothing to do with wrestling at all, but how do you guys feel about Doomsday? Are you excited for it and the arrival of Doctor Doom, are you a bit weary of it like I am because Marvel can be a bit inconsistent in the quality of their movies/television shows, or do you just not have any particular feelings about it? Share down below in the comments.","datePublished":"2026-11-29T00:16:31+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5509","articleBody":"Back to the wrestling things, Team Mexico and Team USA then make their way to the ring. Penta has also dedicated the upcoming match to Bronson Reed, which I think is really sweet and something that is absolutely worth the mention here.&nbsp;","datePublished":"2026-11-29T00:16:47+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5510","articleBody":"I know I haven't posted for the last several minutes, but that's because we're STILL on the entrances and just getting to LA Knight's one right now lol.","datePublished":"2026-11-29T00:29:18+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5511","articleBody":"Commenter Spacecataz says, \"So basically, team USA is going to implode, and team Mexico is going to win as a result.\" That definitely is the general consensus among those of us at WINC working tonight, though there is some doubt about Team USA losing, with WWE being WWE and all.","datePublished":"2026-11-29T00:43:05+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5512","articleBody":"Team USA extends their hands to Team Mexico now that everyone has FINALLY gotten into the ring after the ridiculous amount of time the entrances took up on this show. Seth Rollins directs traffic despite (probably) not being the co-captain of Team USA. \r\nJe’Von Evans and Dragon Lee begin the action. The bell rings and the two lock up. They go back and forth with one another, and Lee delivers a dropkick to Evans. Americano tags in, and Lee delivers a drop toe hold to Evans. Americano pins him, but Evans kicks out and exchanges a couple of strikes with Americano. He knocks Americano out of the ring, but Penta tags in and hops into the ring over the top rope to stop Evans from flying out of it where Americano is. ","datePublished":"2026-11-29T00:44:11+00:00","headline":"Team USA vs. Team Mexico in a Traditional 5-On-5 Survivor Series Match","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5513","articleBody":"Penta and Evans go back and forth with one another, but Rey Fenix tags in and Evans uses the top rope to deliver a hurricanrana to Fenix. Fenix delivers a standing moonsault to Evans and pins him, but Evans kicks out as Wade Barrett floats the idea of Evans not wanting to tag out due to a lack of trust in his team. \r\nRey Mysterio tags in and double teams on Evans with Fenix. Rey Mysterio pins Evans, but Punk breaks the fall and Evans tags out to Cody Rhodes. Rey Mysterio delivers a head scissors to Rhodes, then sends him crashing into the ropes and looks to dial it up for a 619. Rhodes pops up to his feet to escape and debates who to tag in, but LA Knight smartly takes control of matters and decides to tag himself in. ","datePublished":"2026-11-29T00:48:37+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5514","articleBody":"Knight levels Fenix with a back elbow, but Punk tags in and delivers a neckbreaker to Fenix. He sends Fenix crashing into the corner spine first, but Rollins calls to be tagged in. Punk instead opts to tag out to Knight as Rollins leans back on the top rope of the other ring waiting for someone to tag in. \r\nKnight lands a pop-up powerslam on Fenix, but Rey Mysterio tags in and sends Knight crashing into the middle rope. He sends an interfering Evans crashing out of the ring, and Lee delivers a hurricanrana to Evans to send him crashing off the ring apron. As a quick aside, Evans really has been the MVP of this match to me so far. Fenix delivers an Adios Amigos to Rollins to send him crashing off the ring apron and Rollins is sent crashing into the announce desk face first. \r\nAs the pace of this match begins to finally pick up a bit, Rey dials it up for a 619 on Knight and ascends to the top rope. JD McDonagh distracts the referee as Dominik Mysterio trips up his father on the top rope. Dominik then tries hitting his father, but ends up hitting Knight. Rey Mysterio then pins Knight to eliminate him. \r\nEliminated: LA Knight","datePublished":"2026-11-29T00:54:43+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5515","articleBody":"Knight chases Dominik to the back as Rey Mysterio delivers a Code Red to Punk. Americano tags in and lands a kick on Punk in the corner, but Fenix tags in and wears down Punk. Lee tags in and lands a kick on Punk, then lands a boot on him from the ring apron. Penta tags in and lands a modified Bronco Buster on Punk, but Rey Mysterio tags in and delivers a Bronco Buster of his own to Punk. \r\nRey Mysterio fires off right hands on Punk and runs the ropes, but Punk catches Rey Mysterio with a GTS that sends him crashing out of the ring. Instead of dumping Rey Mysterio back into the ring to join him (which makes too much sense for WWE), he instead takes a very long time to tag out picking Evans over Rollins (who has yet to be properly in this match with the lack of trust thing at play). \r\nRhodes and Rollins yell at one another on the outside of the ring as Evans sets up for an OG Cutter on Penta. Penta catches Evans with a kick, and Evans grabs onto his right leg that’s been bothering him with an injury. Fenix tags in and knocks Rhodes off the ring apron, then delivers a cutter to Evans. Lee takes down an interfering Rollins with a Tornado DDT, then flies over the top rope to send Rollins crashing over the announce desk. ","datePublished":"2026-11-29T01:00:35+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5516","articleBody":"With only one elimination so far, Fenix sends Evans crashing into the mat face first. Lee lands Operation Dragon on Evans, and Americano connects with an Aztec Headbutt on Evans. Americano then pins Evans to send him to the back, and I will say I like WWE protecting Evans here by having him take so much damage before his elimination. \r\nEliminated: Je’Von Evans","datePublished":"2026-11-29T01:01:28+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5517","articleBody":"Rhodes steps into the ring and levels Lee with a clothesline. Rhodes finally decides to tag in Rollins, and Rollins sends Lee crashing into the corner of the ring chest first. He fires off stomps on him in the corner of the ring and tags out to Rhodes, who fires off more stomps on Lee in the corner. Punk tags in and wears down Lee before he finally tags in Rollins. Michael Cole calls this tag an olive branch, but I personally feel like that’s just a little over the top. \r\nPunk and Rollins take turns tagging in and out to keep Lee down. Punk ascends to the top rope and lands a double ax handle on Lee as Rollins holds Lee in place. As Punk, Rhodes, and Rollins take turns tagging in and out, Rhodes lands a Cross-Rhodes on Lee and Rollins delivers a Curb Stomp to him. Rollins pins Lee to eliminate him and send him to the back. \r\nEliminated: Dragon Lee","datePublished":"2026-11-29T01:06:09+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5518","articleBody":"Fenix lands a kick on Rollins' face, but Rhodes tags in and delivers a Cross-Rhodes to him to send him to the back.\r\nEliminated: Rey Fenix\r\nAmericano fires off right hands on Rhodes, but Rhodes sets up for a Cross-Rhodes on him. Americano escapes and rolls up Rhodes, but Rhodes kicks out and tags out to Rollins. Punk tags in and ascends to the middle rope, then lands a knee on Americano as Rollins holds him in place. Punk pins Americano, but Americano kicks out and Punk lands a GTS on Americano to eliminate him from the match.\r\nEliminated: El Grande Americano","datePublished":"2026-11-29T01:08:57+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5519","articleBody":"Now that Team USA has even things up, Rollins delivers a Buckle bomb to Penta and pins him. Penta kicks out, but Rhodes tags in and stomps on Penta’s left ankle. Rollins tags back in, but Penta lands a backstabber on him. \r\nI don’t know about you guys, but I’m finding this match to drag on a bit and be far too long. It doesn’t feel like there’s any stakes attached to this, and has come off as any regular ten man tag team match you could find on “Raw” or “SmackDown”. \r\nPunk tags in and gets Penta up on his shoulders, then calls for a GTS. Penta catches Punk’s leg and rocks him with a superkick, then tags out to Rey Mysterio. Rey Mysterio levels Punk with a clothesline and gets fired up, then dropkicks Punk into the middle rope and dials it up for a 619 on him. He follows it up with a Frog Splash off the top rope and pins Punk. Rollins breaks the fall. \r\nRollins drags Punk to the corner and tags himself in, but Rey Mysterio dials it up for a 619 on Rollins and delivers a senton to Rollins. Punk breaks the fall by delivering a Shining Wizard to Rey Mysterio, and Rollins pins Rey Mysterio to send him to the back.&nbsp;\r\nNick may end up touching on this as well, but I know that myself and many of my co-workers are on the same page about not liking Punk and Rollins coming to each other’s aid. It makes all the dissension built up over weeks of WWE programming feel totally pointless unless this somehow ends up coming back later on in this match.\r\nEliminated: Rey Mysterio","datePublished":"2026-11-29T01:16:13+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5520","articleBody":"Rollins and Punk are no longer besties and get in one another’s faces on the outside, but Penta flies over the top rope to deliver a tope con hilo to Punk and Rollins. Rhodes catches Penta with a Cody Cutter in the ring to surprisingly loud boos from the crowd, but Baron Corbin hits Rhodes with the 2x4 plank of wood from “Hacksaw” Jim Duggan. Penta takes advantage and lands a Penta Driver on Rhodes to send him to the back. \r\nI did not like this Corbin interference one bit. I realize we need to keep Rhodes protected, but Corbin WAS NOT the answer to that at all. Pointless, stupid, and a horrible idea.\r\nEliminated: Cody Rhodes","datePublished":"2026-11-29T01:19:27+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5521","articleBody":"Realizing that they’re the only two men left for their team, Punk and Rollins argue on the outside. Punk looks to get in the ring, but Rollins pulls him back out. Penta then does something legendary and puts an end to this match by landing a Mexican Destroyer on Punk. He pins Punk to eliminate him, then delivers a second Mexican Destroyer to Rollins and pins him to send him to the back and win the match. \r\nEliminated: CM Punk and Seth Rollins\r\nWinners: Team Mexico (Penta is the sole Survivor)\r\nBecky&nbsp;Lynch then makes her way to the ring. Liv Morgan follows.&nbsp;","datePublished":"2026-11-29T01:21:39+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5522","articleBody":"Commenter&nbsp;Bot Comment Detection Expert says, \"If there was a night to end the judgement day it's tonight. Have Raquel and Roxy come out and cost her the match and beat her down.\" It would be nice to see something so impactful, but it feels more like wishful thinking!","datePublished":"2026-11-29T01:35:11+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5523","articleBody":"In case you missed it, WWE announced details for Elimination Chamber in February!\r\n[embed=https://x.com/WWE/status/2126851227375857688]","datePublished":"2026-11-29T01:40:06+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5524","articleBody":"While we're at it before we get started with the next match, WWE has seemingly removed Jacy Jayne from The John Cena Classic while Fallon Henley and Lainey Reid are still in it. The competitors from \"NXT\" have also remained the same.&nbsp;\r\nWhat do we think of that?","datePublished":"2026-11-29T01:40:57+00:00","image":{"@type":"ImageObject","url":"https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/liveblog/2329982-17959165113868.jpg"},"author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5525","articleBody":"With all of that out of the way, let's see what Morgan and Lynch will get up to in this match.\r\nMorgan sends Lynch crashing into one of the barricades on the outside of the ring, but the bell rings when they get back in the ring and Lynch connects with a Man Handle Slam on Morgan. She goes for a pin, but Morgan kicks out and Lynch cinches in an armbar on her. Morgan counters into a pinfall, but Lynch kicks out and Morgan cinches in a Brutalizer on Lynch. Lynch manages to escape, but Morgan delivers a Codebreaker to her off the middle rope and goes for a pin. Lynch kicks out. ","datePublished":"2026-11-29T01:43:28+00:00","headline":"Liv Morgan (c) vs. Becky Lynch for the Women's World Championship","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5526","articleBody":"Morgan lands her third Codebreaker and an Oblivion on Lynch, then goes for a pin but Lynch kicks out to the frustration of Morgan. Morgan pulls Lynch up the ropes, but Lynch pushes Morgan off and Morgan joins Lynch back on the ropes. Lynch connects with a Man Handle Slam on Morgan and pins her, but Raquel Rodriguez has snuck into the ringside area to get Morgan’s feet on the bottom rope to break the fall. \r\nLynch drags Rodriguez into the ring, but Roxanne Perez slides Morgan a television monitor (unique weapon choice, we love to see it). Lynch grabs hold of the television monitor and looks to hit Morgan with it, but Perez pushes Morgan out of the way to take the hit fro the television monitor. This opens the door for Morgan to connect with an Oblivion on Lynch and pin her for the way. Morgan and Rodriguez celebrate at the bottom of the entrance ramp as Michael Cole (loudly points out) that they’ve left Perez to fend for herself at the ringside area.\r\nI was not a fan of this ending one bit, and am really tired of Judgment Day interference in Morgan’s matches. It’s time to give it a rest, and there are plenty of other ways to get across the idea of Morgan and Rodriguez caring about themselves rather than Perez. \r\nWinner (and still): Liv Morgan","datePublished":"2026-11-29T01:47:23+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5527","articleBody":"Heading into The Rock’s appearance, WWE shows a video really hyping him up by showing how big of a star he is in Hollywood and the kindness of The Rock to others over the years as we hear from some of the people he’s shown it to over the years. \r\nThe Rock then makes his way to the ring, rising out of a set of steps as pyro blasts behind him. He also signs a couple of posters and takes a selfie on his way to the ring.&nbsp;","datePublished":"2026-11-29T01:51:35+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5528","articleBody":"Various commenters have pointed out that The Rock is making his entrance to his classic babyface theme, rather than his \"Final Boss\"&nbsp;entrance. Definitely noteworthy.","datePublished":"2026-11-29T01:56:51+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5529","articleBody":"The Rock raises the microphone to his mouth, but doesn’t talk right away and takes a few moments before he says finally the time has come – but then realizes that’s the wrong thing. He says he’s finally arrived – but realizes that’s also wrong and continues on with the bit until he says The Rock has finally come back to Houston. \r\nHe says he remembers it like yesterday when he got on a plane from Miami to have his first ever professional wrestling match for WWE. He says he trained in a boxing ring and not a wrestling ring, then recalls coming out to the ring and says he felt like he was floating. He says he likes to lock eyes with as many of the live crowd members as he could, then recalls doing that once with a guy in Texas and being told that he f****** sucks as he continues to take us through various points of his life story. ","datePublished":"2026-11-29T02:06:44+00:00","headline":"We Hear From The Rock","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5530","articleBody":"The Rock says “Stone Cold” Steve Austin is number one on his Mount Rushmore of professional wrestling and says thinking about the crazy journey he’s had, it almost didn’t happen. He says he told his father he wanted to be a professional wrestler, but his father hated the idea and fought him on it because he didn’t want him to struggle like he did. \r\nThe Rock points out his mother in the front row (who looks absolutely beautiful with a pink flower in her hair) and says she encouraged him to get into professional wrestling. He tells his mother that he loves her and thanks her for encouraging him, then gives her a hug and says she held on a little too long to John Cena when he hugged her earlier. He tells a story about his mom coming from the airport that is probably not very appropriate for this live blog, then shouts out Michael Cole, Corey Graves, and Wade Barrett and pivots into promoting his tequila brand.\r\nCole pours out a shot of tequila for himself, Barrett, Graves, The Rock, and the Spanish announce team. He hands his glass to the camera man and gets another glass, then calls for the fans to toast for the crew. ","datePublished":"2026-11-29T02:15:02+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5531","articleBody":"The Rock asks a great question: why come to Houston in the first place. He says it’s not for a big announcement or bombshell (begging the question why we’re even doing this promo), then says the WWE Universe is his home and thanks the fans. He says he loves the fans, then hits us with his signature “IF YOU SMEEEEEEEEEELL………what The Rock is cooking” (yes, he took that long of a pause). \r\nThe Rock becomes emotional and lays down his sunglasses in the ring, then takes a moment to soak in everything on top of the stairs he entered in on.&nbsp;","datePublished":"2026-11-29T02:17:42+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5532","articleBody":"Well... that was... something. How did you all feel about The&nbsp;Rock's return to WWE Survivor Series?","datePublished":"2026-11-29T02:21:17+00:00","author":{"@type":"Person","name":"Nick Miller"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5533","articleBody":"I know that not everyone will agree me on this, but I had a major issue with this segment because I didn't quite understand what the point of this promo was. If there wasn't a big announcement to be made like I had anticipated and The Rock wasn't going to outright say he's retiring, then I'm having a really hard time understand why WWE wasted such valuable Premium Live Event time with this drawn out segment.\r\nLike Nick said though, I'm curious as well to hear what your thoughts on the entire thing were. Let us know down below!","datePublished":"2026-11-29T02:21:52+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5534","articleBody":"Alicia Taylor announces that the attendance for tonight's show is&nbsp;40,279 fans.&nbsp;\r\nit is FINALLY time for the main event of this show, and I for one am thrilled about it because this has felt like one very long show to me. Well, almost because we first are shown a video of some of the events that have led up to the 2026 Men's WarGames Match.&nbsp;\r\nJey Uso and Cruz Montana (on the orders of Royce Keys when The 946 accompanies Montana) then make their way as the first two entrances in the 2026 Men's WarGames Match. Remember that The 946 has the advantage in the upcoming contest!","datePublished":"2026-11-29T02:38:22+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5535","articleBody":"The bell rings and Montana yells at Jey from one ring as Jey stands in the other. Montana and Jey then exchange right hands with one another on the steel between the two rings, but Montana levels Jey to gain the upperhand and delivers a powerslam to Jey. He ascends to the top rope and looks to fly, but Jey moves out of the way and levels Montana with a superkick. \r\nJey ascends to the top of the cage to take a yeet break with the fans (interesting choice for such a serious match), but the party is cut off when Lucien Price (who Michael Cole accidentally thinks is his OTM tag team partner Bronco Nima) enters the match next for The 946. Price scales the cage to gain entry instead of going through the door, then levels Jey and fires off a few right hands on him. ","datePublished":"2026-11-29T02:47:47+00:00","headline":"The 946 vs. The Bloodline in the 2026 Men’s WarGames Match","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5536","articleBody":"Slow start to this match so far as they wait for everyone to get in the ring, and the next person for The Bloodline does: Jimmy Uso. Jey and Jimmy double team on Price and Montana in opposite corners and Jimmy fires off a few chops on Price in the corner of the ring. \r\nUp next for The 946 is Carmelo Hayes, who makes his way to the ring with a garbage can filled with kendo sticks and chairs in hand. Hayes gets into the cage through the front door and throws the garbage can at The Usos, then delivers a double clothesline to them off the top rope of one ring and into the other. He grabs the garbage can and cracks it across Jey and Jimmy’s spines, then jams his boots into Jey in the corner of the ring. Montana delivers a cannonball to Jey, and Price sends Jimmy crashing into the side of the cage. ","datePublished":"2026-11-29T02:54:55+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5537","articleBody":"Next up for The Bloodline is Solo Sikoa, and Sikoa delivers a bodyslam to Montana. Sikoa delivers Hip attacks to Montana and Hayes in opposite corners of the ring, but Jaida Parker (who was bound to interfere and gives me hope for a Naomi return here) appears to hit Sikoa with the door of the WarGames cage. This gives The 946 back the upperhand, which is perfect for them because Bronco Nima enters the match next. \r\n[embed=https://x.com/WWE/status/2126873300001325539]","datePublished":"2026-11-29T02:58:39+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5538","articleBody":"The 946 continues to beat down The Bloodline as Montana takes hold of a crowbar. Nima ascends to the top rope and delivers a boot to Jimmy as Jimmy is held in place, but Jacob Fatu’s music hits as the next member of The Bloodline to enter the match. \r\nJacob levels Price with an uppercut and delivers a flipping kick to Montana. Price clocks Jacob from behind and gets up Sikoa, then looks to send Jacob and Sikoa crashing into one another. The two men stop their own momentum and stare down Price, then level him and hug one another. Hayes hits Sikoa and Jacob with a crowbar, and The 946 has once again gained the upperhand. ","datePublished":"2026-11-29T03:03:09+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5539","articleBody":"Royce Keys is the final entrant for The 946, and Jacob ascends to the top rope. He looks to fly, but Keys catches him with a lovely looking mid-air powerslam. \r\nThe OTC has arrived, as Roman Reigns is the final entrant for The Bloodline. ","datePublished":"2026-11-29T03:05:52+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}},{"@type":"BlogPosting","url":"https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/#update-5540","articleBody":"Now that everyone is in the cage, the bell rings to officially begin this match. Keys and Reigns exchange right hands with one another, but Keys catches Reigns with a spinebuster and Montana levels Reigns with a Spin The Block. Hayes ascends to the top rope to land Nothing But Net on Reigns, and Keys pins Reigns. The Usos break the fall, but Hayes and Montana beat down The Usos. \r\nMontana places a pair of handcuffs on one of Reigns’ wrists, but Sikoa gets one last wind and sets up for a Samoan Spike on Keys. Hayes blindsides Sikoa and Keys delivers a sit-out powerbomb to him before Keys goes for a pin and Sikoa kicks out. The Usos deliver 1Ds to Nima and Price. Reigns then s\r\nKeys looks to hit Reigns with the World Heavyweight Champion, but Jacob comes to Reigns’ aid. He lands a Samoan Drop on Hayes and Montana, then delivers a moonsault to Keys. Price takes out Jacob, but Reigns and Sikoa deliver a spear-Samoan Drop combination to Price for the win. \r\nWinners: The Bloodline","datePublished":"2026-11-29T03:16:50+00:00","author":{"@type":"Person","name":"Olivia Quinlan"}}]}</script>
+                </head>
+<body>
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5XJD7FKS');</script>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5XJD7FKS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><div id="wrapper">
+    <div class="page-wrap">
+        <header id="header" class="">
+            <div class="nav-drop">
+                <div class="jcf-scrollable">
+                    <div class="aside-holder">
+                                    <nav id="aside-nav">
+                <div class="nav-top">
+                    <div class="logo">
+                        <a href="/" class="logo-holder">
+                            <img src="https://www.wrestlinginc.com/img/winc-logo-color-borderless.svg" alt="Wrestling Inc." width="144" height="36">
+                        </a>
+                        <a href="#" class="nav-opener close"></a>
+                    </div>
+                </div>
+                
+                <ul class="main-nav"><li class="navlink navlink-news"><a href="/category/news/">News</a></li><li class="navlink navlink-exclusives"><a href="/category/exclusives/">Exclusives</a></li><li class="navlink navlink-wwe-news"><a href="/category/wwe-news/">WWE</a></li><li class="navlink navlink-aew-news"><a href="/category/aew-news/">AEW</a></li></ul>        <ul class="social-buttons">
+            <li><a href="https://www.facebook.com/WrestlingINC" target="_blank" title="Facebook" aria-label="Facebook"><svg class="icon"><use xlink:href="#facebook"></use></svg></a></li><li><a href="https://x.com/wrestlinginc" target="_blank" title="Twitter" aria-label="Twitter"><svg class="icon"><use xlink:href="#twitter"></use></svg></a></li><li><a href="https://www.youtube.com/@WrestlingINC" target="_blank" title="YouTube" aria-label="YouTube"><svg class="icon"><use xlink:href="#youtube"></use></svg></a></li><li><a href="https://flipboard.com/@wrestleinc" target="_blank" title="Flipboard" aria-label="Flipboard"><svg class="icon"><use xlink:href="#flipboard"></use></svg></a></li><li><a href="https://profile.google.com/@wrestlinginc" target="_blank" title="Google" aria-label="Google"><svg class="icon"><use xlink:href="#google"></use></svg></a></li><li><a href="/feed/" target="_blank" title="RSS" aria-label="RSS"><svg class="icon"><use xlink:href="#rss"></use></svg></a></li>
+            
+            <li class="menu-btn newsletter-btn"><a href="https://subscribe.wrestlinginc.com/newsletter?utm_source=wrestlinginc&utm_medium=side-nav" target="_blank" title="Newsletter" aria-label="Newsletter"><svg class="icon"><use xlink:href="#revue"></use></svg>Newsletter</a></li>
+        </ul>            <ul class="info-links">
+                <li class="info-link first-info-link"><a href="/about/">About</a></li>
+                <li class="info-link"><a href="/policies/">Editorial Policies</a></li>
+                <li class="info-link"><a href="/ai-policy/">No-AI Writing Policy</a></li>
+                
+                
+                
+                <li class="info-link"><a href="/sitemap/">Archive</a></li>
+                <li class="info-link"><a href="https://www.static.com/wrestlinginc-privacy-policy" target="_blank">Privacy Policy</a></a></li>
+                <li class="info-link"><a href="https://www.static.com/terms" target="_blank">Terms of Use</a></li>
+            </ul>
+            </nav>                        <div class="nav-bottom">
+                            <span class="copyright-info">&copy; 2026                                <a href="https://www.static.com/" target="_blank">Static Media</a>. All Rights Reserved
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="bg"></div>
+         
+            <div id="header-container">
+                <div id="hamburger-holder">
+                    <div class="hamburger nav-opener"></div>
+                </div>
+
+                    <div id="logo" class="top-nav-standard">
+        <a href="/"><img src="https://www.wrestlinginc.com/img/winc-logo-color-borderless.svg" alt="Wrestling Inc." width="144" height="36"></a>
+    </div>
+                <div id="logo-icon" class="top-nav-scrolled">
+                    <a href="/" >
+                        <img src="https://www.wrestlinginc.com/img/winc-icon-color-borderless.svg" alt="Wrestling Inc." width="49" height="46">                    </a>
+                </div>
+
+                <div id="top-nav-title" class="top-nav-scrolled">WWE Survivor Series: WarGames 11/28/26 W/ Live Updates</div>
+
+                            <div id="top-nav" class="top-nav-standard">
+                <nav id="top-nav-holder">
+                    
+                    <a href="/category/news/" class="navlink-news">News</a>
+<a href="/category/exclusives/" class="navlink-exclusives">Exclusives</a>
+<a href="/category/wwe-news/" class="navlink-wwe-news">WWE</a>
+<a href="/category/aew-news/" class="navlink-aew-news">AEW</a>
+
+                </nav>
+            </div>                <svg width="0" height="0" class="hidden">
+            <symbol version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="rss">
+    <path d="M2.13 11.733c-1.175 0-2.13 0.958-2.13 2.126 0 1.174 0.955 2.122 2.13 2.122 1.179 0 2.133-0.948 2.133-2.122-0-1.168-0.954-2.126-2.133-2.126zM0.002 5.436v3.067c1.997 0 3.874 0.781 5.288 2.196 1.412 1.411 2.192 3.297 2.192 5.302h3.080c-0-5.825-4.739-10.564-10.56-10.564zM0.006 0v3.068c7.122 0 12.918 5.802 12.918 12.932h3.076c0-8.82-7.176-16-15.994-16z"></path>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" id="twitter">
+    <path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" id="facebook">
+    <path d="M19 6h5V0h-5c-3.86 0-7 3.14-7 7v3H8v6h4v16h6V16h5l1-6h-6V7c0-.542.458-1 1-1z"></path>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14" id="flipboard">
+    <path d="m 6.9999999,0.99982 5.9993001,0 0,1.99835 0,1.99357 -1.993367,0 -1.9980673,0 -0.014998,1.99357 -0.01,1.99835 -1.9980669,0.01 -1.9933674,0.0146 -0.014998,1.99835 -0.01,1.99357 -1.9834686,0 -1.9836686,0 0,-6.00006 0,-5.99994 5.9992001,0 z"></path>
+</symbol>
+        <symbol viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" id="instagram">
+    <path d="M17.3183118,0.0772036939 C18.5358869,0.132773211 19.3775594,0.311686093 20.156489,0.614412318 C20.9357539,0.917263935 21.5259307,1.30117806 22.1124276,1.88767349 C22.6988355,2.47414659 23.0827129,3.06422396 23.3856819,3.84361655 C23.688357,4.62263666 23.8672302,5.46418415 23.9227984,6.68172489 C23.9916356,8.19170553 24,8.72394829 24,11.9999742 C24,15.2760524 23.9916355,15.808302 23.9227954,17.3182896 C23.8672306,18.5358038 23.6883589,19.3773584 23.3855877,20.1566258 C23.0826716,20.9358162 22.6987642,21.5259396 22.1124276,22.1122749 C21.5259871,22.6987804 20.9357958,23.0827198 20.1563742,23.3856323 C19.3772192,23.6883583 18.5357324,23.8672318 17.3183209,23.9227442 C15.8086874,23.9916325 15.2765626,24 12,24 C8.72343739,24 8.19131258,23.9916325 6.68172382,23.9227463 C5.46426077,23.8672314 4.62270711,23.6883498 3.84342369,23.3855738 C3.0641689,23.0827004 2.47399369,22.6987612 1.88762592,22.1123283 C1.30117312,21.525877 0.91721975,20.9357071 0.614318116,20.1563835 C0.311643016,19.3773633 0.132769821,18.5358159 0.0772038909,17.3183251 C0.0083529426,15.8092887 0,15.2774634 0,11.9999742 C0,8.7225328 0.00835296697,8.19071076 0.0772047368,6.68165632 C0.132769821,5.46418415 0.311643016,4.62263666 0.614362729,3.84350174 C0.91719061,3.06430165 1.30113536,2.4741608 1.88757245,1.88772514 C2.47399369,1.30123879 3.0641689,0.917299613 3.84345255,0.614414972 C4.62236201,0.311696581 5.46409415,0.132773979 6.68163888,0.0772035898 C8.19074867,0.00835221992 8.72252573,0 12,0 C15.2774788,0 15.8092594,0.00835235053 17.3183118,0.0772036939 Z M12,2.66666667 C8.75959504,2.66666667 8.26400713,2.67445049 6.80319929,2.74109814 C5.87614637,2.78341009 5.31952221,2.90172878 4.80947575,3.09995521 C4.37397765,3.26922052 4.09725505,3.44924273 3.77324172,3.77329203 C3.44916209,4.09737087 3.26913181,4.37408574 3.09996253,4.80937168 C2.90169965,5.31965737 2.78340891,5.87618164 2.74109927,6.80321713 C2.67445122,8.26397158 2.66666667,8.75960374 2.66666667,11.9999742 C2.66666667,15.2403924 2.67445121,15.7360281 2.74109842,17.1967643 C2.78340891,18.1238184 2.90169965,18.6803426 3.09990404,19.1904778 C3.26914133,19.6259017 3.44919889,19.9026659 3.77329519,20.2267614 C4.09725505,20.5507573 4.37397765,20.7307795 4.80932525,20.8999863 C5.31971515,21.0982887 5.87621193,21.2165784 6.80323907,21.2588497 C8.26460439,21.3255353 8.76051223,21.3333333 12,21.3333333 C15.2394878,21.3333333 15.7353956,21.3255353 17.1968056,21.2588476 C18.123775,21.216579 18.6802056,21.0982995 19.1905083,20.9000309 C19.6260288,20.7307713 19.9027426,20.5507596 20.2267583,20.226708 C20.5507492,19.9027179 20.7308046,19.6259456 20.9000375,19.1906283 C21.0983009,18.6803412 21.2165908,18.1238118 21.2588986,17.196779 C21.3255376,15.7350718 21.3333333,15.2390126 21.3333333,11.9999742 C21.3333333,8.76098665 21.3255376,8.26493375 21.2589016,6.80323567 C21.2165911,5.87618164 21.0983004,5.31965737 20.9001178,4.80957831 C20.7308131,4.37403932 20.550774,4.09729207 20.2267583,3.77324038 C19.9027658,3.44924868 19.6260264,3.26922777 19.1905015,3.09996643 C18.6803988,2.90171817 18.1238378,2.78341062 17.1967608,2.74109868 C15.7359966,2.67445057 15.2404012,2.66666667 12,2.66666667 Z M12,18.2222222 C8.56356156,18.2222222 5.77777778,15.4364384 5.77777778,12 C5.77777778,8.56356156 8.56356156,5.77777778 12,5.77777778 C15.4364384,5.77777778 18.2222222,8.56356156 18.2222222,12 C18.2222222,15.4364384 15.4364384,18.2222222 12,18.2222222 Z M12,15.5555556 C13.9636791,15.5555556 15.5555556,13.9636791 15.5555556,12 C15.5555556,10.0363209 13.9636791,8.44444444 12,8.44444444 C10.0363209,8.44444444 8.44444444,10.0363209 8.44444444,12 C8.44444444,13.9636791 10.0363209,15.5555556 12,15.5555556 Z M18.2222222,7.11111111 C17.4858426,7.11111111 16.8888889,6.51415744 16.8888889,5.77777778 C16.8888889,5.04139811 17.4858426,4.44444444 18.2222222,4.44444444 C18.9586019,4.44444444 19.5555556,5.04139811 19.5555556,5.77777778 C19.5555556,6.51415744 18.9586019,7.11111111 18.2222222,7.11111111 Z"/>
+</symbol>
+         <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" id="linkedin">
+    <path d="M100.3 448H7.4V148.9h92.9zM53.8 108.1C24.1 108.1 0 83.5 0 53.8a53.8 53.8 0 0 1 107.6 0c0 29.7-24.1 54.3-53.8 54.3zM447.9 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448z"/>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240.1 113.49" id="muckrack">
+    <path class="b" d="M223.2,73.59c11.2-7.6,16.8-20.3,16.9-33.3C240.1,20.39,226.8.09,199.4.09c-8.35-.1-18.27-.1-28.14-.07-9.86.02-19.66.07-27.76.07v113.4h29.6v-35h17l17.1,35h30.6l.8-5-18.7-33.4c2.5-.8,3.3-1.5,3.3-1.5ZM199,54.29h-25.8v-29.7h25.8c8.4,0,12.3,7.4,12.3,14.6s-4.1,15.1-12.3,15.1Z"/><polygon class="b" points="0 .14 10.9 .14 64.5 49.24 117.9 .14 129.3 .14 129.3 113.34 99.7 113.34 99.7 54.24 66.1 83.74 62.7 83.74 29.6 54.24 29.6 113.34 0 113.34 0 .14"/>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="7 2 2 12" id="youtube">
+    <path d="M15.841 4.8c0 0-0.156-1.103-0.637-1.587-0.609-0.637-1.291-0.641-1.603-0.678-2.237-0.163-5.597-0.163-5.597-0.163h-0.006c0 0-3.359 0-5.597 0.163-0.313 0.038-0.994 0.041-1.603 0.678-0.481 0.484-0.634 1.587-0.634 1.587s-0.159 1.294-0.159 2.591v1.213c0 1.294 0.159 2.591 0.159 2.591s0.156 1.103 0.634 1.588c0.609 0.637 1.409 0.616 1.766 0.684 1.281 0.122 5.441 0.159 5.441 0.159s3.363-0.006 5.6-0.166c0.313-0.037 0.994-0.041 1.603-0.678 0.481-0.484 0.637-1.588 0.637-1.588s0.159-1.294 0.159-2.591v-1.213c-0.003-1.294-0.162-2.591-0.162-2.591zM6.347 10.075v-4.497l4.322 2.256-4.322 2.241z"></path>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" id="pinterest">
+    <g>
+    <path d="M220.646,338.475C207.223,408.825,190.842,476.269,142.3,511.5
+            c-14.996-106.33,21.994-186.188,39.173-270.971c-29.293-49.292,3.518-148.498,65.285-124.059
+            c76.001,30.066-65.809,183.279,29.38,202.417c99.405,19.974,139.989-172.476,78.359-235.054
+            C265.434-6.539,95.253,81.775,116.175,211.161c5.09,31.626,37.765,41.22,13.062,84.884c-57.001-12.65-74.005-57.6-71.822-117.533
+            c3.53-98.108,88.141-166.787,173.024-176.293c107.34-12.014,208.081,39.398,221.991,140.376
+            c15.67,113.978-48.442,237.412-163.23,228.529C258.085,368.704,245.023,353.283,220.646,338.475z">
+    </path>
+    </g>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" id="tiktok">
+    <path d="M 22.472559,-3.8146973e-6 C 23.000559,4.5408962 25.535059,7.2481962 29.941559,7.5361962 v 5.1073998 c -2.5536,0.2496 -4.7905,-0.5856 -7.3922,-2.1601 v 9.5523 c 0,12.1348 -13.2292004,15.927 -18.5478004,7.2291 -3.4177,-5.597 -1.3248,-15.4181 9.6387004,-15.8117 v 5.3857 c -0.8352,0.1344 -1.728,0.3456 -2.5441,0.6241 -2.4384004,0.8256 -3.8209004,2.3712 -3.4369004,5.0977 0.7392,5.2226 10.3204004,6.7682 9.5235004,-3.4369 V 0.00959619 h 5.2898 z" />
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" id="twitch">
+    <path d="M3 0l-3 5v23h8v4h4l4-4h5l9-9v-19h-27zM26 17l-5 5h-5l-4 4v-4h-6v-18h20v13z"></path><path d="M19 8h3v8h-3v-8z"></path><path d="M13 8h3v8h-3v-8z"></path>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512.016 512.016" id="snapchat" >
+    <g>
+        <g>
+            <path d="M500.459,375.368c-64.521-10.633-93.918-75.887-97.058-83.294c-0.06-0.145-0.307-0.666-0.375-0.819
+                c-3.234-6.571-4.036-11.904-2.347-15.838c3.388-8.013,17.741-12.553,26.931-15.462c2.586-0.836,5.009-1.604,6.938-2.372
+                c18.586-7.339,27.913-16.717,27.716-27.895c-0.179-8.866-7.134-17.007-17.434-20.651c-3.55-1.485-7.774-2.295-11.887-2.295
+                c-2.842,0-7.066,0.401-11.102,2.287c-7.868,3.678-14.865,5.658-20.156,5.888c-2.355-0.094-4.139-0.486-5.427-0.922
+                c0.162-2.79,0.35-5.658,0.529-8.585l0.094-1.493c2.193-34.807,4.915-78.123-6.673-104.081
+                c-34.27-76.834-106.999-82.807-128.478-82.807l-10.018,0.094c-21.436,0-94.029,5.965-128.265,82.756
+                c-11.614,26.018-8.866,69.316-6.664,104.115c0.213,3.422,0.427,6.758,0.614,10.01c-1.468,0.503-3.584,0.947-6.46,0.947
+                c-6.161,0-13.542-1.997-21.931-5.922c-12.126-5.683-34.295,1.911-37.291,17.647c-1.63,8.516,1.801,20.796,27.383,30.908
+                c1.988,0.785,4.489,1.587,7.561,2.56c8.576,2.722,22.929,7.27,26.325,15.266c1.681,3.951,0.879,9.284-2.662,16.512
+                c-1.263,2.944-31.65,72.124-98.765,83.174c-6.963,1.143-11.93,7.322-11.537,14.353c0.111,1.954,0.563,3.917,1.399,5.897
+                c5.641,13.193,27.119,22.349,67.55,28.766c0.887,2.295,1.92,7.006,2.509,9.737c0.853,3.9,1.749,7.927,2.97,12.1
+                c1.229,4.224,4.881,11.307,15.445,11.307c3.575,0,7.714-0.811,12.211-1.681c6.468-1.271,15.309-2.995,26.274-2.995
+                c6.084,0,12.416,0.546,18.825,1.604c12.092,2.005,22.699,9.506,35.004,18.202c18.116,12.809,34.586,22.605,67.524,22.605
+                c0.87,0,1.732-0.026,2.577-0.085c1.22,0.06,2.449,0.085,3.695,0.085c28.851,0,54.246-7.62,75.494-22.63
+                c11.742-8.311,22.835-16.162,34.935-18.176c6.426-1.058,12.766-1.604,18.85-1.604c10.513,0,18.901,1.348,26.385,2.816
+                c5.06,0.998,9.02,1.476,12.672,1.476c7.373,0,12.8-4.053,14.874-11.127c1.195-4.113,2.091-8.021,2.961-12.015
+                c0.461-2.125,1.57-7.211,2.509-9.66c39.851-6.34,60.203-15.138,65.835-28.297c0.845-1.894,1.34-3.9,1.476-6.033
+                C512.372,382.707,507.422,376.529,500.459,375.368z"/>
+        </g>
+    </g>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" id="threads">
+    <path d="M141.537 88.9883C140.71 88.5919 139.87 88.2104 139.019 87.8451C137.537 60.5382 122.616 44.905 97.5619 44.745C97.4484 44.7443 97.3355 44.7443 97.222 44.7443C82.2364 44.7443 69.7731 51.1409 62.102 62.7807L75.881 72.2328C81.6116 63.5383 90.6052 61.6848 97.2286 61.6848C97.3051 61.6848 97.3819 61.6848 97.4576 61.6855C105.707 61.7381 111.932 64.1366 115.961 68.814C118.893 72.2193 120.854 76.925 121.825 82.8638C114.511 81.6207 106.601 81.2385 98.145 81.7233C74.3247 83.0954 59.0111 96.9879 60.0396 116.292C60.5615 126.084 65.4397 134.508 73.775 140.011C80.8224 144.663 89.899 146.938 99.3323 146.423C111.79 145.74 121.563 140.987 128.381 132.296C133.559 125.696 136.834 117.143 138.28 106.366C144.217 109.949 148.617 114.664 151.047 120.332C155.179 129.967 155.42 145.8 142.501 158.708C131.182 170.016 117.576 174.908 97.0135 175.059C74.2042 174.89 56.9538 167.575 45.7381 153.317C35.2355 139.966 29.8077 120.682 29.6052 96C29.8077 71.3178 35.2355 52.0336 45.7381 38.6827C56.9538 24.4249 74.2039 17.11 97.0132 16.9405C119.988 17.1113 137.539 24.4614 149.184 38.788C154.894 45.8136 159.199 54.6488 162.037 64.9503L178.184 60.6422C174.744 47.9622 169.331 37.0357 161.965 27.974C147.036 9.60668 125.202 0.195148 97.0695 0H96.9569C68.8816 0.19447 47.2921 9.6418 32.7883 28.0793C19.8819 44.4864 13.2244 67.3157 13.0007 95.9325L13 96L13.0007 96.0675C13.2244 124.684 19.8819 147.514 32.7883 163.921C47.2921 182.358 68.8816 191.806 96.9569 192H97.0695C122.03 191.827 139.624 185.292 154.118 170.811C173.081 151.866 172.51 128.119 166.26 113.541C161.776 103.087 153.227 94.5962 141.537 88.9883ZM98.4405 129.507C88.0005 130.095 77.1544 125.409 76.6196 115.372C76.2232 107.93 81.9158 99.626 99.0812 98.6368C101.047 98.5234 102.976 98.468 104.871 98.468C111.106 98.468 116.939 99.0737 122.242 100.233C120.264 124.935 108.662 128.946 98.4405 129.507Z" />
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" id="bluesky">
+    <path d="M111.8 62.2C170.2 105.9 233 194.7 256 242.4c23-47.6 85.8-136.4 144.2-180.2c42.1-31.6 110.3-56 110.3 21.8c0 15.5-8.9 130.5-14.1 149.2C478.2 298 412 314.6 353.1 304.5c102.9 17.5 129.1 75.5 72.5 133.5c-107.4 110.2-154.3-27.6-166.3-62.9l0 0c-1.7-4.9-2.6-7.8-3.3-7.8s-1.6 3-3.3 7.8l0 0c-12 35.3-59 173.1-166.3 62.9c-56.5-58-30.4-116 72.5-133.5C100 314.6 33.8 298 15.7 233.1C10.4 214.4 1.5 99.4 1.5 83.9c0-77.8 68.2-53.4 110.3-21.8z"/>
+</symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" id="google">
+    <path d="M500 261.8C500 403.3 403.1 504 260 504 122.8 504 12 393.2 12 256S122.8 8 260 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9c-88.3-85.2-252.5-21.2-252.5 118.2 0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9l-140.8 0 0-85.3 236.1 0c2.3 12.7 3.9 24.9 3.9 41.4z"/>
+</symbol>
+        <symbol id="website" viewBox="0 0 17 17" xmlns="http://www.w3.org/2000/svg">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M1.91041 1.47245C3.56879 -0.185927 6.25755 -0.185927 7.91592 1.47245L10.9186 4.47521C12.577 6.13361 12.577 8.82231 10.9186 10.4807C10.5041 10.8954 9.83185 10.8954 9.41728 10.4807C9.00271 10.0661 9.00271 9.39389 9.41728 8.97932C10.2465 8.15019 10.2465 6.80573 9.41728 5.97659L6.41454 2.97383C5.58535 2.14465 4.24097 2.14465 3.41178 2.97383C2.58261 3.80302 2.58261 5.1474 3.41178 5.97659L4.16248 6.72728C4.57708 7.14185 4.57707 7.81407 4.16248 8.22864C3.74789 8.64321 3.07569 8.64321 2.6611 8.22864L1.91041 7.47796C0.252031 5.81959 0.252031 3.13083 1.91041 1.47245ZM7.91592 5.9766C8.33049 6.39116 8.33049 7.06339 7.91592 7.47796C7.08678 8.3072 7.08678 9.65155 7.91592 10.4807L10.9186 13.4835C11.7479 14.3127 13.0922 14.3127 13.9215 13.4835C14.7506 12.6543 14.7506 11.3099 13.9215 10.4807L13.1708 9.73C12.7561 9.31544 12.7561 8.64321 13.1708 8.22864C13.5854 7.81407 14.2575 7.81407 14.6722 8.22864L15.4228 8.97932C17.0812 10.6377 17.0812 13.3265 15.4228 14.9849C13.7645 16.6433 11.0757 16.6433 9.41728 14.9849L6.41455 11.9822C4.75618 10.3238 4.75618 7.63498 6.41455 5.9766C6.82912 5.562 7.50135 5.562 7.91592 5.9766Z"/>
+</symbol>
+            <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" id="revue">
+        <path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/>
+    </symbol>
+        
+        
+        
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="advertise">
+            <g clip-path="url(#clip0_1911_5435)">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 1.40497L2.26973 4.27073L0 2.34144V12.6558L2.26967 10.7271L3.84476 11.191V14.1933C3.84529 15.229 4.55813 16.067 5.43904 16.0676H9.23405C9.67247 16.0682 10.0745 15.8571 10.3609 15.5183C10.6488 15.1814 10.8284 14.709 10.8278 14.1932V13.2478L12 13.593V1.40497ZM5.09306 14.5997C5.00434 14.4935 4.95039 14.3537 4.94986 14.1932V11.5168L9.72281 12.9219V14.1932C9.72227 14.3537 9.66885 14.4935 9.5796 14.5997C9.48985 14.7047 9.37052 14.7676 9.23409 14.7676H5.4391C5.30214 14.7676 5.18281 14.7047 5.09306 14.5997Z" />
+            <path d="M13 1.11045L17 -0.067627V15.0654L13 13.8875V1.11045Z" />
+            </g>
+            <defs>
+            <clipPath id="clip0_1911_5435">
+            <rect width="16" height="16" fill="white"/>
+            </clipPath>
+            </defs>
+        </symbol>
+    
+</svg>                    <nav id="social-nav-holder" class="top-nav-standard">
+        <ul class="social-buttons">
+            <li><a href="https://www.facebook.com/WrestlingINC" target="_blank" title="Facebook" aria-label="Facebook"><svg class="icon"><use xlink:href="#facebook"></use></svg></a></li><li><a href="https://x.com/wrestlinginc" target="_blank" title="Twitter" aria-label="Twitter"><svg class="icon"><use xlink:href="#twitter"></use></svg></a></li><li><a href="https://www.youtube.com/@WrestlingINC" target="_blank" title="YouTube" aria-label="YouTube"><svg class="icon"><use xlink:href="#youtube"></use></svg></a></li><li><a href="https://flipboard.com/@wrestleinc" target="_blank" title="Flipboard" aria-label="Flipboard"><svg class="icon"><use xlink:href="#flipboard"></use></svg></a></li><li><a href="https://profile.google.com/@wrestlinginc" target="_blank" title="Google" aria-label="Google"><svg class="icon"><use xlink:href="#google"></use></svg></a></li><li><a href="/feed/" target="_blank" title="RSS" aria-label="RSS"><svg class="icon"><use xlink:href="#rss"></use></svg></a></li>
+            
+            <li class="menu-btn newsletter-btn"><a href="https://subscribe.wrestlinginc.com/newsletter?utm_source=wrestlinginc&utm_medium=top-nav" target="_blank" title="Newsletter" aria-label="Newsletter"><svg class="icon"><use xlink:href="#revue"></use></svg>Newsletter</a></li>
+        </ul>
+    </nav>
+                                <div id="top-nav-share" class="top-nav-scrolled"></div>
+	                        </div>
+            <div id="is-tablet"></div>
+            <div id="is-mobile"></div>
+        </header>
+<main id="main" role="main" class="infinite Liveblog" data-post-type="articles">
+    <div class="holder">
+        <div id="content" class="article">
+            
+
+            <article class="news-post">
+    
+    
+    
+                <div class="news-article">
+                <h1 class="title-gallery" data-post-id="2329982" id="title-gallery" data-author="Olivia Quinlan" data-category="wwe-news" data-content_type="Liveblog" data-mod_date="2026-11-28" data-layout="Infinite" data-post_id="2329982" data-pub_date="2026-11-28" data-day="Saturday" data-dayhour="Saturday-3PM" data-pubhour="3PM" data-num_slides="2" data-num_words="400" data-pitcher="Olivia Quinlan" data-trello_board="News" data-intent="liveblog" data-ideation="liveblog">WWE Survivor Series: WarGames 11/28/26 W/ Live Updates</h1>
+					
+            </div>
+
+    
+                <div class="news-article">
+                                <div class="byline-container">
+                    <div class="byline-text-wrap">
+                        <span class="byline-by">By</span> <a href="/author/oliviaquinlan/" class="byline-author">Olivia Quinlan</a>
+                         <span>and</span> <a href="/author/nicholasmiller/" class="byline-author">Nick Miller</a>
+                        <span class="byline-timestamp">
+                            <time datetime="2026-11-29T03:16:50+00:00">Updated: Nov. 28, 2026 10:16 pm EST</time>
+                        </span>
+                    </div>
+                    
+                </div>
+                                <div class="slide-key image-holder gallery-image-holder credit-image-wrap  lead-image-holder" data-post-url="https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/" data-post-title="WWE Survivor Series: WarGames 11/28/26 W/ Live Updates" data-slide-num="0" data-post-id="2329982">
+                         
+                                             <picture id="pf3b35e3365aa56c76c9e3a20f305b7c0">
+                                                    <source media="(min-width: 429px)" srcset="https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/intro-1795840948.webp" type="image/webp">
+                            <source media="(max-width: 428px)" srcset="https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/intro-1795840948.sm.webp" type="image/webp">
+                        <img class="gallery-image " src="https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/intro-1795840948.jpg" data-slide-url="https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/" data-post-id="2329982" data-slide-num="0" data-slide-title="WWE Survivor Series: WarGames 11/28/26 W/ Live Updates: " width="780" height="438" alt='The 946 inside the ring on "Raw"'>
+                    </source></source></picture>
+                    <a class="gallery-image-credit" href="https://www.wwe.com/videos/the-946-vow-to-take-everything-from-the-bloodline-raw-highlights-nov-23-2026" target="_blank">WWE</a>
+                    </div>
+                        <div class="columns-holder">
+            <div class="add-on-google-widget">
+                <div class="add-on-google-heading">Add Wrestling Inc. on Google:</div>
+                <div class="add-on-google-buttons-row">
+                    <button type="button" class="add-on-google-btn" id="preferred-source">Preferred Source</button>
+                    <a href="https://profile.google.com/@wrestlinginc" target="_blank" class="add-on-google-btn" id="google-discover">Google Discover</a>
+                </div>
+            </div>
+        </div>
+				            <div class="columns-holder ">
+                
+                        <div class="raptive-video-player"></div>
+                <p dir="ltr">Welcome to Wrestling Inc.'s live coverage for WWE Survivor Series: WarGames on November 28, 2026, coming to you live from Daikin Park in Houston, Texas! The main show begins at 6 PM ET and can be streamed on ESPN Unlimited in the US and Netflix internationally.</p>
+<p dir="ltr">The 2026 Men's WarGames Match will see The Bloodline's Jacob Fatu, Jey Uso, Jimmy Uso, Solo Sikoa, and World Heavyweight Champion Roman Reigns join forces with one another to take on Royce Keys, Lucien Price, Bronco Nima, Carmelo Hayes, and Cruz Montana of The 946 (who will have the advantage after winning a WarGames Advantage Tag Team Match on the November 16 episode of "WWE Raw"). Tensions between the two stables have boiled over the course of the past several weeks, with them getting into an explosive brawl with one another in the closing moments of this past Monday's episodes of "Raw".</p>
+<p dir="ltr">Bayley, Stephanie Vaquer, Charlotte Flair, and brand new WWE Women's Tag Team Champions Tatum Paxley and Alexa Bliss will be squaring off against Fatal Influence's Lainey Reid, Fallon Henley, and Women's United States Champion Jacy Jayne, Michin, and Jade Cargill in the 2026 Women's WarGames Match. Cargill defeated Flair in a WarGames Advantage Match on the November 20 episode of "WWE SmackDown" to win the advantage for her team amidst the plethora of issues between the two women, with their respective allies Michin, B-Fab, Bliss, and Paxley becoming involved.</p>
+<p dir="ltr">Team USA's CM Punk, Seth Rollins, Je'Von Evans, LA Knight, and captain Cody Rhodes will be colliding with Team Mexico's Dragon Lee, AAA Mega Champion El Grande Americano, AAA Cruiserweight Champion Rey Fenix, 2026 Men's Money In The Bank briefcase holder Penta, and Team Captain/AAA General Manager Rey Mysterio. While United States Champion Trick Williams was originally supposed to be the fifth member of Team USA, an attack at the hands of Damian Priest on November 20 took him out of commission. Rhodes placed a call that same night, which was later revealed to be to Rollins when Rollins made his return this past Monday much to the anger of his longtime rival Punk.</p>
+<p dir="ltr">Liv Morgan of Judgment Day will be putting her Women's World Championship on the line as she defends against Becky Lynch. While Lynch previously challenged Morgan for the Women's World Championship on the October 26 episode of "Raw", the match ultimately ended with Morgan retaining via disqualification when her stablemates Roxanne Perez and Raquel Rodriguez became involved.</p>
+<p dir="ltr">Additionally, John Cena will be featured on tonight's Premium Live Event ahead of The John Cena Classic on December 14. The Rock will also be on tonight's Premium Live Event as he celebrates 30 years in the professional wrestling business.</p>
+
+            </div>
+            </div>
+<div class="news-article"><div class="columns-holder"><section class="live-blog liveblog-container active"><div class="live-top">
+    <span class="live-status">Active</span><br>
+    <span class="live-updates-count">We're Live! New posts will appear automatically.</span>
+</div>
+<ul id="liveblog-2329982" class="live-updates-list">
+<li class="live-entry le-5488" data-id="5488" data-hash="5f4b4f8d3a321e9842d2813a2fc45d037214f4f3" id="update-5488">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T22:30:38+00:00" class="timestamp liveblog-entry-date">November 28th @ 5:30 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">In the words of one William Regal, WARGAAAAAAAAMES! It's that time of year again, so welcome to Wrestling Inc.'s live blog for Survivor Series: WarGames 2026.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5489" data-id="5489" data-hash="c5120e2d45a3c79704b7cdd7ffecb7ec18423aeb" id="update-5489">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T22:47:20+00:00" class="timestamp liveblog-entry-date">November 28th @ 5:47 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Here are my predictions for what we will see go down on tonight's show:</p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation">The 946 will defeat The Bloodline in the Men's WarGames Match</p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation">Team Flair will defeat Team Cargill in the Women's WarGames Match</p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation">Team Mexico will defeat Team USA because of the Team USA in-fighting</p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation">Liv Morgan will retain the Women's World Championship</p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation">During The Rock's segment, he will receive the news that he will be the first inductee into the 2027 WWE Hall of Fame</p>
+</li>
+</ul>
+<p dir="ltr">It's also worth noting that World Tag Team Champions Penta and Je'Von Evans were both invited to take part in the 2026 John Cena Classic on the Countdown to Survivor Series: WarGames pre-show.</p>
+<p dir="ltr">Now that you've heard from me, it's your turn: pop your predictions for tonight's show down below in the comments section.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5490" data-id="5490" data-hash="75b2de27ecc8f0028034fcc772f5d1e6a40f6032" id="update-5490">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:00:01+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:00 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>Welcome everybody! Thanks for joining us on what is sure to be an emotional night.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5491" data-id="5491" data-hash="d1cd846a58d6303d90b93187ed7d60b91ebc750e" id="update-5491">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:03:57+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:03 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">We are live on the main show! Michael Cole, Wade Barrett, and Corey Graves greet audiences at home as we see the likes of Fatal Influence, Jade Cargill, B-Fab, Michin, Team USA, Team Mexico, The 946, and The Bloodline (without Roman Reigns) arrive at the arena. I'm not sure if I love the idea of bringing back a three man commentary team for this show, but we'll see how it goes. </p>
+<p dir="ltr">We then head over to a video paying homage to the history of Survivor Series narrated by The Undertaker.</p>
+<p dir="ltr">Before the action gets underway, I wanted to include the video that WWE aired on the Countdown to Survivor Series: WarGames pre-show paying tribute to Bronson Reed following the news of his death as I thought it was quite well done: </p>
+<blockquote class="twitter-tweet" data-dnt="true" align="center">
+<p lang="en" dir="ltr">WWE pays tribute to the larger-than-life career, &amp; memories of Jermaine Haley, also known as Bronson Reed. <a href="https://x.com/JoeTessESPN?ref_src=twsrc%5Etfw" target="_blank">@JoeTessESPN</a> helps honor the legacy of the extraordinary man and Superstar, and offers condolences to Jermaine's entire family as well as his friends, co-workers and fans. <a href="https://t.co/YXDZpiwy1X" target="_blank">pic.twitter.com/YXDZpiwy1X</a></p>
+<p>— WWE (@WWE) <a href="https://x.com/WWE/status/2126788490377429179?ref_src=twsrc%5Etfw" target="_blank">November 28, 2026</a></p>
+</blockquote>
+<p>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></p>
+<p dir="ltr">Charlotte Flair and Jacy Jayne (who are both sporting Bronson Reed armbands in a beautiful little tribute) then make their way to the ring, revealing themselves as the first two entrants in the 2026 Women's WarGames Match. Remember that Team Cargill has the advantage in this match!</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5492" data-id="5492" data-hash="79720212b9348860c34eda4b1728ad86a213d800" id="update-5492">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:09:06+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:09 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>After making a faux pas with the AI-narrated tribute they posted to social media last night, it was at least nice to see WWE open up the show with a 10-bell salute to the late Bronson Reed.</p>
+<blockquote class="twitter-tweet" data-dnt="true" align="center">
+<p lang="en" dir="ltr">Ahead of Survivor Series: WarGames, Michael Cole offers an emotional tribute to Jermaine Haley, also known as Bronson Reed, before a 10-bell salute for the larger-than-life Superstar. <a href="https://t.co/GwuKBTcwoM" target="_blank">pic.twitter.com/GwuKBTcwoM</a></p>
+<p>— WWE (@WWE) <a href="https://x.com/WWE/status/2126815331003871281?ref_src=twsrc%5Etfw" target="_blank">November 28, 2026</a></p>
+</blockquote>
+<p>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5493" data-id="5493" data-hash="a54c199da5fde5e6926235b88d44d96c6aa99475" id="update-5493">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:17:22+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:17 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    <h3 class="live-title">Bayley, Stephanie Vaquer, Tatum Paxley, Alexa Bliss, and Charlotte Flair vs. Fatal Influence, Michin, and Jade Cargill in the 2026 Women’s WarGames Match</h3>
+    
+                <div class="columns-holder ">
+                <p dir="ltr">With the 5 minute countdown before the next entrant beginning, Flair sends Jayne crashing into two of the top turnbuckles face first. Flair delivers a boot to Jayne and monkey flips her around the ring using her legs, but Jayne sends Flair crashing into the top rope and sends her crashing into the steel between the two rings face first three times. Jayne gloats, but Flair sends her crashing into the steel between the two rings and ascends to the top rope. She lands a dropkick on Jayne to send her crashing into the side of the cage three times.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5494" data-id="5494" data-hash="855805471c907e6e2a3aa3eb5aacfd9634902207" id="update-5494">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:21:46+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:21 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Fallon Henley enters the match next for Team Cargill, and she takes a moment to find the weapons she's looking for on the outside. She gets in the ring when she can't find them and rains down right hands on Flair, but Flair fires off chops on Henley and Jayne. Jayne delivers a running knee to Flair.</p>
+<p dir="ltr">Next up in the match for Team Flair is Tatum Paxley, but Henley prevents her from getting in by holding the door to the cage shut. Jayne takes down Paxley with a boot using the door of the cage, but Paxley ascends up to the top rope and lands a nice looking double senton on Jayne and Henley.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5495" data-id="5495" data-hash="ab097bf31715f7c07436c17bfcaba80971bab396" id="update-5495">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:28:55+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:28 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Lainey Reid enters the match next for Team Cargill and delivers a crossbody to Flair off the top rope. She delivers a twisting neckbreaker to Paxley and rocks Flair with a superkick, but Flair and Reid teeter on the top rope and Flair delivers a beautiful Spanish Fly to Reid. Paxley flies off the top rope to keep down Reid, but Jayne and Henley go after the two women. Jayne uses the lid of a trash can to land a running knee on Paxley, and jams her boot into Flair as Henley fires off stomps on Paxley and Reid uses the bottom rope to wears down Paxley.</p>
+<p dir="ltr">Alexa Bliss is next in the match for Team Flair, and she sends Henley crashing into the middle turnbuckle face first. She lands a shotgun dropkick on Jayne and fires off right hands and a knee on Reid, then catches Reid with a DDT. Although this has felt a little formulaic so far with the team with the freshest member gaining the upperhand, all six women currently in the ring have been doing a stellar job so far.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5496" data-id="5496" data-hash="e5e6e5eda50ca56d251229f2b63a78d2304eede1" id="update-5496">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:29:36+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:29 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>Commenter Peekatchu says, "I liked it better when they would do everyone's entrance and keep them in a shark cage, this feels more like a Rumble." I tend to agree — it was something that helped these matches stand apart and added a little more tension for those who weren't in the match yet.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5497" data-id="5497" data-hash="3b6400bfd18a245836f042c0cab4726f482e9b90" id="update-5497">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:31:44+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:31 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Fatal Influence try to escape the cage, but Paxley, Flair, and Bliss pull them back inside in a great spot as Michin enters at number four for Team Cargill bringing a garbage can full of kendo sticks in with her. Michin grabs one of the kendo sticks to hit Paxley, Bliss, and Flair within their midsections and spines. She uses the kendo stick to land a Russian Leg Sweep on Flair, then hits Paxley with the kendo stick once more and wears her down in the corner. She takes down Flair when Flair goes after her and hands out kendo sticks to her teammates. Jayne, Henley, and Reid hit Paxley and Flair with the kendo sticks, but Bliss fights back when Jayne looks to do the same to her. I know there's only a certain level fo violence that WWE does, but I will say I am very much appreciating the ladies in this match bringing as much violence into this as they can to make this feel like a brutal match.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5498" data-id="5498" data-hash="9899d9359dc966a4608183a102f32174755f3a6a" id="update-5498">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:36:16+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:36 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Bayley is next up in the match for Team Flair, and brings a couple of very shiny garbage cans attached by a chain and a chair into the cage with her. Bayley sends Jayne crashing into the chair face first with a drop toe hold, then grabs one end of the two garbage cans attacked by a chain while Paxley grabs the other. They use the chain to take down Henley and Reid to make for something different and creative before Bayley delivers an elbow drop to Henley and Jayne off the top rope as Paxley holds them in place.</p>
+<p dir="ltr">Flair looks to land a handspring back elbow on Jayne, Reid, and Michin but Henley takes them down and Bliss jumps on Henley's spine. Henley and Michin land a double superplex on Bliss as Flair ascends to the top of the cage...which means you know something cool is about to go down. Flair takes down Michin and Fatal Influence with a moonsault off the top of the cage, but there is no time for celebration as Jade Cargill enters into the match as the final member of her team.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5499" data-id="5499" data-hash="f0e8dc5d8255c767e01eac7ed2c29d073c4d715a" id="update-5499">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:39:55+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:39 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Cargill lands a double Fallaway Slam on Bliss and Paxley, then kips up and basks in her own glory. Flair joins Cargill in the first ring closest to the door, then rains down forearm shots on Cargill. She fires off chops on her and delivers a Fallaway Slam to Cargill, then kips up. Cargill grabs one of the kendo sticks and hits Flair with it repeatedly, but Michin joins in and jams the kendo stick into Flair's throat. Cargill continues to hit Flair with the kendo stick as Michin goes the same to Paxley, then slides a garbage can on Paxley's head and continues to hit her with the kendo stick.</p>
+<p dir="ltr">Stephanie Vaquer is the final entrant into the match. I know that WWE always positions the team who can have entrants in first as the advantage, but I've always thought it wasn't really an advantage because the opposing team will have the freshest person in the entire match.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5500" data-id="5500" data-hash="4087b828278fb3167edf83727fe442aa7562b936" id="update-5500">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:44:40+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:44 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>So it looks like Charlotte Flair is given the honor of the first high-octane moment of the night!</p>
+<blockquote class="twitter-tweet" data-dnt="true" align="center">
+<p lang="en" dir="ltr">FROM THE TOP OF THE CAGE 😱 <a href="https://t.co/L5O8o4KjLw" target="_blank">pic.twitter.com/L5O8o4KjLw</a></p>
+<p>— WWE (@WWE) <a href="https://x.com/WWE/status/2126823015958585497?ref_src=twsrc%5Etfw" target="_blank">November 28, 2026</a></p>
+</blockquote>
+<p>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5501" data-id="5501" data-hash="8b48768b1d3b113f32d1024becdd6a0dde909402" id="update-5501">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:45:58+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:45 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Back to the action though, and Vaquer delivers a running knee to B-Fab using the ring steps when B-Fab tries to interfere. With everyone inside the ring, the bell rings to officially kick off this match and Vaquer lands a boot on the side of Reid's head as Reid is draped through the middle rope. Vaquer ascends to the top rope and lands a crossbody on Henley using Reid to hang onto for inadvertent assistance.</p>
+<p dir="ltr">Michin delivers Eat Defeat to Bayley, but Paxley levels Michin with a flipping kick. Henley takes down Paxley with a Sling blade before Flair spears Reid and Cargill lands a Sidewalk Slam on Flair. Cargill delivers a chokeslam to Vaquer, but Vaquer lands the Devil's Kiss on Cargill using the steel in between the two rings, but Paxley levels Henley and Reid wedges a chair between the top turnbuckle and the middle turnbuckle. Bayley sends Reid crashing into the chair spine first and pins her, but Reid kicks out and Paxley connects with a Cemetery Drive on Michin.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5502" data-id="5502" data-hash="e7227f07c5038070f36f59ea66aed2fef046f8e4" id="update-5502">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:48:58+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:48 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Flair sets up for a Figure Eight Leg Lock on Cargill, and Vaquer ascends to the top rope. She lands a corkscrew moonsault on Cargill and pins her for the win. I do wish this match got a little more time for these women to continue to show the world what they can do, but that aside, I did enjoy the overall vibes of this match.</p>
+<p dir="ltr"><strong>Winners: Bayley, Stephanie Vaquer, Tatum Paxley, Alexa Bliss, and Charlotte Flair</strong></p>
+<p dir="ltr">Corey Graves also notes that Alexa Bliss' sustained an injury to her nose when Cargill did the double Fallaway Slam to her and Paxley, which is why Bliss didn't participate in the latter moments of this match.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5503" data-id="5503" data-hash="624821233ffa668d4b9b3304b3e508f221130106" id="update-5503">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-28T23:57:17+00:00" class="timestamp liveblog-entry-date">November 28th @ 6:57 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">We see a member of the Houston Astros in the crowd and the Borreego Family have had seats upgraded. Congratulations to their family!</p>
+<p dir="ltr">John Cena then makes his way to the ring.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5504" data-id="5504" data-hash="2bb7bede43f36de5dc37d3535fb238fc02edd9af" id="update-5504">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:01:08+00:00" class="timestamp liveblog-entry-date">7:01 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>Any last-minute guesses on the final John Cena Classic entrants? I have a feeling someone like Logan Paul might interrupt the segment and shoehorn himself in.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5505" data-id="5505" data-hash="993351942477026b8396e14f57a6884407fc0a59" id="update-5505">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:01:45+00:00" class="timestamp liveblog-entry-date">7:01 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    <h3 class="live-title">We Hear From John Cena</h3>
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Cena (who hugs The Rock's mother in the crowd before getting in the ring) says The John Cena Championship is here as he holds it up. He says the fans know why he's here and says all the invites to The John Cena Classic have been handed out except for one (which I did not know but now do). He says "the time is now" and introduces the final invitee.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5506" data-id="5506" data-hash="5bccebcd86592b4936e808d5754ae8248ad9b954" id="update-5506">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:08:52+00:00" class="timestamp liveblog-entry-date">7:08 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Kevin Owens' music hits and he makes his way out to reveal himself as the man taking the spot. I will say that Owens is a big enough name for him to be revealed on the Premium Live Event and it makes sense to put him in The John Cena Classic given his history with Cena, but I also don't understand why WWE didn't save The John Cena Classic invitee announcements for Penta and Je'Von Evans as well.</p>
+<p dir="ltr">Cena says invitee #1 Cody Rhodes is the ideal student, then recalls Owens answering his 2015 Open Challenge for the United States Championship. He says that was an example of an opportunity defining an individual in one night, then says Owens opened his eyes being among a group of young talent who forced him to do better. He says Owens has always been a better wrestler than him and says he needs Owens in The John Cena Classic as one of the brave ones to step up and be himself.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5507" data-id="5507" data-hash="8e1848f40d4996541d6e575c6e924613548082e7" id="update-5507">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:11:21+00:00" class="timestamp liveblog-entry-date">7:11 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Owens tells Cena that what he's meant to him personally and professionally is more than he can put into words. He recalls his son being a giant Cena fan 10 years ago and recalls Cena writing his son a two page handwritten letter when he first met her. He also recalls Cena answering a FaceTime call for his daughter on career day and says he started his career in WWE. He says he wrestled Cena for months all over the world and learned from him, then says he went back to his hotel room thinking he couldn't believe this was his life. He says when he got injured last year, the worst part was knowing he couldn't wrestle Cena one more time before he retired. He says he tried to get cleared before but he couldn't, then says this is a special moment for them because of where they are. He says he's said a lot of crappy things about Texas, but Texas has always been very good in his career and rattles off special moments in his career that have taken place in Texas.</p>
+<p dir="ltr">Owens thanks Cena and says without him, there would be no Owens. The two men embrace, and Cena raises Owens' arm. Owens raises Cena's arm to bring an end to a sweet moment shared between the pair.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5508" data-id="5508" data-hash="77f5fe036eb45ebbb7a59f526732b227b4272da0" id="update-5508">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:16:31+00:00" class="timestamp liveblog-entry-date">7:16 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">We hear music play, but the sound of chains interrupts it and the lights go out. Green lights begin flashing as I begin to piece together this is an advertisement to Avengers: Doomsday, and a real life version of Doctor Doom says everyone is witness to what he can do and that he is doom.</p>
+<p dir="ltr">This has nothing to do with wrestling at all, but how do you guys feel about Doomsday? Are you excited for it and the arrival of Doctor Doom, are you a bit weary of it like I am because Marvel can be a bit inconsistent in the quality of their movies/television shows, or do you just not have any particular feelings about it? Share down below in the comments.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5509" data-id="5509" data-hash="df9dcc4e067243cb7294bd8567eb9159aec1ac78" id="update-5509">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:16:47+00:00" class="timestamp liveblog-entry-date">7:16 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>Back to the wrestling things, Team Mexico and Team USA then make their way to the ring. Penta has also dedicated the upcoming match to Bronson Reed, which I think is really sweet and something that is absolutely worth the mention here. </p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5510" data-id="5510" data-hash="cfb37d3fec5dd0bb581509b8d4e7d274ed955429" id="update-5510">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:29:18+00:00" class="timestamp liveblog-entry-date">7:29 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>I know I haven't posted for the last several minutes, but that's because we're STILL on the entrances and just getting to LA Knight's one right now lol.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5511" data-id="5511" data-hash="b2efde0fc224234eec53830207f5fcb03a246dac" id="update-5511">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:43:05+00:00" class="timestamp liveblog-entry-date">7:43 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>Commenter Spacecataz says, "So basically, team USA is going to implode, and team Mexico is going to win as a result." That definitely is the general consensus among those of us at WINC working tonight, though there is some doubt about Team USA losing, with WWE being WWE and all.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5512" data-id="5512" data-hash="2dcad58b141f1a8eb24787f03b7e573f865e0fce" id="update-5512">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:44:11+00:00" class="timestamp liveblog-entry-date">7:44 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    <h3 class="live-title">Team USA vs. Team Mexico in a Traditional 5-On-5 Survivor Series Match</h3>
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Team USA extends their hands to Team Mexico now that everyone has FINALLY gotten into the ring after the ridiculous amount of time the entrances took up on this show. Seth Rollins directs traffic despite (probably) not being the co-captain of Team USA.</p>
+<p dir="ltr">Je'Von Evans and Dragon Lee begin the action. The bell rings and the two lock up. They go back and forth with one another, and Lee delivers a dropkick to Evans. Americano tags in, and Lee delivers a drop toe hold to Evans. Americano pins him, but Evans kicks out and exchanges a couple of strikes with Americano. He knocks Americano out of the ring, but Penta tags in and hops into the ring over the top rope to stop Evans from flying out of it where Americano is.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5513" data-id="5513" data-hash="c8bee0ab73877cb8c0123b2536595b08058a60be" id="update-5513">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:48:37+00:00" class="timestamp liveblog-entry-date">7:48 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Penta and Evans go back and forth with one another, but Rey Fenix tags in and Evans uses the top rope to deliver a hurricanrana to Fenix. Fenix delivers a standing moonsault to Evans and pins him, but Evans kicks out as Wade Barrett floats the idea of Evans not wanting to tag out due to a lack of trust in his team.</p>
+<p dir="ltr">Rey Mysterio tags in and double teams on Evans with Fenix. Rey Mysterio pins Evans, but Punk breaks the fall and Evans tags out to Cody Rhodes. Rey Mysterio delivers a head scissors to Rhodes, then sends him crashing into the ropes and looks to dial it up for a 619. Rhodes pops up to his feet to escape and debates who to tag in, but LA Knight smartly takes control of matters and decides to tag himself in.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5514" data-id="5514" data-hash="b61c93096f0440441c947b41b187d5ad16c12720" id="update-5514">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T00:54:43+00:00" class="timestamp liveblog-entry-date">7:54 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Knight levels Fenix with a back elbow, but Punk tags in and delivers a neckbreaker to Fenix. He sends Fenix crashing into the corner spine first, but Rollins calls to be tagged in. Punk instead opts to tag out to Knight as Rollins leans back on the top rope of the other ring waiting for someone to tag in.</p>
+<p dir="ltr">Knight lands a pop-up powerslam on Fenix, but Rey Mysterio tags in and sends Knight crashing into the middle rope. He sends an interfering Evans crashing out of the ring, and Lee delivers a hurricanrana to Evans to send him crashing off the ring apron. As a quick aside, Evans really has been the MVP of this match to me so far. Fenix delivers an Adios Amigos to Rollins to send him crashing off the ring apron and Rollins is sent crashing into the announce desk face first.</p>
+<p dir="ltr">As the pace of this match begins to finally pick up a bit, Rey dials it up for a 619 on Knight and ascends to the top rope. JD McDonagh distracts the referee as Dominik Mysterio trips up his father on the top rope. Dominik then tries hitting his father, but ends up hitting Knight. Rey Mysterio then pins Knight to eliminate him.</p>
+<p dir="ltr"><strong>Eliminated: LA Knight</strong></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5515" data-id="5515" data-hash="fd09a4ee40904ce3b66872e49ffb55afc9180442" id="update-5515">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:00:35+00:00" class="timestamp liveblog-entry-date">8:00 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Knight chases Dominik to the back as Rey Mysterio delivers a Code Red to Punk. Americano tags in and lands a kick on Punk in the corner, but Fenix tags in and wears down Punk. Lee tags in and lands a kick on Punk, then lands a boot on him from the ring apron. Penta tags in and lands a modified Bronco Buster on Punk, but Rey Mysterio tags in and delivers a Bronco Buster of his own to Punk.</p>
+<p dir="ltr">Rey Mysterio fires off right hands on Punk and runs the ropes, but Punk catches Rey Mysterio with a GTS that sends him crashing out of the ring. Instead of dumping Rey Mysterio back into the ring to join him (which makes too much sense for WWE), he instead takes a very long time to tag out picking Evans over Rollins (who has yet to be properly in this match with the lack of trust thing at play).</p>
+<p dir="ltr">Rhodes and Rollins yell at one another on the outside of the ring as Evans sets up for an OG Cutter on Penta. Penta catches Evans with a kick, and Evans grabs onto his right leg that's been bothering him with an injury. Fenix tags in and knocks Rhodes off the ring apron, then delivers a cutter to Evans. Lee takes down an interfering Rollins with a Tornado DDT, then flies over the top rope to send Rollins crashing over the announce desk.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5516" data-id="5516" data-hash="36afa9afa0dee676659fe64165057a458401ca60" id="update-5516">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:01:28+00:00" class="timestamp liveblog-entry-date">8:01 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">With only one elimination so far, Fenix sends Evans crashing into the mat face first. Lee lands Operation Dragon on Evans, and Americano connects with an Aztec Headbutt on Evans. Americano then pins Evans to send him to the back, and I will say I like WWE protecting Evans here by having him take so much damage before his elimination.</p>
+<p dir="ltr"><strong>Eliminated: Je'Von Evans</strong></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5517" data-id="5517" data-hash="d199573ce1b7cc0185b3d5d472e19dcb75d9cc4b" id="update-5517">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:06:09+00:00" class="timestamp liveblog-entry-date">8:06 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Rhodes steps into the ring and levels Lee with a clothesline. Rhodes finally decides to tag in Rollins, and Rollins sends Lee crashing into the corner of the ring chest first. He fires off stomps on him in the corner of the ring and tags out to Rhodes, who fires off more stomps on Lee in the corner. Punk tags in and wears down Lee before he finally tags in Rollins. Michael Cole calls this tag an olive branch, but I personally feel like that's just a little over the top.</p>
+<p dir="ltr">Punk and Rollins take turns tagging in and out to keep Lee down. Punk ascends to the top rope and lands a double ax handle on Lee as Rollins holds Lee in place. As Punk, Rhodes, and Rollins take turns tagging in and out, Rhodes lands a Cross-Rhodes on Lee and Rollins delivers a Curb Stomp to him. Rollins pins Lee to eliminate him and send him to the back.</p>
+<p dir="ltr"><strong>Eliminated: Dragon Lee</strong></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5518" data-id="5518" data-hash="735c9e8e37c16554398e785a3b39be54d7f561bb" id="update-5518">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:08:57+00:00" class="timestamp liveblog-entry-date">8:08 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Fenix lands a kick on Rollins' face, but Rhodes tags in and delivers a Cross-Rhodes to him to send him to the back.</p>
+<p dir="ltr"><strong>Eliminated: Rey Fenix</strong></p>
+<p dir="ltr">Americano fires off right hands on Rhodes, but Rhodes sets up for a Cross-Rhodes on him. Americano escapes and rolls up Rhodes, but Rhodes kicks out and tags out to Rollins. Punk tags in and ascends to the middle rope, then lands a knee on Americano as Rollins holds him in place. Punk pins Americano, but Americano kicks out and Punk lands a GTS on Americano to eliminate him from the match.</p>
+<p dir="ltr"><strong>Eliminated: El Grande Americano</strong></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5519" data-id="5519" data-hash="3759c3a589f4912861b7c9a0d190f619f1fe22bf" id="update-5519">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:16:13+00:00" class="timestamp liveblog-entry-date">8:16 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Now that Team USA has even things up, Rollins delivers a Buckle bomb to Penta and pins him. Penta kicks out, but Rhodes tags in and stomps on Penta's left ankle. Rollins tags back in, but Penta lands a backstabber on him.</p>
+<p dir="ltr">I don't know about you guys, but I'm finding this match to drag on a bit and be far too long. It doesn't feel like there's any stakes attached to this, and has come off as any regular ten man tag team match you could find on "Raw" or "SmackDown".</p>
+<p dir="ltr">Punk tags in and gets Penta up on his shoulders, then calls for a GTS. Penta catches Punk's leg and rocks him with a superkick, then tags out to Rey Mysterio. Rey Mysterio levels Punk with a clothesline and gets fired up, then dropkicks Punk into the middle rope and dials it up for a 619 on him. He follows it up with a Frog Splash off the top rope and pins Punk. Rollins breaks the fall.</p>
+<p dir="ltr">Rollins drags Punk to the corner and tags himself in, but Rey Mysterio dials it up for a 619 on Rollins and delivers a senton to Rollins. Punk breaks the fall by delivering a Shining Wizard to Rey Mysterio, and Rollins pins Rey Mysterio to send him to the back. </p>
+<p dir="ltr">Nick may end up touching on this as well, but I know that myself and many of my co-workers are on the same page about not liking Punk and Rollins coming to each other's aid. It makes all the dissension built up over weeks of WWE programming feel totally pointless unless this somehow ends up coming back later on in this match.</p>
+<p dir="ltr"><strong>Eliminated: Rey Mysterio</strong></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5520" data-id="5520" data-hash="28597e22afaf4c6ecbd0f5a0584c89ca9ac16ef0" id="update-5520">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:19:27+00:00" class="timestamp liveblog-entry-date">8:19 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Rollins and Punk are no longer besties and get in one another's faces on the outside, but Penta flies over the top rope to deliver a tope con hilo to Punk and Rollins. Rhodes catches Penta with a Cody Cutter in the ring to surprisingly loud boos from the crowd, but Baron Corbin hits Rhodes with the 2x4 plank of wood from "Hacksaw" Jim Duggan. Penta takes advantage and lands a Penta Driver on Rhodes to send him to the back.</p>
+<p dir="ltr">I did not like this Corbin interference one bit. I realize we need to keep Rhodes protected, but Corbin WAS NOT the answer to that at all. Pointless, stupid, and a horrible idea.</p>
+<p dir="ltr"><strong>Eliminated: Cody Rhodes</strong></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5521" data-id="5521" data-hash="ac5b254de1ffd68878c9142f41004db7f72dffe6" id="update-5521">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:21:39+00:00" class="timestamp liveblog-entry-date">8:21 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Realizing that they're the only two men left for their team, Punk and Rollins argue on the outside. Punk looks to get in the ring, but Rollins pulls him back out. Penta then does something legendary and puts an end to this match by landing a Mexican Destroyer on Punk. He pins Punk to eliminate him, then delivers a second Mexican Destroyer to Rollins and pins him to send him to the back and win the match.</p>
+<p dir="ltr"><strong>Eliminated: CM Punk and Seth Rollins</strong></p>
+<p dir="ltr"><strong>Winners: Team Mexico (Penta is the sole Survivor)</strong></p>
+<p dir="ltr">Becky Lynch then makes her way to the ring. Liv Morgan follows. </p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5522" data-id="5522" data-hash="33dc275bc942788531dd02e0715cbc8fc9c6a317" id="update-5522">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:35:11+00:00" class="timestamp liveblog-entry-date">8:35 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>Commenter Bot Comment Detection Expert says, "If there was a night to end the judgement day it's tonight. Have Raquel and Roxy come out and cost her the match and beat her down." It would be nice to see something so impactful, but it feels more like wishful thinking!</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5523" data-id="5523" data-hash="00095b7d4b9a0c34cb37b28832f3f6f783b82817" id="update-5523">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:40:06+00:00" class="timestamp liveblog-entry-date">8:40 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>In case you missed it, WWE announced details for Elimination Chamber in February!</p>
+<blockquote class="twitter-tweet" data-dnt="true" align="center">
+<p lang="en" dir="ltr"><a href="https://x.com/hashtag/WWEChamber?src=hash&amp;ref_src=twsrc%5Etfw" target="_blank">#WWEChamber</a> is heading to the <a href="https://x.com/PruCenter?ref_src=twsrc%5Etfw" target="_blank">@PruCenter</a>! Don't miss the presale THIS THURSDAY! 🔥 <a href="https://t.co/CoRFcQ84e2" target="_blank">pic.twitter.com/CoRFcQ84e2</a></p>
+<p>— WWE (@WWE) <a href="https://x.com/WWE/status/2126851227375857688?ref_src=twsrc%5Etfw" target="_blank">November 29, 2026</a></p>
+</blockquote>
+<p>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5524" data-id="5524" data-hash="b37fd330759d7fa920a82b53fc0e5d2f0d592b4b" id="update-5524">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:40:57+00:00" class="timestamp liveblog-entry-date">8:40 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    <div class="image-holder embedded gallery-image-holder credit-image-wrap liveblog-image">
+    <picture>
+        <source media="(min-width: 429px)" srcset="https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/liveblog/2329982-17959165113868.webp" type="image/webp">
+        <img src="https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/liveblog/2329982-17959165113868.jpg" alt="The John Cena Classic graphic" loading="lazy">
+    </source></picture>
+    <a class="gallery-image-credit" href="https://www.youtube.com/watch?v=-pFZVu_nmvY" target="_blank">WWE/YouTube</a>
+</div>
+                <div class="columns-holder ">
+                <p>While we're at it before we get started with the next match, WWE has seemingly removed Jacy Jayne from The John Cena Classic while Fallon Henley and Lainey Reid are still in it. The competitors from "NXT" have also remained the same. </p>
+<p>What do we think of that?</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5525" data-id="5525" data-hash="044cf07a89b884b7b263cf2bfd7da4a4ea1ba7b4" id="update-5525">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:43:28+00:00" class="timestamp liveblog-entry-date">8:43 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    <h3 class="live-title">Liv Morgan (c) vs. Becky Lynch for the Women's World Championship</h3>
+    
+                <div class="columns-holder ">
+                <p dir="ltr">With all of that out of the way, let's see what Morgan and Lynch will get up to in this match.</p>
+<p dir="ltr">Morgan sends Lynch crashing into one of the barricades on the outside of the ring, but the bell rings when they get back in the ring and Lynch connects with a Man Handle Slam on Morgan. She goes for a pin, but Morgan kicks out and Lynch cinches in an armbar on her. Morgan counters into a pinfall, but Lynch kicks out and Morgan cinches in a Brutalizer on Lynch. Lynch manages to escape, but Morgan delivers a Codebreaker to her off the middle rope and goes for a pin. Lynch kicks out.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5526" data-id="5526" data-hash="b6095961efc146496aec48b9d5aae19b71406a8d" id="update-5526">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:47:23+00:00" class="timestamp liveblog-entry-date">8:47 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Morgan lands her third Codebreaker and an Oblivion on Lynch, then goes for a pin but Lynch kicks out to the frustration of Morgan. Morgan pulls Lynch up the ropes, but Lynch pushes Morgan off and Morgan joins Lynch back on the ropes. Lynch connects with a Man Handle Slam on Morgan and pins her, but Raquel Rodriguez has snuck into the ringside area to get Morgan's feet on the bottom rope to break the fall.</p>
+<p dir="ltr">Lynch drags Rodriguez into the ring, but Roxanne Perez slides Morgan a television monitor (unique weapon choice, we love to see it). Lynch grabs hold of the television monitor and looks to hit Morgan with it, but Perez pushes Morgan out of the way to take the hit fro the television monitor. This opens the door for Morgan to connect with an Oblivion on Lynch and pin her for the way. Morgan and Rodriguez celebrate at the bottom of the entrance ramp as Michael Cole (loudly points out) that they've left Perez to fend for herself at the ringside area.</p>
+<p dir="ltr">I was not a fan of this ending one bit, and am really tired of Judgment Day interference in Morgan's matches. It's time to give it a rest, and there are plenty of other ways to get across the idea of Morgan and Rodriguez caring about themselves rather than Perez.</p>
+<p dir="ltr"><strong>Winner (and still): Liv Morgan</strong></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5527" data-id="5527" data-hash="9a3ed7c62b851d5b971b726f309aad894b97d02b" id="update-5527">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:51:35+00:00" class="timestamp liveblog-entry-date">8:51 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Heading into The Rock's appearance, WWE shows a video really hyping him up by showing how big of a star he is in Hollywood and the kindness of The Rock to others over the years as we hear from some of the people he's shown it to over the years.</p>
+<p dir="ltr">The Rock then makes his way to the ring, rising out of a set of steps as pyro blasts behind him. He also signs a couple of posters and takes a selfie on his way to the ring. </p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5528" data-id="5528" data-hash="526f34ffa063f2ad89edf3993a8f48c86478e09e" id="update-5528">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T01:56:51+00:00" class="timestamp liveblog-entry-date">8:56 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>Various commenters have pointed out that The Rock is making his entrance to his classic babyface theme, rather than his "Final Boss" entrance. Definitely noteworthy.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5529" data-id="5529" data-hash="4b535aae9cfbefd994442b39ed9dbf621fd05b18" id="update-5529">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T02:06:44+00:00" class="timestamp liveblog-entry-date">9:06 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    <h3 class="live-title">We Hear From The Rock</h3>
+    
+                <div class="columns-holder ">
+                <p dir="ltr">The Rock raises the microphone to his mouth, but doesn't talk right away and takes a few moments before he says finally the time has come – but then realizes that's the wrong thing. He says he's finally arrived – but realizes that's also wrong and continues on with the bit until he says The Rock has finally come back to Houston.</p>
+<p dir="ltr">He says he remembers it like yesterday when he got on a plane from Miami to have his first ever professional wrestling match for WWE. He says he trained in a boxing ring and not a wrestling ring, then recalls coming out to the ring and says he felt like he was floating. He says he likes to lock eyes with as many of the live crowd members as he could, then recalls doing that once with a guy in Texas and being told that he f****** sucks as he continues to take us through various points of his life story.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5530" data-id="5530" data-hash="8da429fef51241b290220a801e8da1bb24cfa287" id="update-5530">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T02:15:02+00:00" class="timestamp liveblog-entry-date">9:15 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">The Rock says "Stone Cold" Steve Austin is number one on his Mount Rushmore of professional wrestling and says thinking about the crazy journey he's had, it almost didn't happen. He says he told his father he wanted to be a professional wrestler, but his father hated the idea and fought him on it because he didn't want him to struggle like he did.</p>
+<p dir="ltr">The Rock points out his mother in the front row (who looks absolutely beautiful with a pink flower in her hair) and says she encouraged him to get into professional wrestling. He tells his mother that he loves her and thanks her for encouraging him, then gives her a hug and says she held on a little too long to John Cena when he hugged her earlier. He tells a story about his mom coming from the airport that is probably not very appropriate for this live blog, then shouts out Michael Cole, Corey Graves, and Wade Barrett and pivots into promoting his tequila brand.</p>
+<p dir="ltr">Cole pours out a shot of tequila for himself, Barrett, Graves, The Rock, and the Spanish announce team. He hands his glass to the camera man and gets another glass, then calls for the fans to toast for the crew.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5531" data-id="5531" data-hash="1954f27b3bc2de4d7bf6212ff1e304cab9f26874" id="update-5531">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T02:17:42+00:00" class="timestamp liveblog-entry-date">9:17 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">The Rock asks a great question: why come to Houston in the first place. He says it's not for a big announcement or bombshell (begging the question why we're even doing this promo), then says the WWE Universe is his home and thanks the fans. He says he loves the fans, then hits us with his signature "IF YOU SMEEEEEEEEEELL.........what The Rock is cooking" (yes, he took that long of a pause).</p>
+<p dir="ltr">The Rock becomes emotional and lays down his sunglasses in the ring, then takes a moment to soak in everything on top of the stairs he entered in on. </p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5532" data-id="5532" data-hash="cca192953dd9483cee95864568149bc8e186bac0" id="update-5532">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T02:21:17+00:00" class="timestamp liveblog-entry-date">9:21 PM EST</time>        
+        <div class="author-name">Nick Miller</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>Well... that was... something. How did you all feel about The Rock's return to WWE Survivor Series?</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5533" data-id="5533" data-hash="82ca3fdb4badc0a34f9bb38a862cc1bb075f5ce1" id="update-5533">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T02:21:52+00:00" class="timestamp liveblog-entry-date">9:21 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>I know that not everyone will agree me on this, but I had a major issue with this segment because I didn't quite understand what the point of this promo was. If there wasn't a big announcement to be made like I had anticipated and The Rock wasn't going to outright say he's retiring, then I'm having a really hard time understand why WWE wasted such valuable Premium Live Event time with this drawn out segment.</p>
+<p>Like Nick said though, I'm curious as well to hear what your thoughts on the entire thing were. Let us know down below!</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5534" data-id="5534" data-hash="edb8480cbb10754fdceef9d34cbe91946087c4dd" id="update-5534">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T02:38:22+00:00" class="timestamp liveblog-entry-date">9:38 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p>Alicia Taylor announces that the attendance for tonight's show is 40,279 fans. </p>
+<p>it is FINALLY time for the main event of this show, and I for one am thrilled about it because this has felt like one very long show to me. Well, almost because we first are shown a video of some of the events that have led up to the 2026 Men's WarGames Match. </p>
+<p>Jey Uso and Cruz Montana (on the orders of Royce Keys when The 946 accompanies Montana) then make their way as the first two entrances in the 2026 Men's WarGames Match. Remember that The 946 has the advantage in the upcoming contest!</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5535" data-id="5535" data-hash="bb6d563e90d51eee95793358eb648491f3b55a15" id="update-5535">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T02:47:47+00:00" class="timestamp liveblog-entry-date">9:47 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    <h3 class="live-title">The 946 vs. The Bloodline in the 2026 Men’s WarGames Match</h3>
+    
+                <div class="columns-holder ">
+                <p dir="ltr">The bell rings and Montana yells at Jey from one ring as Jey stands in the other. Montana and Jey then exchange right hands with one another on the steel between the two rings, but Montana levels Jey to gain the upperhand and delivers a powerslam to Jey. He ascends to the top rope and looks to fly, but Jey moves out of the way and levels Montana with a superkick.</p>
+<p dir="ltr">Jey ascends to the top of the cage to take a yeet break with the fans (interesting choice for such a serious match), but the party is cut off when Lucien Price (who Michael Cole accidentally thinks is his OTM tag team partner Bronco Nima) enters the match next for The 946. Price scales the cage to gain entry instead of going through the door, then levels Jey and fires off a few right hands on him.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5536" data-id="5536" data-hash="28f8ad4c7bc7ada8d3e7a6d24c5d1f207e5112ff" id="update-5536">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T02:54:55+00:00" class="timestamp liveblog-entry-date">9:54 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Slow start to this match so far as they wait for everyone to get in the ring, and the next person for The Bloodline does: Jimmy Uso. Jey and Jimmy double team on Price and Montana in opposite corners and Jimmy fires off a few chops on Price in the corner of the ring.</p>
+<p dir="ltr">Up next for The 946 is Carmelo Hayes, who makes his way to the ring with a garbage can filled with kendo sticks and chairs in hand. Hayes gets into the cage through the front door and throws the garbage can at The Usos, then delivers a double clothesline to them off the top rope of one ring and into the other. He grabs the garbage can and cracks it across Jey and Jimmy's spines, then jams his boots into Jey in the corner of the ring. Montana delivers a cannonball to Jey, and Price sends Jimmy crashing into the side of the cage.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5537" data-id="5537" data-hash="58ea3a917c12b0bc2b76b23f3415b8c3e31d30df" id="update-5537">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T02:58:39+00:00" class="timestamp liveblog-entry-date">9:58 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Next up for The Bloodline is Solo Sikoa, and Sikoa delivers a bodyslam to Montana. Sikoa delivers Hip attacks to Montana and Hayes in opposite corners of the ring, but Jaida Parker (who was bound to interfere and gives me hope for a Naomi return here) appears to hit Sikoa with the door of the WarGames cage. This gives The 946 back the upperhand, which is perfect for them because Bronco Nima enters the match next.</p>
+<blockquote class="twitter-tweet" data-dnt="true" align="center">
+<p lang="pl" dir="ltr">PEW! PEW! 🔥 <a href="https://t.co/WqM1qOq6Am" target="_blank">pic.twitter.com/WqM1qOq6Am</a></p>
+<p>— WWE (@WWE) <a href="https://x.com/WWE/status/2126873300001325539?ref_src=twsrc%5Etfw" target="_blank">November 29, 2026</a></p>
+</blockquote>
+<p>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5538" data-id="5538" data-hash="7bd6c846402c90ce5091e8af0fb23e38bc682a85" id="update-5538">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T03:03:09+00:00" class="timestamp liveblog-entry-date">10:03 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">The 946 continues to beat down The Bloodline as Montana takes hold of a crowbar. Nima ascends to the top rope and delivers a boot to Jimmy as Jimmy is held in place, but Jacob Fatu's music hits as the next member of The Bloodline to enter the match.</p>
+<p dir="ltr">Jacob levels Price with an uppercut and delivers a flipping kick to Montana. Price clocks Jacob from behind and gets up Sikoa, then looks to send Jacob and Sikoa crashing into one another. The two men stop their own momentum and stare down Price, then level him and hug one another. Hayes hits Sikoa and Jacob with a crowbar, and The 946 has once again gained the upperhand.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5539" data-id="5539" data-hash="7eaa41d4f79494e927e5337d9bce619486b607c3" id="update-5539">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T03:05:52+00:00" class="timestamp liveblog-entry-date">10:05 PM EST</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Royce Keys is the final entrant for The 946, and Jacob ascends to the top rope. He looks to fly, but Keys catches him with a lovely looking mid-air powerslam.</p>
+<p dir="ltr">The OTC has arrived, as Roman Reigns is the final entrant for The Bloodline.</p>
+
+            </div>
+</div>
+    </div>
+</li>
+<li class="live-entry le-5540" data-id="5540" data-hash="b5e6ba21e8a2b43a11d66313641b9138362b67f0" id="update-5540">
+    <div class="live-article">
+        <div class="live-header">
+    <div class="live-metadata">
+        <time datetime="2026-11-29T03:16:50+00:00" class="timestamp liveblog-entry-date">4 min ago</time>        
+        <div class="author-name">Olivia Quinlan</div>
+    </div>
+</div>    
+<div class="live-section">
+    
+    
+                <div class="columns-holder ">
+                <p dir="ltr">Now that everyone is in the cage, the bell rings to officially begin this match. Keys and Reigns exchange right hands with one another, but Keys catches Reigns with a spinebuster and Montana levels Reigns with a Spin The Block. Hayes ascends to the top rope to land Nothing But Net on Reigns, and Keys pins Reigns. The Usos break the fall, but Hayes and Montana beat down The Usos.</p>
+<p dir="ltr">Montana places a pair of handcuffs on one of Reigns' wrists, but Sikoa gets one last wind and sets up for a Samoan Spike on Keys. Hayes blindsides Sikoa and Keys delivers a sit-out powerbomb to him before Keys goes for a pin and Sikoa kicks out. The Usos deliver 1Ds to Nima and Price. Reigns then s</p>
+<p dir="ltr">Keys looks to hit Reigns with the World Heavyweight Champion, but Jacob comes to Reigns' aid. He lands a Samoan Drop on Hayes and Montana, then delivers a moonsault to Keys. Price takes out Jacob, but Reigns and Sikoa deliver a spear-Samoan Drop combination to Price for the win.</p>
+<p dir="ltr"><strong>Winners: The Bloodline</strong></p>
+
+            </div>
+</div>
+    </div>
+</li>
+</ul></section></div></div>
+    
+</article>            	<div>
+		<div class="disqus-comment-container closed" data-disqus-domain="wrestlinginc" data-disqus-identifier="static_3879e4060709cf2b7443c4e62cdb3185" data-post-url="https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/" data-post-title="WWE Survivor Series: WarGames 11/28/26 W/ Live Updates">
+			<a class="comment-count comment-button disqus-comment-count" data-disqus-identifier="static_3879e4060709cf2b7443c4e62cdb3185"></a>
+			<span id="static_3879e4060709cf2b7443c4e62cdb3185"> Comments</span>
+			<span class="disqus-arrow"></span>
+		</div>
+		<div class="disqus-thread-container"></div>
+		<script id="dsq-count-scr" src="https://wrestlinginc.disqus.com/count.js" async defer></script>
+	</div>            
+            <div class="under-art" data-post-url="https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/" data-post-title="WWE Survivor Series: WarGames 11/28/26 W/ Live Updates"> 
+                <h2 class="section-header">Recommended</h2>
+                <input type="hidden" class="next-article-url" value="https://www.wrestlinginc.com/2294871/wwe-aew-penta-family-helped-choose/"/>
+                                <div class="zergnet-widget" id="zergnet-widget-90808" data-lazyload="2000" data-no-snippet>
+                    <div class="loading-more">
+    <svg xmlns="http://www.w3.org/2000/svg" style="margin:auto;background:0 0;display:block;shape-rendering:auto" width="30px" height="30px" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid">
+        <path fill="#E29B2E" d="M0 0h25v25H0z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M25 0h25v25H25z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.09803921568627452s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M50 0h25v25H50z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.19607843137254904s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M75 0h25v25H75z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.29411764705882354s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M0 25h25v25H0z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="1.0784313725490198s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M75 25h25v25H75z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.3921568627450981s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M0 50h25v25H0z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.9803921568627452s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M75 50h25v25H75z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.4901960784313726s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M0 75h25v25H0z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.8823529411764707s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M25 75h25v25H25z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.7843137254901962s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M50 75h25v25H50z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.6862745098039216s" calcMode="discrete"/></path>
+        <path fill="#E29B2E" d="M75 75h25v25H75z"><animate attributeName="fill" values="#ffffff;#E29B2E;#E29B2E" keyTimes="0;0.08333333333333333;1" dur="1.1764705882352942s" repeatCount="indefinite" begin="0.5882352941176471s" calcMode="discrete"/></path>
+    </svg>
+</div>
+                </div>
+        	</div>
+                            <script language="javascript" type="text/javascript">
+                    setTimeout(function() {
+                        var n = document.getElementById("#zergnet-widget-90808");
+                        var h = false;
+                        if ( n ) {
+                            h = n.innerHTML;
+                        }
+                        if ( h ) {
+                            return false;
+                        }
+                        var zergnet = document.createElement('script');
+                        zergnet.type = 'text/javascript'; zergnet.async = true;
+                        zergnet.src = '//www.zergnet.com/zerg.js?v=1&id=90808';
+                        var znscr = document.getElementsByTagName('script')[0];
+                        znscr.parentNode.insertBefore(zergnet, znscr);
+                    }, 3500);
+                </script>
+                           <div id="div-ad-1x1a" class="google-ad-placeholder clear placeholder placeholder-1-1" data-ad-height="any" data-ad-width="any" data-ad-pos="1x1"></div>
+
+        </div>
+    </div>
+    <div class="sidebar-container">
+                <div id="floatingAd">
+                    </div>
+    </div>
+    </main>
+
+</div>
+</div>
+
+            
+                        <script>
+        window.LooperConfig = window.LooperConfig || {};
+        window.dataLayer = window.dataLayer || [];
+        window.LooperConfig.ga4tag = "G-D0CH5KJPK0";
+        window.LooperConfig.ga4data = {"author":"Olivia Quinlan","category":"wwe-news","content_type":"Liveblog","mod_date":"2026-11-28","layout":"Infinite","post_id":2329982,"pub_date":"2026-11-28","day":"Saturday","dayhour":"Saturday-3PM","pubhour":"3PM","num_slides":2,"num_words":400,"pitcher":"Olivia Quinlan","trello_board":"News","intent":"liveblog","ideation":"liveblog"};
+        window.LooperConfig.categories = ["WWE News"];
+        window.LooperReady = function(){
+            if ( typeof( window.LooperReadyInside ) !== 'undefined' ) {
+                window.LooperReadyInside();
+            }
+            LooperConfig.params = false;
+            try {
+                LooperConfig.params = (new URL(document.location)).searchParams;
+            } catch( e ) {
+                //do nothing
+            }
+            
+            var widgets = document.querySelectorAll(".zergnet-widget");
+            var hasWidget = false;
+            for ( i = 0; i < widgets.length; i++ ) {
+                if ( !hasWidget && LoopGalObj.isVisible(widgets[i]) ) {
+                    hasWidget = true;
+                }
+            }
+            if (!hasWidget) {
+                LooperConfig['ga4data']["ad_block"] = true;
+            } else {
+                LooperConfig['ga4data']["ad_block"] = false;
+            }
+
+            var validZSource = {"newsletter":"newsletter","flipboard":"flipboard","smartnews":"smartnews","smartnews_sponsored":"smartnews_sponsored","msnsyndicated":"msnsyndicated","newsbreakapp":"newsbreakapp","topbuzz":"topbuzz","zinf_abtest":"zinf_abtest","nexthighlights":"nexthighlights","fb":"fb","fb_ios":"fb_ios","fb_android":"fb_android","gemini":"gemini","facebook_organic":"facebook_organic","gdiscover_sponsored":"gdiscover_sponsored","googlenewsapp":"googlenewsapp","snapchat":"snapchat","dt_app":"dt_app","youtube":"youtube","opera":"opera","aol":"aol"};
+
+            if (window.location.href.indexOf("zsource") !== -1) {
+                var vars = {};
+                var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function (m, key, value) {
+                    vars[key] = value.toLowerCase();
+                });
+                if (typeof( vars['zsource'] !== "undefined") && typeof( validZSource[vars['zsource']] ) !== "undefined") {
+                    LooperConfig['zsource'] = validZSource[vars['zsource']];
+                }
+            }
+
+            if (typeof( LooperConfig['zsource'] ) !== "undefined") {
+                LooperConfig['ga4data']["zsource"] = LooperConfig['zsource'];
+            }
+
+            LooperConfig['ga4data']['view_type'] = Looper.viewType;
+            LooperConfig['ga4data']['last_id'] = Looper.lastID;
+            LooperConfig['ga4data']['last_url'] = Looper.lastURL;
+            LooperConfig['ga4data']['infinite_position'] = 0;
+            
+            let is_config = Object.assign({},LooperConfig.ga4data);
+            is_config['event'] = "looper_page_view_ready";
+            is_config['ga4tag'] = LooperConfig.ga4tag;
+            
+            window.dataLayer.push(is_config);
+        };
+    </script>
+                <script type="text/javascript" src="/wp-content/themes/unified/js/loopgal.min.js?v=1791993771"></script>
+        <script>
+        (function(){
+                    var config = {};
+        config['v3UI'] = true;
+config['newGTM'] = true;
+config['allowFullUrlForID'] = true;
+config['allowLiveblog'] = true;
+config['liveblogDirection'] = 'ASC';
+config['doHeaderHide'] = true;
+config['disqusDomain'] = 'wrestlinginc';
+
+            window.LoopGalObj = new LoopGal( config );
+                    window.Looper = new LoopEs();
+        if ( typeof( LooperReady ) !== "undefined" ){
+            LooperReady();
+        }
+        })();
+        </script>
+        <script type="text/javascript" async src="https://btloader.com/tag?o=5698917485248512&upapi=true&domain=wrestlinginc.com"></script>
+
+<script>!function(){"use strict";var e;e=document,function(){var t,n;function r(){var t=e.createElement("script");t.src="https://cafemedia-com.videoplayerhub.com/galleryplayer.js",e.head.appendChild(t)}function a(){var t=e.cookie.match("(^|[^;]+)\s*__adblocker\s*=\s*([^;]+)");return t&&t.pop()}function c(){clearInterval(n)}return{init:function(){var e;"true"===(t=a())?r():(e=0,n=setInterval((function(){100!==e&&"false" !== t || c(), "true" === t && (r(), c()), t = a(), e++}), 50))}}}().init()}();
+</script>
+        
+        
+        
+        
+            <script>
+    window.LooperConfig = window.LooperConfig || {};
+    window.LooperConfig.clip = {"readmore":{"text":"Read More: "},"followus":{"text":"Follow Us: ","enabled":0},"visitus":{"text":"Visit Us At: ","enabled":0}};
+    
+    (self.PREFERRED_SOURCE = self.PREFERRED_SOURCE || []).push(function(preferredSource) {
+        preferredSource.init({
+        theme: 'light',
+        lang: 'en'
+    });
+const button = document.querySelector('#preferred-source');
+button.addEventListener('click', () => {
+        preferredSource.addPreferredSource();
+    });
+});
+</script>
+</body>
+</html>
