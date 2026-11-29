@@ -1,0 +1,59 @@
+{
+  "file": "20261129235402-00-t1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T23:54:10+00:00",
+  "response": [
+    {
+      "id": 4640,
+      "count": 1,
+      "name": "ha pubblicato il suo ultimo Special Event: Rey De Reyes. L’evento"
+    },
+    {
+      "id": 6406,
+      "count": 1,
+      "name": "KANEMARU &amp;ULTIMO DRAGON"
+    },
+    {
+      "id": 16186,
+      "count": 1,
+      "name": "l'ultimo match di Sting"
+    },
+    {
+      "id": 2413,
+      "count": 1,
+      "name": "l'ultimo sopravvissuto"
+    },
+    {
+      "id": 13983,
+      "count": 8,
+      "name": "SIW Ultimo Round"
+    },
+    {
+      "id": 550,
+      "count": 5,
+      "name": "ULTIMO CHINGON"
+    },
+    {
+      "id": 814,
+      "count": 74,
+      "name": "ULTIMO DRAGON"
+    },
+    {
+      "id": 5226,
+      "count": 1,
+      "name": "ULTIMO DRAGON DOUG WILLIAMS"
+    },
+    {
+      "id": 19009,
+      "count": 2,
+      "name": "Último Guerrero"
+    },
+    {
+      "id": 1349,
+      "count": 71,
+      "name": "ULTIMO GUERRERO"
+    }
+  ]
+}
