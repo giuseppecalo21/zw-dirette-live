@@ -1,0 +1,15 @@
+{
+  "file": "20261129175801-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-11-29T17:58:14+00:00",
+  "response": [
+    {
+      "id": 386448,
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aaa-on-fox-28-11-2026/",
+      "featured_media": 386449
+    }
+  ]
+}
