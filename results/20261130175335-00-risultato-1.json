@@ -1,0 +1,20 @@
+{
+  "file": "20261130175335-00-risultato-1.json",
+  "action": "create_post_image",
+  "http_status": 0,
+  "ok": false,
+  "processed_at": "2026-11-30T17:54:38+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 386500,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/11/30/risultati-acw-november-reign-2026.png"
+    },
+    "post": {
+      "error": "creazione articolo HTTP 0",
+      "response": {
+        "error": "The read operation timed out"
+      }
+    }
+  }
+}
