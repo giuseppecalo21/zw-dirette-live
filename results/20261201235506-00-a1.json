@@ -1,0 +1,16 @@
+{
+  "file": "20261201235506-00-a1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T23:55:19+00:00",
+  "response": [
+    {
+      "date": "2026-05-11T12:07:25",
+      "link": "https://zonawrestling.net/jake-hager-pronto-al-ritorno-dopo-il-ritiro-annunciato-per-levento-del-53-anniversario-della-wwc/",
+      "title": {
+        "rendered": "Jake Hager pronto al ritorno dopo il ritiro, annunciato per l’evento del 53° anniversario della WWC"
+      }
+    }
+  ]
+}
