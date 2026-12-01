@@ -1,0 +1,14 @@
+{
+  "file": "20261201175344-02-t-bishamon.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T17:53:55+00:00",
+  "response": [
+    {
+      "id": 15009,
+      "count": 15,
+      "name": "BISHAMON"
+    }
+  ]
+}

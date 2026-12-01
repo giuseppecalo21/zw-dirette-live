@@ -1,0 +1,19 @@
+{
+  "file": "20261201175344-06-t-united-empire.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T17:53:58+00:00",
+  "response": [
+    {
+      "id": 13073,
+      "count": 64,
+      "name": "THE UNITED EMPIRE"
+    },
+    {
+      "id": 14612,
+      "count": 20,
+      "name": "united empire"
+    }
+  ]
+}
