@@ -1,0 +1,12 @@
+{
+  "file": "20261201021753-00-b5.json",
+  "action": "add_update",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-01T02:18:04+00:00",
+  "response": {
+    "created": true,
+    "id": 256,
+    "url": "https://zonawrestling.net/diretta-live-wwe-raw-del-30-11-2026/#update-256"
+  }
+}
