@@ -1,0 +1,14 @@
+{
+  "file": "20261201235357-08-s9.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T23:54:44+00:00",
+  "response": [
+    {
+      "id": 11483,
+      "count": 41,
+      "name": "CARA NOIR"
+    }
+  ]
+}

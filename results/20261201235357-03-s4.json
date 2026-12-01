@@ -1,0 +1,44 @@
+{
+  "file": "20261201235357-03-s4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T23:54:27+00:00",
+  "response": [
+    {
+      "date": "2026-10-26T15:30:00",
+      "link": "https://zonawrestling.net/risultati-attack-goosebumps-11-2026-seconda-serata/",
+      "title": {
+        "rendered": "RISULTATI: ATTACK! Goosebumps 11 2026, seconda serata"
+      }
+    },
+    {
+      "date": "2026-10-25T15:26:45",
+      "link": "https://zonawrestling.net/risultati-attack-goosebumps-11-2026-prima-serata/",
+      "title": {
+        "rendered": "RISULTATI: ATTACK! Goosebumps 11 2026, prima serata"
+      }
+    },
+    {
+      "date": "2026-05-09T11:06:51",
+      "link": "https://zonawrestling.net/saj-gcw-primi-match-annunciati-per-live-in-milan/",
+      "title": {
+        "rendered": "SAJ/GCW: Primi Match annunciati per &#8220;Live in Milan&#8221;"
+      }
+    },
+    {
+      "date": "2025-08-06T21:00:39",
+      "link": "https://zonawrestling.net/nxt-05-08-2025-neckbreaker/",
+      "title": {
+        "rendered": "NXT 05.08.2025 Neckbreaker"
+      }
+    },
+    {
+      "date": "2025-07-30T16:09:09",
+      "link": "https://zonawrestling.net/nxt-29-07-2025-o-brother-where-art-thou/",
+      "title": {
+        "rendered": "NXT 29.07.2025 O Brother, Where art thou?"
+      }
+    }
+  ]
+}
