@@ -1,0 +1,59 @@
+{
+  "file": "20261201055257-06-t4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T05:53:13+00:00",
+  "response": [
+    {
+      "id": 16709,
+      "count": 163,
+      "name": "penta"
+    },
+    {
+      "id": 9528,
+      "count": 2,
+      "name": "penta el 0m"
+    },
+    {
+      "id": 14258,
+      "count": 0,
+      "name": "Penta El Oscuro"
+    },
+    {
+      "id": 13575,
+      "count": 30,
+      "name": "penta el zero miedo"
+    },
+    {
+      "id": 10153,
+      "count": 1,
+      "name": "penta om"
+    },
+    {
+      "id": 14259,
+      "count": 6,
+      "name": "Penta Oscuro"
+    },
+    {
+      "id": 4458,
+      "count": 12,
+      "name": "Pentagon"
+    },
+    {
+      "id": 11102,
+      "count": 19,
+      "name": "Pentagon Jr"
+    },
+    {
+      "id": 4457,
+      "count": 32,
+      "name": "Pentagón Jr."
+    },
+    {
+      "id": 17299,
+      "count": 1,
+      "name": "Pentagon Junior"
+    }
+  ]
+}

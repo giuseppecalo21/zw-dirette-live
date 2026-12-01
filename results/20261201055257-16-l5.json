@@ -1,0 +1,44 @@
+{
+  "file": "20261201055257-16-l5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T05:53:31+00:00",
+  "response": [
+    {
+      "date": "2026-11-30T21:14:31",
+      "link": "https://zonawrestling.net/wwe-la-compagnia-nega-luso-di-ai-per-il-tributo-a-bronson-reed/",
+      "title": {
+        "rendered": "WWE: La compagnia nega l&#8217;uso di AI per il tributo a Bronson Reed"
+      }
+    },
+    {
+      "date": "2026-11-30T20:01:21",
+      "link": "https://zonawrestling.net/wwe-john-cena-svela-i-sei-match-del-suo-classic-ce-cody-rhodes-contro-zilla-fatu/",
+      "title": {
+        "rendered": "WWE: John Cena svela i sei match del suo Classic, c&#8217;è Cody Rhodes contro Zilla Fatu"
+      }
+    },
+    {
+      "date": "2026-11-30T19:23:34",
+      "link": "https://zonawrestling.net/wwe-lultimo-match-di-rey-mysterio-e-gia-scritto/",
+      "title": {
+        "rendered": "WWE: L&#8217;ultimo match di Rey Mysterio è già scritto?"
+      }
+    },
+    {
+      "date": "2026-11-30T10:23:13",
+      "link": "https://zonawrestling.net/wwe-dave-meltzer-lancia-lallarme-la-compagnia-potrebbe-rivedere-i-piani-per-roman-reigns-e-oba-femi/",
+      "title": {
+        "rendered": "WWE: Dave Meltzer lancia l&#8217;allarme, la compagnia potrebbe rivedere i piani per Roman Reigns e Oba Femi"
+      }
+    },
+    {
+      "date": "2026-11-29T11:33:52",
+      "link": "https://zonawrestling.net/aew-mjf-attacca-i-fan-che-accusano-oba-femi-dopo-la-morte-di-bronson-reed/",
+      "title": {
+        "rendered": "AEW: MJF attacca i fan che accusano Oba Femi dopo la morte di Bronson Reed"
+      }
+    }
+  ]
+}

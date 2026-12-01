@@ -1,0 +1,44 @@
+{
+  "file": "20261201055257-15-l4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T05:53:28+00:00",
+  "response": [
+    {
+      "date": "2026-11-30T19:23:34",
+      "link": "https://zonawrestling.net/wwe-lultimo-match-di-rey-mysterio-e-gia-scritto/",
+      "title": {
+        "rendered": "WWE: L&#8217;ultimo match di Rey Mysterio è già scritto?"
+      }
+    },
+    {
+      "date": "2026-11-29T08:43:50",
+      "link": "https://zonawrestling.net/wwe-rey-mysterio-annuncia-la-data-del-suo-ritiro-sara-in-un-mitico-stadio-messicano/",
+      "title": {
+        "rendered": "WWE: Rey Mysterio annuncia la data del suo ritiro, sarà in un mitico stadio messicano"
+      }
+    },
+    {
+      "date": "2026-11-24T02:28:53",
+      "link": "https://zonawrestling.net/raw-23-11-2026-last-show-before-survivor-series/",
+      "title": {
+        "rendered": "Raw 23.11.2026 Last show before Survivor Series"
+      }
+    },
+    {
+      "date": "2026-11-15T22:11:41",
+      "link": "https://zonawrestling.net/the-miz-a-46-anni-mi-sento-ancora-bene-non-penso-al-ritiro/",
+      "title": {
+        "rendered": "The Miz: “A 46 anni mi sento ancora bene, non penso al ritiro”"
+      }
+    },
+    {
+      "date": "2026-11-06T14:43:20",
+      "link": "https://zonawrestling.net/wwe-rey-mysterio-annuncia-il-ritorno-del-classico-5vs5-a-survivor-series-con-una-formula-nuova/",
+      "title": {
+        "rendered": "WWE: Rey Mysterio annuncia il ritorno del classico 5vs5 a Survivor Series con una formula nuova"
+      }
+    }
+  ]
+}
