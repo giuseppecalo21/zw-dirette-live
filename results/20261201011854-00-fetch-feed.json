@@ -1,0 +1,12 @@
+{
+  "file": "20261201011854-00-fetch-feed.json",
+  "action": "fetch",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T01:19:03+00:00",
+  "response": {
+    "bytes": 40934,
+    "content_type": "application/rss+xml; charset=UTF-8"
+  },
+  "body_file": "20261201011854-00-fetch-feed.body"
+}
