@@ -1,0 +1,95 @@
+{
+  "file": "20261201175313-01-d2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-01T17:53:25+00:00",
+  "response": [
+    {
+      "id": 386451,
+      "date": "2026-11-29T18:59:08",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-29-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 29.11.2026"
+      },
+      "tags": [
+        19043,
+        15124,
+        13939,
+        11604,
+        123,
+        1313,
+        13073,
+        8738
+      ]
+    },
+    {
+      "id": 386363,
+      "date": "2026-11-28T18:54:33",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-28-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 28.11.2026"
+      },
+      "tags": [
+        12275,
+        13939,
+        123,
+        1716,
+        8738,
+        719
+      ]
+    },
+    {
+      "id": 386384,
+      "date": "2026-11-28T04:57:00",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-athens-27-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event Athens 27.11.2026"
+      },
+      "tags": [
+        12275,
+        12571,
+        5761,
+        11899,
+        14162,
+        14713,
+        3587,
+        362
+      ]
+    },
+    {
+      "id": 386310,
+      "date": "2026-11-27T18:54:52",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-27-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 27.11.2026"
+      },
+      "tags": [
+        13939,
+        123,
+        1716,
+        14612,
+        8738,
+        719
+      ]
+    },
+    {
+      "id": 386266,
+      "date": "2026-11-27T06:55:46",
+      "link": "https://zonawrestling.net/risultati-aew-collision-26-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Collision 26.11.2026"
+      },
+      "tags": [
+        15173,
+        11538,
+        15780,
+        9615,
+        2979,
+        15075,
+        359,
+        14305
+      ]
+    }
+  ]
+}
