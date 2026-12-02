@@ -1,0 +1,30 @@
+{
+  "file": "20261202055840-04-g04.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T05:59:05+00:00",
+  "response": [
+    {
+      "date": "2026-11-25T07:15:45",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-24-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 24.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-22T18:57:08",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-live-event-21-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT Live Event 21.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-21T19:55:14",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-live-event-20-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT Live Event 20.11.2026"
+      }
+    }
+  ]
+}

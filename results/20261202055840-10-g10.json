@@ -1,0 +1,54 @@
+{
+  "file": "20261202055840-10-g10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T05:59:20+00:00",
+  "response": [
+    {
+      "id": 14923,
+      "count": 4,
+      "name": "Goddess of Stardom"
+    },
+    {
+      "id": 15007,
+      "count": 15,
+      "name": "Goddesses Of Stardom Tag League"
+    },
+    {
+      "id": 15145,
+      "count": 1,
+      "name": "Neo STARDOM Army"
+    },
+    {
+      "id": 612,
+      "count": 339,
+      "name": "STARDOM"
+    },
+    {
+      "id": 14965,
+      "count": 2,
+      "name": "Stardom Gold Rush"
+    },
+    {
+      "id": 18540,
+      "count": 1,
+      "name": "STARDOM The Conversion"
+    },
+    {
+      "id": 17731,
+      "count": 1,
+      "name": "Stardom To The World 2025"
+    },
+    {
+      "id": 15345,
+      "count": 1,
+      "name": "Wonder of Stardom"
+    },
+    {
+      "id": 15350,
+      "count": 2,
+      "name": "World of Stardom"
+    }
+  ]
+}

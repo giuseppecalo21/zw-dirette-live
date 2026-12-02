@@ -1,0 +1,37 @@
+{
+  "file": "20261202055840-00-g00.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T05:58:52+00:00",
+  "response": [
+    {
+      "date": "2026-11-15T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-14-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 14.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-08T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-07-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 07.11.2026"
+      }
+    },
+    {
+      "date": "2026-10-25T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-24-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 24.10.2026"
+      }
+    },
+    {
+      "date": "2026-10-18T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-17-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 17.10.2026"
+      }
+    }
+  ]
+}

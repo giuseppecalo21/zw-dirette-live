@@ -1,0 +1,44 @@
+{
+  "file": "20261202055840-03-g03.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T05:59:04+00:00",
+  "response": [
+    {
+      "date": "2026-11-13T19:00:00",
+      "link": "https://zonawrestling.net/risultati-mlw-fusion-12-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: MLW Fusion 12.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-12T16:39:33",
+      "link": "https://zonawrestling.net/wwe-stephanie-vaquer-vince-la-pwi-womens-250-2026-il-pallone-doro-del-wrestling-femminile/",
+      "title": {
+        "rendered": "WWE: Stephanie Vaquer vince la PWI Women&#8217;s 250 2026, il &#8220;pallone d&#8217;oro&#8221; del wrestling femminile"
+      }
+    },
+    {
+      "date": "2026-10-31T11:00:00",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-30-ottobre-1-novembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: NXT Halloween Havoc, Rey del Inframundo, Goddesses of STARDOM e tanto altro"
+      }
+    },
+    {
+      "date": "2026-10-29T21:29:09",
+      "link": "https://zonawrestling.net/risultati-stardom-crimson-nightmare-2026/",
+      "title": {
+        "rendered": "RISULTATI: STARDOM Crimson Nightmare 2026"
+      }
+    },
+    {
+      "date": "2026-10-23T06:33:58",
+      "link": "https://zonawrestling.net/risultati-mlw-fusion-22-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: MLW Fusion 22.10.2026"
+      }
+    }
+  ]
+}

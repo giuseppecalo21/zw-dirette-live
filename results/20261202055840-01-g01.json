@@ -1,0 +1,37 @@
+{
+  "file": "20261202055840-01-g01.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T05:58:56+00:00",
+  "response": [
+    {
+      "date": "2026-11-08T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-07-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 07.11.2026"
+      }
+    },
+    {
+      "date": "2026-10-11T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-10-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 10.10.2026"
+      }
+    },
+    {
+      "date": "2026-10-06T18:17:29",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-03-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 03.10.2026"
+      }
+    },
+    {
+      "date": "2025-12-09T11:26:07",
+      "link": "https://zonawrestling.net/nwa-ufficiale-il-rematch-tra-mason-e-latimer-per-la-ten-pounds-of-gold/",
+      "title": {
+        "rendered": "NWA: Ufficiale il rematch tra Mason e Latimer per la Ten Pounds of Gold"
+      }
+    }
+  ]
+}

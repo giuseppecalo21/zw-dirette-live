@@ -1,0 +1,14 @@
+{
+  "file": "20261202055840-21-g21.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T05:59:30+00:00",
+  "response": [
+    {
+      "id": 12820,
+      "count": 10,
+      "name": "SUZU SUZUKI"
+    }
+  ]
+}
