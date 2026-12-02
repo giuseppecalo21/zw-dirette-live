@@ -1,0 +1,20 @@
+{
+  "file": "20261202175807-00-risultato-1.json",
+  "action": "create_post_image",
+  "http_status": 0,
+  "ok": false,
+  "processed_at": "2026-12-02T17:58:57+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 386639,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/12/02/risultati-njpw-world-tag-league-02-12-2026.jpg"
+    },
+    "post": {
+      "error": "creazione articolo HTTP 0",
+      "response": {
+        "error": "The read operation timed out"
+      }
+    }
+  }
+}
