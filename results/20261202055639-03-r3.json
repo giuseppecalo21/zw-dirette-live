@@ -1,0 +1,12 @@
+{
+  "file": "20261202055639-03-r3.json",
+  "action": "fetch",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T05:56:59+00:00",
+  "response": {
+    "bytes": 129874,
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "body_file": "20261202055639-03-r3.body"
+}

@@ -1,0 +1,129 @@
+{
+  "file": "20261202055639-00-d0.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T05:56:57+00:00",
+  "response": [
+    {
+      "id": 386568,
+      "date": "2026-12-01T18:55:37",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 01.12.2026"
+      }
+    },
+    {
+      "id": 386542,
+      "date": "2026-12-01T07:05:47",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Raw 30.11.2026"
+      }
+    },
+    {
+      "id": 386545,
+      "date": "2026-11-30T02:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: TWE Chattanooga Turkey Bowl 2026"
+      }
+    },
+    {
+      "id": 386501,
+      "date": "2026-11-30T01:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ACW November Reign 2026"
+      }
+    },
+    {
+      "id": 386469,
+      "date": "2026-11-30T00:59:39",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Mystery Wrestling 31 28.11.2026"
+      }
+    },
+    {
+      "id": 386465,
+      "date": "2026-11-30T00:56:27",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Sábado de Coliseo 28.11.2026"
+      }
+    },
+    {
+      "id": 386594,
+      "date": "2026-11-29T23:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: BZW Alcatraz 2 2026"
+      }
+    },
+    {
+      "id": 386451,
+      "date": "2026-11-29T18:59:08",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 29.11.2026"
+      }
+    },
+    {
+      "id": 386448,
+      "date": "2026-11-29T18:57:04",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AAA on FOX 28.11.2026"
+      }
+    },
+    {
+      "id": 386437,
+      "date": "2026-11-29T12:45:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Milano Wrestling \"Rissa Reale 2026\" 28.11.2026"
+      }
+    },
+    {
+      "id": 386375,
+      "date": "2026-11-28T23:54:47",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Survivor Series WarGames 2026"
+      }
+    },
+    {
+      "id": 386454,
+      "date": "2026-11-28T20:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ROH Black Friday 27.11.2026"
+      }
+    },
+    {
+      "id": 386363,
+      "date": "2026-11-28T18:54:33",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 28.11.2026"
+      }
+    },
+    {
+      "id": 386359,
+      "date": "2026-11-28T12:55:55",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Leyenda Azul 2026"
+      }
+    },
+    {
+      "id": 386338,
+      "date": "2026-11-28T06:55:35",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE SmackDown 27.11.2026"
+      }
+    }
+  ]
+}
