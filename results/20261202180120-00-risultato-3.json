@@ -1,0 +1,33 @@
+{
+  "file": "20261202180120-00-risultato-3.json",
+  "action": "create_post_image",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-02T18:02:24+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 386643,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/12/02/risultati-cmll-lunes-clasico-30-11-2026.png"
+    },
+    "post": {
+      "id": 386644,
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-30-11-2026/",
+      "slug": "risultati-cmll-lunes-clasico-30-11-2026",
+      "date": "2026-12-01T20:00:00",
+      "featured_media": 386643,
+      "categories": [
+        16187,
+        2
+      ],
+      "tags": [
+        112,
+        953,
+        239,
+        260
+      ],
+      "title": "RISULTATI: CMLL Lunes Clásico 30.11.2026"
+    }
+  }
+}
