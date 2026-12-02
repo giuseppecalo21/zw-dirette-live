@@ -1,0 +1,49 @@
+{
+  "file": "20261202175408-18-t19.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T17:54:53+00:00",
+  "response": [
+    {
+      "id": 386465,
+      "date": "2026-11-30T00:56:27",
+      "link": "https://zonawrestling.net/risultati-cmll-sabado-de-coliseo-28-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Sábado de Coliseo 28.11.2026"
+      }
+    },
+    {
+      "id": 386110,
+      "date": "2026-11-24T12:59:18",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-23-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 23.11.2026"
+      }
+    },
+    {
+      "id": 386040,
+      "date": "2026-11-23T12:59:52",
+      "link": "https://zonawrestling.net/risultati-cmll-domingo-familiar-22-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Domingo Familiar 22.11.2026"
+      }
+    },
+    {
+      "id": 385983,
+      "date": "2026-11-22T18:59:22",
+      "link": "https://zonawrestling.net/risultati-cmll-sabado-de-coliseo-21-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Sábado de Coliseo 21.11.2026"
+      }
+    },
+    {
+      "id": 385898,
+      "date": "2026-11-19T23:56:00",
+      "link": "https://zonawrestling.net/dynamite-18-11-2026-sorprese-continentali/",
+      "title": {
+        "rendered": "Dynamite 18.11.2026 Sorprese Continentali"
+      }
+    }
+  ]
+}

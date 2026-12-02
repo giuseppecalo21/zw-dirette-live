@@ -1,0 +1,49 @@
+{
+  "file": "20261202175408-20-t21.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T17:55:02+00:00",
+  "response": [
+    {
+      "id": 386437,
+      "date": "2026-11-29T12:45:00",
+      "link": "https://zonawrestling.net/risultati-milano-wrestling-rissa-reale-2026-28-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: Milano Wrestling &#8220;Rissa Reale 2026&#8221; 28.11.2026"
+      }
+    },
+    {
+      "id": 386428,
+      "date": "2026-11-29T11:10:32",
+      "link": "https://zonawrestling.net/wwe-logan-paul-fatica-ad-accettare-la-morte-di-bronson-reed-e-saluta-lamico-con-un-messaggio-straziante/",
+      "title": {
+        "rendered": "WWE: Logan Paul fatica ad accettare la morte di Bronson Reed e saluta l&#8217;amico con un messaggio straziante"
+      }
+    },
+    {
+      "id": 386260,
+      "date": "2026-11-28T17:00:00",
+      "link": "https://zonawrestling.net/game-of-thrones-la-favolosa-chimica-tra-mercedes-mone-e-jay-white/",
+      "title": {
+        "rendered": "Game of Thrones: La favolosa &#8220;chimica&#8221; tra Mercedes Mone e Jay White"
+      }
+    },
+    {
+      "id": 386344,
+      "date": "2026-11-28T09:46:27",
+      "link": "https://zonawrestling.net/wwe-il-wrestling-piange-bronson-reed-la-compagnia-lo-ricorda-con-un-toccante-doppio-tributo/",
+      "title": {
+        "rendered": "WWE: Il wrestling piange Bronson Reed, la compagnia lo ricorda con un toccante doppio tributo"
+      }
+    },
+    {
+      "id": 386206,
+      "date": "2026-11-28T08:00:00",
+      "link": "https://zonawrestling.net/perche-la-tna-non-viene-considerata-come-meriterebbe/",
+      "title": {
+        "rendered": "Perché la TNA non viene considerata come meriterebbe?"
+      }
+    }
+  ]
+}

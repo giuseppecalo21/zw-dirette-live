@@ -1,0 +1,49 @@
+{
+  "file": "20261202175408-19-t20.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T17:54:57+00:00",
+  "response": [
+    {
+      "id": 386621,
+      "date": "2026-12-02T12:57:04",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-01-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Martes de Arena México 01.12.2026"
+      }
+    },
+    {
+      "id": 386465,
+      "date": "2026-11-30T00:56:27",
+      "link": "https://zonawrestling.net/risultati-cmll-sabado-de-coliseo-28-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Sábado de Coliseo 28.11.2026"
+      }
+    },
+    {
+      "id": 386359,
+      "date": "2026-11-28T12:55:55",
+      "link": "https://zonawrestling.net/risultati-cmll-leyenda-azul-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Leyenda Azul 2026"
+      }
+    },
+    {
+      "id": 386303,
+      "date": "2026-11-27T15:43:04",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-27-29-novembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Survivor Series WarGames, World Tag League, Goddesses of STARDOM e tanto altro"
+      }
+    },
+    {
+      "id": 386110,
+      "date": "2026-11-24T12:59:18",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-23-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 23.11.2026"
+      }
+    }
+  ]
+}

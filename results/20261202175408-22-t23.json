@@ -1,0 +1,49 @@
+{
+  "file": "20261202175408-22-t23.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T17:55:10+00:00",
+  "response": [
+    {
+      "id": 386152,
+      "date": "2026-11-25T08:08:16",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-24-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Martes de Arena México 24.11.2026"
+      }
+    },
+    {
+      "id": 386110,
+      "date": "2026-11-24T12:59:18",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-23-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 23.11.2026"
+      }
+    },
+    {
+      "id": 385707,
+      "date": "2026-11-17T12:55:16",
+      "link": "https://zonawrestling.net/risultati-cmll-revolucion-de-campeones-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Revolución de Campeones 2026"
+      }
+    },
+    {
+      "id": 385307,
+      "date": "2026-11-10T07:30:00",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-09-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 09.11.2026"
+      }
+    },
+    {
+      "id": 384639,
+      "date": "2026-11-03T09:27:32",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-02-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 02.11.2026"
+      }
+    }
+  ]
+}
