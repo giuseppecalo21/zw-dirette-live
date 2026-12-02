@@ -1,0 +1,37 @@
+{
+  "file": "20261202055941-04-g04.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T06:00:01+00:00",
+  "response": [
+    {
+      "date": "2026-11-27T15:43:04",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-27-29-novembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Survivor Series WarGames, World Tag League, Goddesses of STARDOM e tanto altro"
+      }
+    },
+    {
+      "date": "2026-11-25T13:56:30",
+      "link": "https://zonawrestling.net/nxt-24-11-2026-non-supererai-mai-il-liceo/",
+      "title": {
+        "rendered": "NXT 24.11.2026 Non supererai mai il liceo"
+      }
+    },
+    {
+      "date": "2026-11-25T10:36:53",
+      "link": "https://zonawrestling.net/wwe-mason-rook-e-il-nuovo-sfidante-numero-uno-allnxt-championship/",
+      "title": {
+        "rendered": "WWE: Mason Rook è il nuovo sfidante numero uno all&#8217;NXT Championship"
+      }
+    },
+    {
+      "date": "2026-11-25T07:15:45",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-24-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 24.11.2026"
+      }
+    }
+  ]
+}

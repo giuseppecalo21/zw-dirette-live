@@ -1,0 +1,37 @@
+{
+  "file": "20261202055941-03-g03.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T05:59:57+00:00",
+  "response": [
+    {
+      "date": "2026-11-26T14:32:59",
+      "link": "https://zonawrestling.net/wwe-due-donne-di-nxt-verso-il-main-roster/",
+      "title": {
+        "rendered": "WWE: Due donne di NXT verso il main roster?"
+      }
+    },
+    {
+      "date": "2026-11-25T13:56:30",
+      "link": "https://zonawrestling.net/nxt-24-11-2026-non-supererai-mai-il-liceo/",
+      "title": {
+        "rendered": "NXT 24.11.2026 Non supererai mai il liceo"
+      }
+    },
+    {
+      "date": "2026-11-25T10:11:29",
+      "link": "https://zonawrestling.net/wwe-izzi-dame-e-la-nuova-nxt-womens-north-american-champion/",
+      "title": {
+        "rendered": "WWE: Izzi Dame è la nuova NXT Women’s North American Champion"
+      }
+    },
+    {
+      "date": "2026-11-25T07:15:45",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-24-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 24.11.2026"
+      }
+    }
+  ]
+}
