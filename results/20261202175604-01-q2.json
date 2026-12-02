@@ -1,0 +1,44 @@
+{
+  "file": "20261202175604-01-q2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-02T17:56:18+00:00",
+  "response": [
+    {
+      "date": "2026-11-27T21:00:00",
+      "link": "https://zonawrestling.net/risultati-tna-impact-26-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 26.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-27T15:43:04",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-27-29-novembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Survivor Series WarGames, World Tag League, Goddesses of STARDOM e tanto altro"
+      }
+    },
+    {
+      "date": "2026-11-23T01:30:00",
+      "link": "https://zonawrestling.net/risultati-beyond-wrestling-rent-free-2026/",
+      "title": {
+        "rendered": "RISULTATI: Beyond Wrestling Rent Free 2026"
+      }
+    },
+    {
+      "date": "2026-11-20T15:34:18",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026-2/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-20T15:33:33",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    }
+  ]
+}
