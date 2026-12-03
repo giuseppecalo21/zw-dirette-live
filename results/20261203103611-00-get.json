@@ -1,0 +1,50 @@
+{
+  "file": "20261203103611-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T10:36:23+00:00",
+  "response": [
+    {
+      "id": 386677,
+      "date": "2026-12-03T11:35:25",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-02-12-2026/",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite 02.12.2026"
+      },
+      "author": 1,
+      "featured_media": 386678,
+      "categories": [
+        10805,
+        2
+      ],
+      "tags": [
+        11389,
+        12275,
+        15780,
+        12537,
+        15347,
+        11054,
+        16054,
+        3332
+      ]
+    },
+    {
+      "id": 386651,
+      "date": "2026-12-03T02:04:28",
+      "status": "publish",
+      "link": "https://zonawrestling.net/diretta-live-aew-dynamite-del-02-12-2026/",
+      "title": {
+        "raw": "DIRETTA LIVE: AEW Dynamite del 02.12.2026"
+      },
+      "author": 1,
+      "featured_media": 319727,
+      "categories": [
+        10805,
+        45
+      ],
+      "tags": []
+    }
+  ]
+}
