@@ -10,3 +10,6 @@ Ora: 03/12/2026 06:58 (ora italiana). Canale: Make (scenario 9888949). La chiama
 - NWA Powerrr 28.11 → già pubblicato (giro precedente).
 
 Nota tecnica: il clone locale era in HEAD staccato e zw.py dava "push fallito"; risolto con checkout del ramo main.
+
+## Aggiunta 03/12/2026 11:36 (su richiesta di Giuseppe)
+- AEW Dynamite 02.12 → PUBBLICATO via Make: https://zonawrestling.net/risultati-aew-dynamite-02-12-2026/ (ID 386677, autore 1, immagine 386678, categorie 2+10805). Make ha risposto "Bad Gateway" ma l'articolo è stato creato una sola volta (verificato).
