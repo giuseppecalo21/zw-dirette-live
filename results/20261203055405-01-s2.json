@@ -1,0 +1,51 @@
+{
+  "file": "20261203055405-01-s2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T05:54:17+00:00",
+  "response": [
+    {
+      "date": "2026-12-02T14:29:03",
+      "link": "https://zonawrestling.net/nxt-01-12-2026-zilla-fatu-non-e-pronto-per-il-main-roster/",
+      "title": {
+        "rendered": "NXT 01.12.2026 Zilla Fatu non è pronto per il Main Roster"
+      }
+    },
+    {
+      "date": "2026-12-02T07:20:51",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-01-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 01.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-26T06:56:51",
+      "link": "https://zonawrestling.net/risultati-wwe-main-event-25-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Main Event 25.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-14T00:53:55",
+      "link": "https://zonawrestling.net/risultati-wwe-main-event-12-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Main Event 12.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-05T12:54:20",
+      "link": "https://zonawrestling.net/risultati-wwe-evolve-04-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Evolve 04.11.2026"
+      }
+    },
+    {
+      "date": "2026-10-29T04:30:00",
+      "link": "https://zonawrestling.net/risultati-wwe-evolve-28-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Evolve 28.10.2026"
+      }
+    }
+  ]
+}

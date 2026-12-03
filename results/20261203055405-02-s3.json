@@ -1,0 +1,44 @@
+{
+  "file": "20261203055405-02-s3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T05:54:20+00:00",
+  "response": [
+    {
+      "date": "2026-12-02T00:18:53",
+      "link": "https://zonawrestling.net/wwe-messo-sotto-contratto-il-figlio-di-tatanka/",
+      "title": {
+        "rendered": "WWE: Messo sotto contratto il figlio di Tatanka"
+      }
+    },
+    {
+      "date": "2026-11-26T08:00:00",
+      "link": "https://zonawrestling.net/punk-costera-la-vittoria-al-team-u-s-a/",
+      "title": {
+        "rendered": "Punk costerà la vittoria al team U.S.A.?"
+      }
+    },
+    {
+      "date": "2026-11-21T19:55:14",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-live-event-20-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT Live Event 20.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-21T09:32:57",
+      "link": "https://zonawrestling.net/smackdown-20-11-2026-ce-chi-dice-no/",
+      "title": {
+        "rendered": "SmackDown 20.11.2026 C&#8217;è chi dice no"
+      }
+    },
+    {
+      "date": "2026-11-14T10:40:00",
+      "link": "https://zonawrestling.net/smackdown-13-11-2026-dove-finito-il-demone/",
+      "title": {
+        "rendered": "SmackDown 13.11.2026 Dov&#8217;è finito il demone?"
+      }
+    }
+  ]
+}

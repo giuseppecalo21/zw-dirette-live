@@ -1,0 +1,30 @@
+{
+  "file": "20261203055405-00-s1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T05:54:14+00:00",
+  "response": [
+    {
+      "date": "2026-11-20T15:34:18",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026-2/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-20T15:33:33",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-19T05:30:00",
+      "link": "https://zonawrestling.net/risultati-wwe-evolve-18-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Evolve 18.11.2026"
+      }
+    }
+  ]
+}
