@@ -1,0 +1,44 @@
+{
+  "file": "20261203103230-00-q-dup.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T10:32:39+00:00",
+  "response": [
+    {
+      "id": 386652,
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Evolve 02.12.2026"
+      }
+    },
+    {
+      "id": 386640,
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 02.12.2026"
+      }
+    },
+    {
+      "id": 386621,
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Martes de Arena México 01.12.2026"
+      }
+    },
+    {
+      "id": 386606,
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE NXT 01.12.2026"
+      }
+    },
+    {
+      "id": 386646,
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open RI (Beyond Wrestling) 30.11.2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "20261203103230-02-q-ospreay.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T10:32:43+00:00",
+  "response": [
+    {
+      "date": "2026-12-03T10:32:47",
+      "link": "https://zonawrestling.net/aew-kyle-fletcher-conquista-una-nuova-opportunita-per-laew-world-championship/",
+      "title": {
+        "rendered": "AEW: Kyle Fletcher conquista una nuova opportunità per l’AEW World Championship"
+      }
+    },
+    {
+      "date": "2026-12-03T10:07:13",
+      "link": "https://zonawrestling.net/aew-la-compagnia-rende-omaggio-a-bronson-reed-con-un-toccante-video-tributo/",
+      "title": {
+        "rendered": "AEW: La compagnia rende omaggio a Bronson Reed con un toccante video tributo"
+      }
+    },
+    {
+      "date": "2026-12-03T09:47:15",
+      "link": "https://zonawrestling.net/aew-will-ospreay-lascia-vacante-laew-world-championship/",
+      "title": {
+        "rendered": "AEW: Will Ospreay lascia vacante l’AEW World Championship"
+      }
+    },
+    {
+      "date": "2026-12-01T21:53:09",
+      "link": "https://zonawrestling.net/wwe-la-risposta-ufficiale-della-compagnia-al-mancato-omaggio-a-bronson-reed-a-raw/",
+      "title": {
+        "rendered": "WWE: La risposta della compagnia al mancato omaggio a Bronson Reed a Raw"
+      }
+    },
+    {
+      "date": "2026-11-30T08:00:00",
+      "link": "https://zonawrestling.net/levoluzione-mancata-di-mjf/",
+      "title": {
+        "rendered": "L’evoluzione mancata di MJF"
+      }
+    }
+  ]
+}
