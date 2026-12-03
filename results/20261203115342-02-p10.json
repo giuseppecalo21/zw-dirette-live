@@ -1,0 +1,19 @@
+{
+  "file": "20261203115342-02-p10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T11:53:58+00:00",
+  "response": [
+    {
+      "id": 2409,
+      "count": 45,
+      "name": "NAOMICHI MARUFUJI"
+    },
+    {
+      "id": 7800,
+      "count": 3,
+      "name": "NAOMICHI MARUFUJI &amp; TORU YANO"
+    }
+  ]
+}

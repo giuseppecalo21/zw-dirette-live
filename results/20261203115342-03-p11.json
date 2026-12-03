@@ -1,0 +1,24 @@
+{
+  "file": "20261203115342-03-p11.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T11:53:59+00:00",
+  "response": [
+    {
+      "id": 651,
+      "count": 103,
+      "name": "kenta"
+    },
+    {
+      "id": 833,
+      "count": 10,
+      "name": "KENTA KOBASHI"
+    },
+    {
+      "id": 1854,
+      "count": 2,
+      "name": "Kenta Kobayashi"
+    }
+  ]
+}

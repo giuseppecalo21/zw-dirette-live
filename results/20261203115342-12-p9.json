@@ -1,0 +1,14 @@
+{
+  "file": "20261203115342-12-p9.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T11:54:13+00:00",
+  "response": [
+    {
+      "id": 14840,
+      "count": 10,
+      "name": "kenoh"
+    }
+  ]
+}
