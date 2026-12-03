@@ -1,0 +1,29 @@
+{
+  "file": "20261203103311-06-tg-mjf.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T10:33:27+00:00",
+  "response": [
+    {
+      "id": 18578,
+      "count": 1,
+      "name": "#MJF"
+    },
+    {
+      "id": 11054,
+      "count": 652,
+      "name": "MJF"
+    },
+    {
+      "id": 15285,
+      "count": 2,
+      "name": "MJF DAY"
+    },
+    {
+      "id": 14009,
+      "count": 3,
+      "name": "MJF promo"
+    }
+  ]
+}
