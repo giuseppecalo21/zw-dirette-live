@@ -1,0 +1,24 @@
+{
+  "file": "20261203115655-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-03T11:57:05+00:00",
+  "response": [
+    {
+      "id": 386680,
+      "date": "2026-11-29T11:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-noah-jr-grand-prix-2026-finale/",
+      "title": {
+        "raw": "RISULTATI: NOAH Jr. Grand Prix 2026 (finale)"
+      },
+      "author": 1,
+      "featured_media": 386681,
+      "categories": [
+        15876,
+        2
+      ]
+    }
+  ]
+}
