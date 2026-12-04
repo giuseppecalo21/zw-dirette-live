@@ -1,0 +1,44 @@
+{
+  "file": "20261204235317-03-q4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T23:53:42+00:00",
+  "response": [
+    {
+      "date": "2026-11-07T16:48:47",
+      "link": "https://zonawrestling.net/risultati-wwe-crown-jewel-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Crown Jewel 2026"
+      }
+    },
+    {
+      "date": "2026-11-05T13:22:10",
+      "link": "https://zonawrestling.net/wwe-niente-rilancio-per-giulia-perde-anche-a-main-event-contro-nia-jax/",
+      "title": {
+        "rendered": "WWE: Niente rilancio per Giulia, perde anche a Main Event contro Nia Jax"
+      }
+    },
+    {
+      "date": "2026-10-30T06:36:22",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-29-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event 29.10.2026"
+      }
+    },
+    {
+      "date": "2026-10-25T13:37:12",
+      "link": "https://zonawrestling.net/smackdown-23-10-2026-il-killer-del-legend-killer/",
+      "title": {
+        "rendered": "SmackDown 23.10.2026 Il killer del Legend Killer"
+      }
+    },
+    {
+      "date": "2026-10-13T08:00:00",
+      "link": "https://zonawrestling.net/wwe-money-in-the-bank-2026-review/",
+      "title": {
+        "rendered": "WWE: Money in the Bank 2026 &#8211; Review"
+      }
+    }
+  ]
+}
