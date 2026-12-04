@@ -1,0 +1,44 @@
+{
+  "file": "20261204235448-04-s5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T23:55:16+00:00",
+  "response": [
+    {
+      "date": "2026-11-19T08:00:00",
+      "link": "https://zonawrestling.net/una-direzione-per-iyo-sky/",
+      "title": {
+        "rendered": "Una direzione per Iyo Sky"
+      }
+    },
+    {
+      "date": "2026-11-14T00:53:55",
+      "link": "https://zonawrestling.net/risultati-wwe-main-event-12-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Main Event 12.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-09T10:51:48",
+      "link": "https://zonawrestling.net/wwe-damian-priest-e-lola-vice-conquistano-il-red-carpet-del-nuovo-film-netflix-steps/",
+      "title": {
+        "rendered": "WWE: Damian Priest e Lola Vice conquistano il red carpet del nuovo film Netflix &#8220;Steps&#8221;"
+      }
+    },
+    {
+      "date": "2026-11-07T00:54:34",
+      "link": "https://zonawrestling.net/risultati-wwe-road-to-survivor-series-06-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Road to Survivor Series 06.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-06T13:20:00",
+      "link": "https://zonawrestling.net/risultati-wwe-road-to-survivor-series-05-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Road to Survivor Series 05.11.2026"
+      }
+    }
+  ]
+}
