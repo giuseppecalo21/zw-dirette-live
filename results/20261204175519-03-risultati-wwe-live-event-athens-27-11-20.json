@@ -1,0 +1,31 @@
+{
+  "file": "20261204175519-03-risultati-wwe-live-event-athens-27-11-20.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:55:30+00:00",
+  "response": [
+    {
+      "id": 386384,
+      "date": "2026-11-28T04:57:00",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-athens-27-11-2026/",
+      "content": {
+        "raw": "<!-- wp:paragraph -->\n<p>La <strong>WWE</strong> ha tenuto un live event della tournée Road to Survivor Series il 27 novembre all'Akins Ford Arena di Athens, in Georgia. Nel main event <strong>Sami Zayn</strong> mantiene il WWE Undisputed Championship contro <strong>Kevin Owens</strong> e <strong>Gunther</strong>; la serata si apre con il ten-bell salute in onore di <strong>Bronson Reed</strong>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Tutti i risultati del live event di Athens</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Bronson Reed</strong> viene ricordato con il ten-bell salute</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><strong>Danhausen</strong> batte <strong>Kit Wilson</strong></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><strong>Elijah Holyfield</strong> batte <strong>Kit Wilson</strong></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>WWE Tag Team Championship: <strong>The MFT</strong> (<strong>Tama Tonga</strong> e <strong>Talla Tonga</strong>) (c) battono <strong>Bakusai</strong> (<strong>Shinsuke Nakamura</strong> e <strong>Kyoki</strong>) e mantengono i titoli</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>WWE Women's Intercontinental Championship: <strong>Iyo Sky</strong> (c) batte <strong>Sol Ruca</strong> e <strong>Lyra Valkyria</strong> e mantiene il titolo</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><strong>Giulia</strong> batte <strong>Blake Monroe</strong></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>WWE Intercontinental Championship: <strong>Ethan Page</strong> (c) batte <strong>Chad Gable</strong> e mantiene il titolo</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>WWE Undisputed Championship: <strong>Sami Zayn</strong> (c) batte <strong>Kevin Owens</strong> e <strong>Gunther</strong> e mantiene il titolo</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Il ten-bell salute per Bronson Reed</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>La serata si apre con il tradizionale omaggio dei dieci rintocchi di campana in memoria di <strong>Bronson Reed</strong>. Dopo la sua scomparsa <a href=\"https://zonawrestling.net/wwe-triple-h-riunisce-wrestler-e-staff-dopo-la-morte-di-bronson-reed-per-smentire-voci/\">Triple H ha riunito wrestler e staff</a> e lo ha ricordato pubblicamente, mentre in Giappone i <strong>TMDK</strong> gli hanno reso omaggio <a href=\"https://zonawrestling.net/risultati-njpw-world-tag-league-28-11-2026/\">alla World Tag League</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sami Zayn resiste a Kevin Owens e Gunther</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Nel main event <strong>Sami Zayn</strong> difende il titolo contro due avversari e lo conserva. Solo poche settimane fa <a href=\"https://zonawrestling.net/wwe-kevin-owens-lancia-un-avvertimento-a-sami-zayn-il-suo-regno-da-campione-e-agli-sgoccioli/\">Kevin Owens aveva avvertito Zayn</a> che il suo regno da campione era agli sgoccioli. Mantengono le cinture anche gli <strong>MFT</strong>, <strong>Iyo Sky</strong> ed <strong>Ethan Page</strong>.</p>\n<!-- /wp:paragraph -->"
+      },
+      "categories": [
+        2,
+        53
+      ],
+      "tags": [
+        12275,
+        12571,
+        5761,
+        11899,
+        14162,
+        14713,
+        3587,
+        362
+      ]
+    }
+  ]
+}
