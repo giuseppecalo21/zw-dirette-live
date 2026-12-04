@@ -1,0 +1,44 @@
+{
+  "file": "20261204115436-00-l-haley.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T11:54:48+00:00",
+  "response": [
+    {
+      "date": "2026-12-04T00:32:38",
+      "link": "https://zonawrestling.net/tony-khan-su-bronson-reed-il-tributo-era-una-scelta-ovvia-molti-qui-erano-legati-a-lui/",
+      "title": {
+        "rendered": "Tony Khan su Bronson Reed: &#8220;Il tributo era una scelta ovvia, molti qui erano legati a lui&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-03T11:29:23",
+      "link": "https://zonawrestling.net/wwe-cresce-la-richiesta-di-un-omaggio-a-bronson-reed-in-australia-il-governo-australiano-offre-supporto-alla-famiglia/",
+      "title": {
+        "rendered": "WWE: Cresce la richiesta di un omaggio a Bronson Reed in Australia, il governo australiano offre supporto alla famiglia"
+      }
+    },
+    {
+      "date": "2026-12-02T08:00:00",
+      "link": "https://zonawrestling.net/unaltra-vita-omaggio-a-bronson-reed/",
+      "title": {
+        "rendered": "Un’altra vita: omaggio a Bronson Reed"
+      }
+    },
+    {
+      "date": "2026-12-01T21:53:09",
+      "link": "https://zonawrestling.net/wwe-la-risposta-ufficiale-della-compagnia-al-mancato-omaggio-a-bronson-reed-a-raw/",
+      "title": {
+        "rendered": "WWE: La risposta della compagnia al mancato omaggio a Bronson Reed a Raw"
+      }
+    },
+    {
+      "date": "2026-12-01T18:36:25",
+      "link": "https://zonawrestling.net/wwe-nessun-divieto-di-ricordare-bronson-reed-a-raw-eppure-nessun-segmento-dedicato/",
+      "title": {
+        "rendered": "WWE: Nessun divieto di ricordare Bronson Reed a Raw, eppure nessun segmento dedicato"
+      }
+    }
+  ]
+}

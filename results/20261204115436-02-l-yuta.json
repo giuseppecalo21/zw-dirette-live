@@ -1,0 +1,44 @@
+{
+  "file": "20261204115436-02-l-yuta.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T11:54:54+00:00",
+  "response": [
+    {
+      "date": "2026-10-22T09:34:22",
+      "link": "https://zonawrestling.net/dynamite-21-10-2026-il-giorno-dei-tradimenti/",
+      "title": {
+        "rendered": "Dynamite 21.10.2026 Il giorno dei tradimenti"
+      }
+    },
+    {
+      "date": "2026-10-11T10:13:28",
+      "link": "https://zonawrestling.net/collision-10-10-2026-nessuno-ama-questa-roba-come-noi/",
+      "title": {
+        "rendered": "Collision 10.10.2026 Nessuno ama questa roba come noi"
+      }
+    },
+    {
+      "date": "2026-10-04T13:28:00",
+      "link": "https://zonawrestling.net/collision-03-10-2026-ci-vediamo-a-parigi/",
+      "title": {
+        "rendered": "Collision 03.10.2026 Ci vediamo a Parigi"
+      }
+    },
+    {
+      "date": "2026-10-04T06:16:14",
+      "link": "https://zonawrestling.net/risultati-aew-collision-03-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Collision 03.10.2026"
+      }
+    },
+    {
+      "date": "2026-09-13T14:40:40",
+      "link": "https://zonawrestling.net/collision-12-09-2026-una-serata-per-butcher/",
+      "title": {
+        "rendered": "Collision 12.09.2026 Una serata per Butcher"
+      }
+    }
+  ]
+}

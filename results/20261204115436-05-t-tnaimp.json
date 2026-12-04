@@ -1,0 +1,14 @@
+{
+  "file": "20261204115436-05-t-tnaimp.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T11:54:57+00:00",
+  "response": [
+    {
+      "id": 16068,
+      "count": 68,
+      "name": "TNA iMPACT"
+    }
+  ]
+}
