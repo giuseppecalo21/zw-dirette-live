@@ -1,0 +1,44 @@
+{
+  "file": "20261204115326-06-l-revolver.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T11:53:57+00:00",
+  "response": [
+    {
+      "date": "2026-11-20T15:34:18",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026-2/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-20T15:33:33",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    },
+    {
+      "date": "2026-10-26T22:00:00",
+      "link": "https://zonawrestling.net/risultati-etu-show-me-vol-1-2026/",
+      "title": {
+        "rendered": "RISULTATI: ETU Show Me Vol. 1 2026"
+      }
+    },
+    {
+      "date": "2026-10-25T21:26:23",
+      "link": "https://zonawrestling.net/risultati-revolver-jerry-lynn-invitational-2026/",
+      "title": {
+        "rendered": "RISULTATI: REVOLVER Jerry Lynn Invitational 2026"
+      }
+    },
+    {
+      "date": "2026-10-05T08:42:50",
+      "link": "https://zonawrestling.net/wwe-monica-monroe-nuova-campionessa-id-booker-t-consegna-il-contratto-ad-un-nuovo-talento/",
+      "title": {
+        "rendered": "WWE: Monica Monroe nuova campionessa ID, Booker T consegna il contratto ad un nuovo talento"
+      }
+    }
+  ]
+}

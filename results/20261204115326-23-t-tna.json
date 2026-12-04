@@ -1,0 +1,59 @@
+{
+  "file": "20261204115326-23-t-tna.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T11:54:13+00:00",
+  "response": [
+    {
+      "id": 17167,
+      "count": 1,
+      "name": "#NBXTNA."
+    },
+    {
+      "id": 16687,
+      "count": 86,
+      "name": "#NXTNA"
+    },
+    {
+      "id": 17864,
+      "count": 1,
+      "name": "#NXTvsTNA"
+    },
+    {
+      "id": 16800,
+      "count": 3,
+      "name": "#TNA"
+    },
+    {
+      "id": 16810,
+      "count": 2,
+      "name": "#TNABFG"
+    },
+    {
+      "id": 19124,
+      "count": 0,
+      "name": "#TNAiMP"
+    },
+    {
+      "id": 16080,
+      "count": 350,
+      "name": "#TNAiMPACT"
+    },
+    {
+      "id": 17872,
+      "count": 0,
+      "name": "#TNAiMPACTCross The Line"
+    },
+    {
+      "id": 18528,
+      "count": 1,
+      "name": "#TNAiMPACTl"
+    },
+    {
+      "id": 18796,
+      "count": 1,
+      "name": "#TNALockDown"
+    }
+  ]
+}

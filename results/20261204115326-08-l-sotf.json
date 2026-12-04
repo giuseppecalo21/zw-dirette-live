@@ -1,0 +1,44 @@
+{
+  "file": "20261204115326-08-l-sotf.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T11:54:01+00:00",
+  "response": [
+    {
+      "date": "2026-11-28T20:00:00",
+      "link": "https://zonawrestling.net/risultati-roh-black-friday-27-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH Black Friday 27.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-21T19:14:21",
+      "link": "https://zonawrestling.net/risultati-roh-fortnite-to-final-battle-20-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH Fortnight to Final Battle 20.11.2026"
+      }
+    },
+    {
+      "date": "2026-10-16T17:00:00",
+      "link": "https://zonawrestling.net/chronicles-of-ring-of-honor-05/",
+      "title": {
+        "rendered": "Chronicles of Ring of Honor #05"
+      }
+    },
+    {
+      "date": "2026-08-13T10:38:20",
+      "link": "https://zonawrestling.net/aew-kris-statlander-e-hikaru-shida-sfidano-maya-world-per-il-tbs-championship/",
+      "title": {
+        "rendered": "AEW: Kris Statlander e Hikaru Shida sfidano Maya World per il TBS Championship"
+      }
+    },
+    {
+      "date": "2026-07-12T07:52:50",
+      "link": "https://zonawrestling.net/aew-buona-la-prima-per-hikaru-shida-campionessa-ma-a-fine-match-serve-qualcuno-per-fermarla/",
+      "title": {
+        "rendered": "AEW: Buona la prima per Hikaru Shida campionessa, ma a fine match serve qualcuno per fermarla"
+      }
+    }
+  ]
+}
