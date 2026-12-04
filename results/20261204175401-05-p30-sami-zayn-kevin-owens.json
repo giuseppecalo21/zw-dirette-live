@@ -1,0 +1,49 @@
+{
+  "file": "20261204175401-05-p30-sami-zayn-kevin-owens.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:29+00:00",
+  "response": [
+    {
+      "id": 386585,
+      "date": "2026-12-04T17:00:00",
+      "link": "https://zonawrestling.net/chronicles-of-ring-of-honor-12/",
+      "title": {
+        "rendered": "Chronicles of Ring of Honor #12"
+      }
+    },
+    {
+      "id": 386700,
+      "date": "2026-12-03T23:05:53",
+      "link": "https://zonawrestling.net/wwe-il-titolo-di-campione-wwe-tornera-in-un-ple-dopo-oltre-quattro-mesi/",
+      "title": {
+        "rendered": "WWE: Il titolo di campione WWE tornerà in un PLE dopo oltre quattro mesi"
+      }
+    },
+    {
+      "id": 386341,
+      "date": "2026-11-28T08:57:51",
+      "link": "https://zonawrestling.net/wwe-kevin-owens-ricorda-bronson-reed-con-un-discorso-commosso-durante-uno-show-dal-vivo/",
+      "title": {
+        "rendered": "WWE: Kevin Owens ricorda Bronson Reed con un discorso commosso durante uno show dal vivo"
+      }
+    },
+    {
+      "id": 386338,
+      "date": "2026-11-28T06:55:35",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-27-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 27.11.2026"
+      }
+    },
+    {
+      "id": 386384,
+      "date": "2026-11-28T04:57:00",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-athens-27-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event Athens 27.11.2026"
+      }
+    }
+  ]
+}

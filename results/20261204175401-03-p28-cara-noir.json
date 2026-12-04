@@ -1,0 +1,49 @@
+{
+  "file": "20261204175401-03-p28-cara-noir.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:21+00:00",
+  "response": [
+    {
+      "id": 386594,
+      "date": "2026-11-29T23:00:00",
+      "link": "https://zonawrestling.net/risultati-bzw-alcatraz-2-2026/",
+      "title": {
+        "rendered": "RISULTATI: BZW Alcatraz 2 2026"
+      }
+    },
+    {
+      "id": 384065,
+      "date": "2026-10-26T21:26:04",
+      "link": "https://zonawrestling.net/risultati-progress-chapter-199-bonestorm-2026/",
+      "title": {
+        "rendered": "RISULTATI: PROGRESS Chapter 199: Bonestorm 2026"
+      }
+    },
+    {
+      "id": 381742,
+      "date": "2026-09-28T10:15:00",
+      "link": "https://zonawrestling.net/risultati-progress-chapter-198-when-september-ends-2026/",
+      "title": {
+        "rendered": "RISULTATI: PROGRESS Chapter 198: When September Ends 2026"
+      }
+    },
+    {
+      "id": 381543,
+      "date": "2026-09-27T22:14:27",
+      "link": "https://zonawrestling.net/progress-malakai-black-perde-il-titolo-contro-cara-noir-e-decide-di-cambiare-nome/",
+      "title": {
+        "rendered": "PROGRESS: Malakai Black perde il titolo contro Cara Noir e decide di cambiare nome"
+      }
+    },
+    {
+      "id": 381032,
+      "date": "2026-09-19T08:46:08",
+      "link": "https://zonawrestling.net/aleister-black-la-wwe-mi-aveva-promesso-mari-e-monti-e-invece-e-stato-un-buco-nellacqua/",
+      "title": {
+        "rendered": "Aleister Black : &#8220;La WWE mi aveva promesso mari e monti e invece é stato un buco nell&#8217;acqua&#8221;"
+      }
+    }
+  ]
+}

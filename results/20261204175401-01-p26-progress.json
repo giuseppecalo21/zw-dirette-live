@@ -1,0 +1,49 @@
+{
+  "file": "20261204175401-01-p26-progress.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:14+00:00",
+  "response": [
+    {
+      "id": 386720,
+      "date": "2026-12-04T10:21:19",
+      "link": "https://zonawrestling.net/tna-heather-volta-le-spalle-a-m-by-elegance-lelegance-brand-e-finito/",
+      "title": {
+        "rendered": "TNA: Heather volta le spalle a M by Elegance, l&#8217;Elegance Brand è finito"
+      }
+    },
+    {
+      "id": 386489,
+      "date": "2026-11-30T17:00:00",
+      "link": "https://zonawrestling.net/lautostrada-del-wrestling-italiano/",
+      "title": {
+        "rendered": "L&#8217;Autostrada del Wrestling italiano"
+      }
+    },
+    {
+      "id": 386594,
+      "date": "2026-11-29T23:00:00",
+      "link": "https://zonawrestling.net/risultati-bzw-alcatraz-2-2026/",
+      "title": {
+        "rendered": "RISULTATI: BZW Alcatraz 2 2026"
+      }
+    },
+    {
+      "id": 386445,
+      "date": "2026-11-29T18:00:00",
+      "link": "https://zonawrestling.net/trick-williams-parla-della-sua-rapida-ascesa-in-wwe-e-della-sua-attesa-di-vendetta-su-sami-zayn/",
+      "title": {
+        "rendered": "WWE: Trick Williams parla della sua rapida ascesa nella federazione e della sua attesa di vendetta su Sami Zayn"
+      }
+    },
+    {
+      "id": 386356,
+      "date": "2026-11-28T11:08:40",
+      "link": "https://zonawrestling.net/wwe-cm-punk-cody-rhodes-e-seth-rollins-le-tensioni-nel-team-usa-esplodono-a-smackdown/",
+      "title": {
+        "rendered": "WWE: CM Punk, Cody Rhodes e Seth Rollins, le tensioni nel Team USA esplodono a SmackDown"
+      }
+    }
+  ]
+}

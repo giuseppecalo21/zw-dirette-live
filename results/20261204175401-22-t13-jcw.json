@@ -1,0 +1,19 @@
+{
+  "file": "20261204175401-22-t13-jcw.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:51+00:00",
+  "response": [
+    {
+      "id": 18187,
+      "count": 2,
+      "name": "JCW"
+    },
+    {
+      "id": 16114,
+      "count": 1,
+      "name": "JCW Title"
+    }
+  ]
+}

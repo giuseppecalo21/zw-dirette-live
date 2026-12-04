@@ -1,0 +1,14 @@
+{
+  "file": "20261204175401-15-t06-shingo-takagi.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:45+00:00",
+  "response": [
+    {
+      "id": 2685,
+      "count": 79,
+      "name": "SHINGO TAKAGI"
+    }
+  ]
+}

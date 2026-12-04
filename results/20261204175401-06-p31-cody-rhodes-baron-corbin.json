@@ -1,0 +1,49 @@
+{
+  "file": "20261204175401-06-p31-cody-rhodes-baron-corbin.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:32+00:00",
+  "response": [
+    {
+      "id": 386396,
+      "date": "2026-11-29T03:01:35",
+      "link": "https://zonawrestling.net/wwe-penta-da-solo-contro-tre-il-team-mexico-batte-il-team-usa-nel-nome-di-bronson-reed/",
+      "title": {
+        "rendered": "WWE: Penta da solo contro tre, il Team Mexico batte il Team USA nel nome di Bronson Reed"
+      }
+    },
+    {
+      "id": 384989,
+      "date": "2026-11-07T19:03:45",
+      "link": "https://zonawrestling.net/crown-jewel-cody-rhodes-stende-randy-orton-con-il-punt-kick-e-viene-fischiato/",
+      "title": {
+        "rendered": "CROWN JEWEL: Cody Rhodes stende Randy Orton con il punt kick e viene fischiato"
+      }
+    },
+    {
+      "id": 384957,
+      "date": "2026-11-07T16:48:47",
+      "link": "https://zonawrestling.net/risultati-wwe-crown-jewel-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Crown Jewel 2026"
+      }
+    },
+    {
+      "id": 383953,
+      "date": "2026-10-25T13:37:12",
+      "link": "https://zonawrestling.net/smackdown-23-10-2026-il-killer-del-legend-killer/",
+      "title": {
+        "rendered": "SmackDown 23.10.2026 Il killer del Legend Killer"
+      }
+    },
+    {
+      "id": 383853,
+      "date": "2026-10-24T09:59:35",
+      "link": "https://zonawrestling.net/wwe-randy-orton-accetta-la-sfida-di-cody-rhodes-sara-last-man-standing-match-a-crown-jewel/",
+      "title": {
+        "rendered": "WWE: Randy Orton accetta la sfida di Cody Rhodes, sarà Last Man Standing Match a Crown Jewel"
+      }
+    }
+  ]
+}

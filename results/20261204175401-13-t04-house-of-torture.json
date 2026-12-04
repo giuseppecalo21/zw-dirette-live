@@ -1,0 +1,14 @@
+{
+  "file": "20261204175401-13-t04-house-of-torture.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:44+00:00",
+  "response": [
+    {
+      "id": 13939,
+      "count": 48,
+      "name": "HOUSE OF TORTURE"
+    }
+  ]
+}

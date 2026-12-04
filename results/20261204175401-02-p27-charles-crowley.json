@@ -1,0 +1,49 @@
+{
+  "file": "20261204175401-02-p27-charles-crowley.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:18+00:00",
+  "response": [
+    {
+      "id": 384292,
+      "date": "2026-10-30T06:34:33",
+      "link": "https://zonawrestling.net/risultati-roh-tv-29-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH TV 29.10.2026"
+      }
+    },
+    {
+      "id": 384065,
+      "date": "2026-10-26T21:26:04",
+      "link": "https://zonawrestling.net/risultati-progress-chapter-199-bonestorm-2026/",
+      "title": {
+        "rendered": "RISULTATI: PROGRESS Chapter 199: Bonestorm 2026"
+      }
+    },
+    {
+      "id": 383254,
+      "date": "2026-10-16T18:23:06",
+      "link": "https://zonawrestling.net/risultati-roh-tv-15-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH TV 15.10.2026"
+      }
+    },
+    {
+      "id": 382068,
+      "date": "2026-10-04T00:14:38",
+      "link": "https://zonawrestling.net/risultati-revolver-tales-from-the-ring-ix-2026/",
+      "title": {
+        "rendered": "RISULTATI: REVOLVER Tales From The Ring IX 2026"
+      }
+    },
+    {
+      "id": 382004,
+      "date": "2026-10-03T15:17:32",
+      "link": "https://zonawrestling.net/risultati-defy-all-heart-2026/",
+      "title": {
+        "rendered": "RISULTATI: DEFY All Heart 2026"
+      }
+    }
+  ]
+}

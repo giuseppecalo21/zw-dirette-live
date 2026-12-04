@@ -1,0 +1,14 @@
+{
+  "file": "20261204175401-29-t20-gunther.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:58+00:00",
+  "response": [
+    {
+      "id": 14162,
+      "count": 599,
+      "name": "gunther"
+    }
+  ]
+}

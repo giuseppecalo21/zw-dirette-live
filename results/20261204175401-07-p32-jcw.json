@@ -1,0 +1,49 @@
+{
+  "file": "20261204175401-07-p32-jcw.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T17:54:35+00:00",
+  "response": [
+    {
+      "id": 386303,
+      "date": "2026-11-27T15:43:04",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-27-29-novembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Survivor Series WarGames, World Tag League, Goddesses of STARDOM e tanto altro"
+      }
+    },
+    {
+      "id": 383605,
+      "date": "2026-10-19T18:30:00",
+      "link": "https://zonawrestling.net/risultati-jcw-a-nightmare-in-bergen-county-2026/",
+      "title": {
+        "rendered": "RISULTATI: JCW A Nightmare In Bergen County 2026"
+      }
+    },
+    {
+      "id": 381000,
+      "date": "2026-09-18T14:11:29",
+      "link": "https://zonawrestling.net/video-jack-swagger-perde-ancora-a-power-slap-seconda-sconfitta-di-fila-nella-lega-degli-schiaffoni/",
+      "title": {
+        "rendered": "VIDEO: Jack Swagger perde ancora a Power Slap, seconda sconfitta di fila nella lega degli schiaffoni"
+      }
+    },
+    {
+      "id": 379074,
+      "date": "2026-08-15T21:35:21",
+      "link": "https://zonawrestling.net/vince-russo-triple-h-si-prende-gioco-di-la-knight/",
+      "title": {
+        "rendered": "Vince Russo: &#8220;Triple H si prende gioco di LA Knight&#8221;"
+      }
+    },
+    {
+      "id": 377797,
+      "date": "2026-07-25T22:40:18",
+      "link": "https://zonawrestling.net/vince-russo-lancia-lappello-alla-wwe-usate-le-vere-storie-dei-wrestler-nelle-storyline/",
+      "title": {
+        "rendered": "Vince Russo lancia l’appello alla WWE: “Usate le vere storie dei wrestler nelle storyline”"
+      }
+    }
+  ]
+}
