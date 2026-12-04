@@ -1,0 +1,21 @@
+{
+  "file": "20261204180418-01-w-risultati-njpw-world-tag-league-04-12-.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T18:04:28+00:00",
+  "response": [
+    {
+      "id": 386747,
+      "date": "2026-12-04T18:58:23",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-04-12-2026/",
+      "author": 1,
+      "featured_media": 386748,
+      "categories": [
+        10273,
+        2
+      ]
+    }
+  ]
+}
