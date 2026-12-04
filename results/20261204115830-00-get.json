@@ -1,0 +1,15 @@
+{
+  "file": "20261204115830-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T11:58:43+00:00",
+  "response": [
+    {
+      "id": 386732,
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-tna-impact-03-12-2026/",
+      "featured_media": 386733
+    }
+  ]
+}
