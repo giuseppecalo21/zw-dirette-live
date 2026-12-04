@@ -1,0 +1,129 @@
+{
+  "file": "20261204055226-00-dup.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-04T05:52:35+00:00",
+  "response": [
+    {
+      "id": 386698,
+      "date": "2026-12-03T21:40:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: SIW Iron Fist Parte 2"
+      }
+    },
+    {
+      "id": 386677,
+      "date": "2026-12-03T11:35:25",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite 02.12.2026"
+      }
+    },
+    {
+      "id": 386652,
+      "date": "2026-12-03T06:56:28",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Evolve 02.12.2026"
+      }
+    },
+    {
+      "id": 386640,
+      "date": "2026-12-02T18:58:28",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 02.12.2026"
+      }
+    },
+    {
+      "id": 386621,
+      "date": "2026-12-02T12:57:04",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Martes de Arena México 01.12.2026"
+      }
+    },
+    {
+      "id": 386606,
+      "date": "2026-12-02T07:20:51",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE NXT 01.12.2026"
+      }
+    },
+    {
+      "id": 386646,
+      "date": "2026-12-01T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open RI (Beyond Wrestling) 30.11.2026"
+      }
+    },
+    {
+      "id": 386644,
+      "date": "2026-12-01T20:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Lunes Clásico 30.11.2026"
+      }
+    },
+    {
+      "id": 386568,
+      "date": "2026-12-01T18:55:37",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 01.12.2026"
+      }
+    },
+    {
+      "id": 386542,
+      "date": "2026-12-01T07:05:47",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Raw 30.11.2026"
+      }
+    },
+    {
+      "id": 386642,
+      "date": "2026-11-30T20:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Domingo Familiar 29.11.2026"
+      }
+    },
+    {
+      "id": 386603,
+      "date": "2026-11-30T12:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: STARDOM Goddesses of Stardom Tag League 2026"
+      }
+    },
+    {
+      "id": 386545,
+      "date": "2026-11-30T02:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: TWE Chattanooga Turkey Bowl 2026"
+      }
+    },
+    {
+      "id": 386501,
+      "date": "2026-11-30T01:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ACW November Reign 2026"
+      }
+    },
+    {
+      "id": 386469,
+      "date": "2026-11-30T00:59:39",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Mystery Wrestling 31 28.11.2026"
+      }
+    }
+  ]
+}
