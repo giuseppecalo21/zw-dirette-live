@@ -1,0 +1,14 @@
+{
+  "file": "20261205055439-12-t6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T05:54:57+00:00",
+  "response": [
+    {
+      "id": 10146,
+      "count": 111,
+      "name": "Rey Fenix"
+    }
+  ]
+}

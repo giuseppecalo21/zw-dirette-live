@@ -1,0 +1,44 @@
+{
+  "file": "20261205055439-16-s1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T05:55:01+00:00",
+  "response": [
+    {
+      "date": "2026-11-28T23:54:47",
+      "link": "https://zonawrestling.net/risultati-wwe-survivor-series-wargames-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Survivor Series WarGames 2026"
+      }
+    },
+    {
+      "date": "2026-11-28T06:55:35",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-27-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 27.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-24T06:55:30",
+      "link": "https://zonawrestling.net/risultati-wwe-raw-23-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Raw 23.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-21T07:36:48",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-20-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 20.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-14T06:57:50",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-13-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 13.11.2026"
+      }
+    }
+  ]
+}

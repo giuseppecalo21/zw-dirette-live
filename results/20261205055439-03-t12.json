@@ -1,0 +1,34 @@
+{
+  "file": "20261205055439-03-t12.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T05:54:50+00:00",
+  "response": [
+    {
+      "id": 18210,
+      "count": 9,
+      "name": "#SmackDown"
+    },
+    {
+      "id": 6265,
+      "count": 3,
+      "name": "analisi smackdown"
+    },
+    {
+      "id": 11409,
+      "count": 4,
+      "name": "ascolti Friday Night Smackdown"
+    },
+    {
+      "id": 4663,
+      "count": 68,
+      "name": "Ascolti Smackdown"
+    },
+    {
+      "id": 8227,
+      "count": 31,
+      "name": "Ascolti Smackdown Live"
+    }
+  ]
+}
