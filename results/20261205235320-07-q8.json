@@ -1,0 +1,14 @@
+{
+  "file": "20261205235320-07-q8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T23:53:39+00:00",
+  "response": [
+    {
+      "id": 2685,
+      "count": 80,
+      "name": "SHINGO TAKAGI"
+    }
+  ]
+}
