@@ -1,0 +1,24 @@
+{
+  "file": "20261205115844-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T11:58:53+00:00",
+  "response": [
+    {
+      "id": 386817,
+      "date": "2026-12-05T12:58:01",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-cmll-viernes-espectacular-04-12-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Viernes Espectacular 04.12.2026"
+      },
+      "author": 1,
+      "featured_media": 386818,
+      "categories": [
+        16187,
+        2
+      ]
+    }
+  ]
+}
