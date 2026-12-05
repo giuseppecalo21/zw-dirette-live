@@ -1,0 +1,24 @@
+{
+  "file": "20261205120041-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T12:00:50+00:00",
+  "response": [
+    {
+      "id": 386820,
+      "date": "2026-12-05T12:59:53",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-tjpw-texas-stampede-ii-04-12-2026/",
+      "title": {
+        "raw": "RISULTATI: TJPW Texas Stampede II 04.12.2026"
+      },
+      "author": 1,
+      "featured_media": 386821,
+      "categories": [
+        52,
+        2
+      ]
+    }
+  ]
+}
