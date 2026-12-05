@@ -1,0 +1,12 @@
+{
+  "file": "20261205021236-00-b9.json",
+  "action": "add_update",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-05T02:12:48+00:00",
+  "response": {
+    "created": true,
+    "id": 305,
+    "url": "https://zonawrestling.net/diretta-live-wwe-smackdown-del-04-12-2026/#update-305"
+  }
+}
