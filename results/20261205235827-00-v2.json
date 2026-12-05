@@ -1,0 +1,24 @@
+{
+  "file": "20261205235827-00-v2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T23:58:36+00:00",
+  "response": [
+    {
+      "id": 386838,
+      "date": "2026-12-04T21:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wrestling-open-beyond-wrestling-03-12-2026/",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open (Beyond Wrestling) 03.12.2026"
+      },
+      "author": 1,
+      "featured_media": 386839,
+      "categories": [
+        52,
+        2
+      ]
+    }
+  ]
+}
