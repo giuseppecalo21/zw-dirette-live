@@ -1,0 +1,14 @@
+{
+  "file": "20261205115505-09-q10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T11:55:35+00:00",
+  "response": [
+    {
+      "id": 16006,
+      "count": 3,
+      "name": "Yuki Arai"
+    }
+  ]
+}

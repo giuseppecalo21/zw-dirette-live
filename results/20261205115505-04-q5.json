@@ -1,0 +1,44 @@
+{
+  "file": "20261205115505-04-q5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T11:55:29+00:00",
+  "response": [
+    {
+      "date": "2026-12-01T20:00:00",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-30-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 30.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-30T00:56:27",
+      "link": "https://zonawrestling.net/risultati-cmll-sabado-de-coliseo-28-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Sábado de Coliseo 28.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-17T12:57:02",
+      "link": "https://zonawrestling.net/risultati-cmll-x-njpw-lucha-kingdom-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL x NJPW Lucha Kingdom 2026"
+      }
+    },
+    {
+      "date": "2026-11-12T01:01:23",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-10-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Martes de Arena México 10.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-10T07:30:00",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-09-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 09.11.2026"
+      }
+    }
+  ]
+}

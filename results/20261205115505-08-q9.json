@@ -1,0 +1,14 @@
+{
+  "file": "20261205115505-08-q9.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T11:55:34+00:00",
+  "response": [
+    {
+      "id": 14705,
+      "count": 24,
+      "name": "miyu yamashita"
+    }
+  ]
+}

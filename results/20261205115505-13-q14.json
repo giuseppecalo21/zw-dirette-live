@@ -1,0 +1,59 @@
+{
+  "file": "20261205115505-13-q14.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T11:55:38+00:00",
+  "response": [
+    {
+      "id": 12459,
+      "count": 21,
+      "name": "CAMPIONE DEL TITANO AWS"
+    },
+    {
+      "id": 16377,
+      "count": 5,
+      "name": "Campione Televisivo del Titano AWS"
+    },
+    {
+      "id": 18086,
+      "count": 5,
+      "name": "Guerra de Titanes"
+    },
+    {
+      "id": 17273,
+      "count": 1,
+      "name": "los titanes del aire"
+    },
+    {
+      "id": 15907,
+      "count": 1,
+      "name": "Tennesse Titans"
+    },
+    {
+      "id": 13906,
+      "count": 1,
+      "name": "The Titan"
+    },
+    {
+      "id": 223,
+      "count": 30,
+      "name": "TITAN"
+    },
+    {
+      "id": 18845,
+      "count": 1,
+      "name": "Titan Games"
+    },
+    {
+      "id": 15310,
+      "count": 2,
+      "name": "Titan Towers"
+    },
+    {
+      "id": 7009,
+      "count": 1,
+      "name": "titanic"
+    }
+  ]
+}
