@@ -1,0 +1,39 @@
+{
+  "file": "20261205000236-00-v1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T00:02:44+00:00",
+  "response": [
+    {
+      "id": 386767,
+      "date": "2026-12-03T20:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-main-event-02-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE Main Event 02.12.2026"
+      },
+      "author": 1,
+      "featured_media": 386768,
+      "categories": [
+        2,
+        53
+      ]
+    },
+    {
+      "id": 386770,
+      "date": "2026-11-29T20:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-c4-wrestling-last-night-2026/",
+      "title": {
+        "raw": "RISULTATI: C4 Wrestling Last Night 2026"
+      },
+      "author": 1,
+      "featured_media": 386771,
+      "categories": [
+        52,
+        2
+      ]
+    }
+  ]
+}

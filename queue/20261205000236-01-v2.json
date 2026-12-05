@@ -1,1 +1,0 @@
-{"action": "get", "path": "wp/v2/posts?search=C4&per_page=5&status=publish,draft,future,pending&context=edit&_fields=id,status,author,link,featured_media,categories,date,title.raw"}
