@@ -1,0 +1,12 @@
+{
+  "file": "20261205005523-00-fetch-page.json",
+  "action": "fetch",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T00:55:32+00:00",
+  "response": {
+    "bytes": 183049,
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "body_file": "20261205005523-00-fetch-page.body"
+}
