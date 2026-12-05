@@ -1,0 +1,11 @@
+{
+  "file": "20261205065729-00-ci.json",
+  "action": "check_image",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T06:57:37+00:00",
+  "response": {
+    "content_type": "image/jpeg",
+    "bytes": 224045
+  }
+}
