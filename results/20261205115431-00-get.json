@@ -1,0 +1,49 @@
+{
+  "file": "20261205115431-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-05T11:54:41+00:00",
+  "response": [
+    {
+      "id": 386756,
+      "date": "2026-11-30T21:30:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: JCW Series Of Survivals 2026"
+      }
+    },
+    {
+      "id": 386753,
+      "date": "2026-11-30T19:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: PROGRESS Chapter 200: Vendetta 4 2026"
+      }
+    },
+    {
+      "id": 386594,
+      "date": "2026-11-29T23:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: BZW Alcatraz 2 2026"
+      }
+    },
+    {
+      "id": 385336,
+      "date": "2026-11-12T06:57:05",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite 11.11.2026"
+      }
+    },
+    {
+      "id": 384065,
+      "date": "2026-10-26T21:26:04",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: PROGRESS Chapter 199: Bonestorm 2026"
+      }
+    }
+  ]
+}
