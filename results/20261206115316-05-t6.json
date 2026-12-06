@@ -1,0 +1,14 @@
+{
+  "file": "20261206115316-05-t6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T11:53:30+00:00",
+  "response": [
+    {
+      "id": 8281,
+      "count": 1,
+      "name": "BLACK TIGER"
+    }
+  ]
+}

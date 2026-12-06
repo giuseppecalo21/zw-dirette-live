@@ -1,0 +1,24 @@
+{
+  "file": "20261206115316-06-t7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T11:53:31+00:00",
+  "response": [
+    {
+      "id": 2593,
+      "count": 4,
+      "name": "VILLANO IV"
+    },
+    {
+      "id": 16748,
+      "count": 1,
+      "name": "Villano V"
+    },
+    {
+      "id": 441,
+      "count": 1,
+      "name": "VILLANOS"
+    }
+  ]
+}
