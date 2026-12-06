@@ -1,0 +1,33 @@
+{
+  "file": "20261206055651-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T05:57:00+00:00",
+  "response": [
+    {
+      "id": 386844,
+      "date": "2026-12-06T06:55:57",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aew-collision-05-12-2026/",
+      "title": {
+        "raw": "RISULTATI: AEW Collision 05.12.2026"
+      },
+      "author": 1,
+      "featured_media": 386845,
+      "categories": [
+        10805,
+        2
+      ],
+      "tags": [
+        15173,
+        12214,
+        15780,
+        10896,
+        10984,
+        15347,
+        359
+      ]
+    }
+  ]
+}
