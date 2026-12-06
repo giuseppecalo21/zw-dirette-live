@@ -1,0 +1,59 @@
+{
+  "file": "20261206235312-07-q8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T23:53:41+00:00",
+  "response": [
+    {
+      "id": 18007,
+      "count": 1,
+      "name": "#AAA"
+    },
+    {
+      "id": 311,
+      "count": 723,
+      "name": "AAA"
+    },
+    {
+      "id": 17648,
+      "count": 2,
+      "name": "AAA Alianzas"
+    },
+    {
+      "id": 19103,
+      "count": 1,
+      "name": "AAA Año Nuevo"
+    },
+    {
+      "id": 13327,
+      "count": 2,
+      "name": "AAA AUTO LUCHAS"
+    },
+    {
+      "id": 13242,
+      "count": 7,
+      "name": "AAA Latin American Title"
+    },
+    {
+      "id": 3084,
+      "count": 7,
+      "name": "AAA LUCHA UNDERGROUND"
+    },
+    {
+      "id": 13243,
+      "count": 10,
+      "name": "AAA Mega Campeon Title"
+    },
+    {
+      "id": 17441,
+      "count": 9,
+      "name": "AAA Mega Championship"
+    },
+    {
+      "id": 14493,
+      "count": 5,
+      "name": "AAA Mixed Tag Team Championships"
+    }
+  ]
+}

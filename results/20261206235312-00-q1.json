@@ -1,0 +1,30 @@
+{
+  "file": "20261206235312-00-q1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T23:53:25+00:00",
+  "response": [
+    {
+      "date": "2026-12-04T19:00:16",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-rockford-03-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event Rockford 03.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-02T07:20:51",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-01-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 01.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-29T18:57:04",
+      "link": "https://zonawrestling.net/risultati-aaa-on-fox-28-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: AAA on FOX 28.11.2026"
+      }
+    }
+  ]
+}

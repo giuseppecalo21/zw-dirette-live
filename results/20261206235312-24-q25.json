@@ -1,0 +1,19 @@
+{
+  "file": "20261206235312-24-q25.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T23:53:53+00:00",
+  "response": [
+    {
+      "id": 10164,
+      "count": 4,
+      "name": "DARKNESS GIULIA"
+    },
+    {
+      "id": 11899,
+      "count": 192,
+      "name": "GIULIA"
+    }
+  ]
+}
