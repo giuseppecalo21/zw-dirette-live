@@ -1,1 +1,0 @@
-{"action": "get", "path": "wp/v2/posts?categories=2&search=Sabado+Coliseo&per_page=5&context=edit&_fields=id,title.raw,link,date,slug,tags"}

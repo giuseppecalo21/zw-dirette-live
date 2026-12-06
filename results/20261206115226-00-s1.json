@@ -1,0 +1,93 @@
+{
+  "file": "20261206115226-00-s1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T11:52:39+00:00",
+  "response": [
+    {
+      "id": 386621,
+      "date": "2026-12-02T12:57:04",
+      "slug": "risultati-cmll-martes-de-arena-mexico-01-12-2026",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-01-12-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Martes de Arena México 01.12.2026"
+      },
+      "tags": [
+        18526,
+        2742,
+        112,
+        953,
+        3777
+      ]
+    },
+    {
+      "id": 386642,
+      "date": "2026-11-30T20:00:00",
+      "slug": "risultati-cmll-domingo-familiar-29-11-2026",
+      "link": "https://zonawrestling.net/risultati-cmll-domingo-familiar-29-11-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Domingo Familiar 29.11.2026"
+      },
+      "tags": [
+        1875,
+        114,
+        11538,
+        112,
+        3204
+      ]
+    },
+    {
+      "id": 386465,
+      "date": "2026-11-30T00:56:27",
+      "slug": "risultati-cmll-sabado-de-coliseo-28-11-2026",
+      "link": "https://zonawrestling.net/risultati-cmll-sabado-de-coliseo-28-11-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Sábado de Coliseo 28.11.2026"
+      },
+      "tags": [
+        11538,
+        799,
+        112,
+        953,
+        1349,
+        260
+      ]
+    },
+    {
+      "id": 386110,
+      "date": "2026-11-24T12:59:18",
+      "slug": "risultati-cmll-lunes-clasico-23-11-2026",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-23-11-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Lunes Clásico 23.11.2026"
+      },
+      "tags": [
+        224,
+        112,
+        3593,
+        13524,
+        13528,
+        13073
+      ]
+    },
+    {
+      "id": 386040,
+      "date": "2026-11-23T12:59:52",
+      "slug": "risultati-cmll-domingo-familiar-22-11-2026",
+      "link": "https://zonawrestling.net/risultati-cmll-domingo-familiar-22-11-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Domingo Familiar 22.11.2026"
+      },
+      "tags": [
+        1875,
+        11538,
+        112,
+        3593,
+        13524,
+        953,
+        3204
+      ]
+    }
+  ]
+}
