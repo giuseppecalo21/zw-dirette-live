@@ -1,0 +1,129 @@
+{
+  "file": "20261206055152-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T05:52:02+00:00",
+  "response": [
+    {
+      "id": 386835,
+      "date": "2026-12-06T00:55:14",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 05.12.2026"
+      }
+    },
+    {
+      "id": 386820,
+      "date": "2026-12-05T12:59:53",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: TJPW Texas Stampede II 04.12.2026"
+      }
+    },
+    {
+      "id": 386817,
+      "date": "2026-12-05T12:58:01",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Viernes Espectacular 04.12.2026"
+      }
+    },
+    {
+      "id": 386796,
+      "date": "2026-12-05T08:26:27",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ROH Final Battle 2026"
+      }
+    },
+    {
+      "id": 386785,
+      "date": "2026-12-05T07:56:01",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE SmackDown 04.12.2026"
+      }
+    },
+    {
+      "id": 386838,
+      "date": "2026-12-04T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open (Beyond Wrestling) 03.12.2026"
+      }
+    },
+    {
+      "id": 386750,
+      "date": "2026-12-04T19:00:16",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Live Event Rockford 03.12.2026"
+      }
+    },
+    {
+      "id": 386747,
+      "date": "2026-12-04T18:58:23",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 04.12.2026"
+      }
+    },
+    {
+      "id": 386735,
+      "date": "2026-12-04T12:59:59",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ROH TV 03.12.2026"
+      }
+    },
+    {
+      "id": 386732,
+      "date": "2026-12-04T12:57:49",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: TNA iMPACT 03.12.2026"
+      }
+    },
+    {
+      "id": 386698,
+      "date": "2026-12-03T21:40:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: SIW Iron Fist Parte 2"
+      }
+    },
+    {
+      "id": 386767,
+      "date": "2026-12-03T20:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Main Event 02.12.2026"
+      }
+    },
+    {
+      "id": 386677,
+      "date": "2026-12-03T11:35:25",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite 02.12.2026"
+      }
+    },
+    {
+      "id": 386652,
+      "date": "2026-12-03T06:56:28",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Evolve 02.12.2026"
+      }
+    },
+    {
+      "id": 386640,
+      "date": "2026-12-02T18:58:28",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 02.12.2026"
+      }
+    }
+  ]
+}
