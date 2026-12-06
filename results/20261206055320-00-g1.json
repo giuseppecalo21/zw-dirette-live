@@ -1,0 +1,37 @@
+{
+  "file": "20261206055320-00-g1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T05:53:29+00:00",
+  "response": [
+    {
+      "date": "2026-12-03T11:35:25",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-02-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Dynamite 02.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-27T06:55:46",
+      "link": "https://zonawrestling.net/risultati-aew-collision-26-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Collision 26.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-26T07:08:18",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-25-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Dynamite 25.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-22T06:55:43",
+      "link": "https://zonawrestling.net/risultati-aew-collision-21-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Collision 21.11.2026"
+      }
+    }
+  ]
+}
