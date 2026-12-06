@@ -1,0 +1,25 @@
+{
+  "file": "20261206235409-00-r1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T23:54:18+00:00",
+  "response": [
+    {
+      "id": 386448,
+      "content": {
+        "raw": "<!-- wp:paragraph -->\n<p>La puntata di <strong>AAA on FOX</strong> andata in onda sabato 28 novembre su <strong>Fox</strong> in America Latina e su <strong>YouTube</strong> si chiude con un cambio di titolo: <strong>Big Mami</strong> e <strong>Niño Hamburguesa</strong> battono <strong>La Hiedra</strong> e <strong>Laredo Kid</strong> e conquistano i titoli di coppia misti. Nella serata anche la vittoria di <strong>Takuma</strong> nel torneo per il primo sfidante al titolo dei pesi cruiserweight e l'annuncio del debutto di <strong>Kiana James</strong>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Tutti i risultati di AAA on FOX</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Pagano</strong> batte <strong>Murder Clown</strong></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>Torneo per il primo sfidante all'AAA World Cruiserweight Championship: <strong>Takuma</strong> batte <strong>Colmillo de Plata</strong> e <strong>Drago</strong></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>AAA World Mixed Tag Team Championship: <strong>Big Mami</strong> e <strong>Niño Hamburguesa</strong> battono <strong>La Hiedra</strong> e <strong>Laredo Kid</strong> (c) e conquistano il titolo</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Big Mami e Niño Hamburguesa nuovi campioni di coppia misti</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>L'ultimo match della puntata mette in palio l'AAA World Mixed Tag Team Championship: <strong>La Hiedra</strong> e <strong>Laredo Kid</strong> perdono le cinture contro <strong>Big Mami</strong> e <strong>Niño Hamburguesa</strong>, nuovi campioni. In precedenza <strong>Takuma</strong> vince il suo match nel torneo per il primo sfidante all'AAA World Cruiserweight Championship, un incontro a tre contro <strong>Colmillo de Plata</strong> e <strong>Drago</strong>, mentre in apertura <strong>Pagano</strong> batte <strong>Murder Clown</strong>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">I Perros del Mal e l'annuncio su Kiana James</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>I <strong>Perros del Mal</strong> ripercorrono la loro storia e dicono di non avere limiti: non si schierano né con <strong>Dorian Roldan</strong> né con <strong>Rey Mysterio</strong>, perché le regole le fanno loro. Durante la puntata viene annunciato anche il debutto di <strong>Kiana James</strong>, in programma il 5 dicembre: l'ex wrestler della <strong>WWE</strong> arriva in <strong>AAA</strong> <a href=\"https://zonawrestling.net/aaa-kiana-james-cerca-il-rilancio-in-messico-arriva-con-un-nuovo-personaggio/\">con un nuovo personaggio</a>.</p>\n<!-- /wp:paragraph -->"
+      },
+      "tags": [
+        311,
+        11628,
+        14559,
+        12012,
+        7897,
+        18354,
+        7825,
+        18545
+      ]
+    }
+  ]
+}
