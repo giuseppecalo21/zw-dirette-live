@@ -1,0 +1,19 @@
+{
+  "file": "20261206175318-03-d8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-06T17:53:28+00:00",
+  "response": [
+    {
+      "id": 2685,
+      "count": 81,
+      "name": "SHINGO TAKAGI"
+    },
+    {
+      "id": 18885,
+      "count": 1,
+      "name": "Shingo Takaji"
+    }
+  ]
+}
