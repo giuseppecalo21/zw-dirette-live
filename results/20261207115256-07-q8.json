@@ -1,0 +1,24 @@
+{
+  "file": "20261207115256-07-q8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-07T11:53:16+00:00",
+  "response": [
+    {
+      "id": 799,
+      "count": 32,
+      "name": "BLUE PANTHER"
+    },
+    {
+      "id": 4081,
+      "count": 7,
+      "name": "BLUE PANTHER Jr."
+    },
+    {
+      "id": 5754,
+      "count": 1,
+      "name": "BLUE PANTHER Jr. ATLANTIS"
+    }
+  ]
+}

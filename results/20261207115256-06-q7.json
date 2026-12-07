@@ -1,0 +1,14 @@
+{
+  "file": "20261207115256-06-q7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-07T11:53:15+00:00",
+  "response": [
+    {
+      "id": 13528,
+      "count": 13,
+      "name": "TEMPLARIO"
+    }
+  ]
+}
