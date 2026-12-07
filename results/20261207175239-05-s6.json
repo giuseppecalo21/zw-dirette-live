@@ -1,0 +1,44 @@
+{
+  "file": "20261207175239-05-s6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-07T17:53:03+00:00",
+  "response": [
+    {
+      "date": "2026-12-04T18:20:36",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-4-6-dicembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: ROH Final Battle, World Tag League, Mercedes Moné contro AZM e tanto altro"
+      }
+    },
+    {
+      "date": "2026-11-29T11:00:00",
+      "link": "https://zonawrestling.net/risultati-noah-jr-grand-prix-2026-finale/",
+      "title": {
+        "rendered": "RISULTATI: NOAH Jr. Grand Prix 2026 (finale)"
+      }
+    },
+    {
+      "date": "2026-11-21T23:45:00",
+      "link": "https://zonawrestling.net/risultati-paradigm-pro-wrestling-150-midlife-crisis-2026/",
+      "title": {
+        "rendered": "RISULTATI: Paradigm Pro Wrestling 150: Midlife Crisis 2026"
+      }
+    },
+    {
+      "date": "2026-11-19T17:00:00",
+      "link": "https://zonawrestling.net/the-ajpw-odyssey-10/",
+      "title": {
+        "rendered": "The AJPW Odyssey #10"
+      }
+    },
+    {
+      "date": "2026-11-13T16:34:00",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-13-15-novembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: AEW Full Gear, TNA Destination X, CMLL e tanto altro"
+      }
+    }
+  ]
+}
