@@ -1,0 +1,24 @@
+{
+  "file": "20261207055713-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-07T05:57:27+00:00",
+  "response": [
+    {
+      "id": 386915,
+      "date": "2026-12-06T19:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-mlw-fusion-05-12-2026/",
+      "title": {
+        "raw": "RISULTATI: MLW Fusion 05.12.2026"
+      },
+      "author": 1,
+      "featured_media": 386916,
+      "categories": [
+        11982,
+        2
+      ]
+    }
+  ]
+}
