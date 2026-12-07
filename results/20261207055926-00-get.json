@@ -1,0 +1,24 @@
+{
+  "file": "20261207055926-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-07T05:59:35+00:00",
+  "response": [
+    {
+      "id": 386918,
+      "date": "2026-12-07T06:58:32",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-pws-destruction-2026/",
+      "title": {
+        "raw": "RISULTATI: PWS Destruction 2026"
+      },
+      "author": 1,
+      "featured_media": 386919,
+      "categories": [
+        52,
+        2
+      ]
+    }
+  ]
+}
