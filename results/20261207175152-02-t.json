@@ -1,0 +1,49 @@
+{
+  "file": "20261207175152-02-t.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-07T17:52:06+00:00",
+  "response": [
+    {
+      "id": 6504,
+      "count": 1,
+      "name": "JUN AKIYAMA NOAH"
+    },
+    {
+      "id": 15445,
+      "count": 1,
+      "name": "NJPW/AJPW/NOAH All Together Again"
+    },
+    {
+      "id": 650,
+      "count": 279,
+      "name": "noah"
+    },
+    {
+      "id": 2047,
+      "count": 1,
+      "name": "Noah Keokoa"
+    },
+    {
+      "id": 15005,
+      "count": 1,
+      "name": "NOAH STRIKER"
+    },
+    {
+      "id": 4068,
+      "count": 2,
+      "name": "NOAH TMDK"
+    },
+    {
+      "id": 1855,
+      "count": 42,
+      "name": "Pro Wrestling NOAH"
+    },
+    {
+      "id": 19027,
+      "count": 1,
+      "name": "Trevor Noah"
+    }
+  ]
+}
