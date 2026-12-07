@@ -1,0 +1,20 @@
+{
+  "file": "20261207175428-00-risultato-1.json",
+  "action": "create_post_image",
+  "http_status": 0,
+  "ok": false,
+  "processed_at": "2026-12-07T17:55:36+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 386961,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/12/07/risultati-noah-legacy-rise-2026.jpeg"
+    },
+    "post": {
+      "error": "creazione articolo HTTP 0",
+      "response": {
+        "error": "The read operation timed out"
+      }
+    }
+  }
+}
