@@ -1,0 +1,19 @@
+{
+  "file": "20261207055257-09-q10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-07T05:53:19+00:00",
+  "response": [
+    {
+      "id": 1025,
+      "count": 10,
+      "name": "PWS"
+    },
+    {
+      "id": 7518,
+      "count": 1,
+      "name": "PWS BOMBSHELL"
+    }
+  ]
+}

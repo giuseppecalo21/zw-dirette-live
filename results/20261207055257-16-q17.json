@@ -1,0 +1,19 @@
+{
+  "file": "20261207055257-16-q17.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-07T05:53:37+00:00",
+  "response": [
+    {
+      "id": 9663,
+      "count": 15,
+      "name": "Joe Coffey"
+    },
+    {
+      "id": 12119,
+      "count": 0,
+      "name": "Travis Banks e Joe Coffey."
+    }
+  ]
+}
