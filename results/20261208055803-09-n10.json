@@ -1,0 +1,44 @@
+{
+  "file": "20261208055803-09-n10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-08T05:58:22+00:00",
+  "response": [
+    {
+      "date": "2026-11-08T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-07-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 07.11.2026"
+      }
+    },
+    {
+      "date": "2026-10-18T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-17-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 17.10.2026"
+      }
+    },
+    {
+      "date": "2015-09-28T14:58:09",
+      "link": "https://zonawrestling.net/foto-rara-apparizione-per-undertaker-e-michelle-mccool/",
+      "title": {
+        "rendered": "FOTO: Rara apparizione per Undertaker e Michelle McCool"
+      }
+    },
+    {
+      "date": "2015-04-15T14:24:38",
+      "link": "https://zonawrestling.net/wwe-nuovi-guest-trainer-al-performance-center/",
+      "title": {
+        "rendered": "WWE: Nuovi Guest Trainer al Performance Center"
+      }
+    },
+    {
+      "date": "2015-04-01T16:12:26",
+      "link": "https://zonawrestling.net/wwe-pesce-d-aprile-da-parte-di-un-hall-of-famer/",
+      "title": {
+        "rendered": "WWE: Pesce d&#8217;aprile di Smith Hart"
+      }
+    }
+  ]
+}
