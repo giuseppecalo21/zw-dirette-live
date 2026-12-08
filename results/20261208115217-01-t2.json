@@ -1,0 +1,14 @@
+{
+  "file": "20261208115217-01-t2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-08T11:52:27+00:00",
+  "response": [
+    {
+      "id": 5107,
+      "count": 5,
+      "name": "EL SKY TEAM"
+    }
+  ]
+}
