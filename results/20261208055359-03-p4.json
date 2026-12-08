@@ -1,0 +1,59 @@
+{
+  "file": "20261208055359-03-p4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-08T05:54:09+00:00",
+  "response": [
+    {
+      "id": 17978,
+      "count": 8,
+      "name": "#NWAPowerrr"
+    },
+    {
+      "id": 11239,
+      "count": 0,
+      "name": "8XNWAWORLDCHAMPION"
+    },
+    {
+      "id": 10933,
+      "count": 2,
+      "name": "Adebayo Akinfenwa"
+    },
+    {
+      "id": 7890,
+      "count": 1,
+      "name": "Akinfenwa"
+    },
+    {
+      "id": 264,
+      "count": 688,
+      "name": "NWA"
+    },
+    {
+      "id": 10532,
+      "count": 1,
+      "name": "NWA 70"
+    },
+    {
+      "id": 10529,
+      "count": 2,
+      "name": "NWA 70th Anniversary"
+    },
+    {
+      "id": 13723,
+      "count": 5,
+      "name": "NWA 73"
+    },
+    {
+      "id": 14759,
+      "count": 4,
+      "name": "nwa 74"
+    },
+    {
+      "id": 15646,
+      "count": 1,
+      "name": "NWA 75"
+    }
+  ]
+}
