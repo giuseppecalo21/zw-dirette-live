@@ -1,0 +1,54 @@
+{
+  "file": "20261208012047-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-08T01:21:00+00:00",
+  "response": [
+    {
+      "id": 386977,
+      "date": "2026-12-08T02:19:33",
+      "status": "publish",
+      "link": "https://zonawrestling.net/diretta-live-wwe-raw-del-07-12-2026/",
+      "title": {
+        "rendered": "DIRETTA LIVE: WWE Raw del 07.12.2026"
+      }
+    },
+    {
+      "id": 386964,
+      "date": "2026-12-07T19:36:59",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-il-presidente-di-tko-elogia-lo-staff-per-crown-jewel-ma-si-dimentica-bronson-reed/",
+      "title": {
+        "rendered": "WWE: Il presidente di TKO elogia lo staff per Crown Jewel, ma si &#8220;dimentica &#8220;Bronson Reed"
+      }
+    },
+    {
+      "id": 386959,
+      "date": "2026-12-07T16:13:45",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-raw-annunciati-due-incontri-e-una-firma-del-contratto-per-la-puntata-del-7-dicembre/",
+      "title": {
+        "rendered": "WWE: Raw, annunciati due incontri e una firma del contratto per la puntata del 7 dicembre"
+      }
+    },
+    {
+      "id": 386723,
+      "date": "2026-12-04T10:53:29",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-seth-rollins-sbarca-su-netflix-sara-tra-i-protagonisti-della-nfl-nel-giorno-di-natale/",
+      "title": {
+        "rendered": "WWE: Seth Rollins sbarca su Netflix, sarà tra i protagonisti della NFL nel giorno di Natale"
+      }
+    },
+    {
+      "id": 386671,
+      "date": "2026-12-03T11:12:50",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-john-cena-ottiene-una-concessione-speciale-biglietti-a-prezzi-speciali-per-il-suo-classic/",
+      "title": {
+        "rendered": "WWE: John Cena ottiene una concessione speciale, biglietti a prezzi speciali per il suo Classic"
+      }
+    }
+  ]
+}
