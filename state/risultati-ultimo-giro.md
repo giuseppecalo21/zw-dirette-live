@@ -1,11 +1,11 @@
 # Risultati automatici – ultimo giro
 
-Ora: 08/12/2026 00:50–00:56 (ora italiana). Canale: Make (scenario 9888949).
+Ora: 08/12/2026 06:50–07:02 (ora italiana). Canale: Make (scenario 9888949).
 
-Nota tecnica: la chiamata a Make ha restituito "Bad Gateway" (esito incerto), ma la verifica sul sito conferma che l'articolo è stato creato e pubblicato con immagine. Nessun rilancio, nessun doppione.
+Nota tecnica: entrambe le chiamate a Make hanno restituito "Bad Gateway" (esito incerto), ma la verifica sul sito conferma che gli articoli sono stati creati e pubblicati con immagine. Nessun rilancio, nessun doppione.
+Nota repository: il clone locale era in "HEAD detached" e zw.py falliva con "push fallito"; risolto con `git checkout -B main origin/main`.
 
-## Candidati (ultime 48 ore, elenco Fightful con anti-cache, data in testa: Monday, December 7 2026)
-- WWE Holiday Live Tour 06.12 – Cape Girardeau (Fightful 07/12 20:30 UTC) → PUBBLICATO: https://zonawrestling.net/risultati-wwe-live-event-cape-girardeau-06-12-2026/ (ID 386973, publish, autore 1, immagine 386974, categorie 2+53, 8 tag).
-- NOAH Legacy Rise 06.12, CMLL Domingo Familiar 06.12, MLW Fusion 05.12, PWS Destruction 05.12, WWE Holiday Live Tour 05.12, AAA 05.12, NJPW WTL Night 11, CMLL Sábado de Coliseo, AEW Collision 05.12, Wrestling Open 03.12, NJPW WTL Night Ten, CMLL Viernes 04.12 → già pubblicati nei giri precedenti.
-
-Raw del 07/12 non ancora su Fightful (in onda nella notte).
+## Candidati (ultime 48 ore, elenco Fightful con anti-cache, data in testa: Tuesday, December 8 2026)
+- WWE Raw 07.12 (Fightful 08/12 00:15 UTC, modificato 03:57 UTC) → PUBBLICATO: https://zonawrestling.net/risultati-wwe-raw-07-12-2026/ (ID 386990, publish, autore 1, immagine 386991, categorie 2+53, 8 tag).
+- NWA Powerrr 05.12 (Fightful 08/12 04:30 UTC, retrodatato al 06/12 12:00) → PUBBLICATO: https://zonawrestling.net/risultati-nwa-powerrr-05-12-2026/ (ID 386993, publish, autore 1, immagine 386994, categorie 2+11907, 6 tag).
+- WWE Holiday Live Tour 06.12 e 05.12, NOAH Legacy Rise, CMLL Domingo Familiar, MLW Fusion 05.12, PWS Destruction, AAA 05.12, NJPW WTL Night 11, CMLL Sábado de Coliseo, AEW Collision 05.12, Wrestling Open 03.12 → già pubblicati nei giri precedenti.
