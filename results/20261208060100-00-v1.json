@@ -1,0 +1,24 @@
+{
+  "file": "20261208060100-00-v1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-08T06:01:13+00:00",
+  "response": [
+    {
+      "id": 386993,
+      "date": "2026-12-06T12:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-05-12-2026/",
+      "title": {
+        "raw": "RISULTATI: NWA Powerrr 05.12.2026"
+      },
+      "author": 1,
+      "featured_media": 386994,
+      "categories": [
+        11907,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "file": "20261208060100-01-v2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-08T06:01:14+00:00",
+  "response": {
+    "id": 386990,
+    "date": "2026-12-08T06:56:51",
+    "status": "publish",
+    "link": "https://zonawrestling.net/risultati-wwe-raw-07-12-2026/",
+    "title": {
+      "raw": "RISULTATI: WWE Raw 07.12.2026"
+    },
+    "author": 1,
+    "featured_media": 386991,
+    "categories": [
+      2,
+      53
+    ]
+  }
+}
