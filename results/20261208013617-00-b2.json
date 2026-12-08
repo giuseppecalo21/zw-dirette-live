@@ -1,0 +1,12 @@
+{
+  "file": "20261208013617-00-b2.json",
+  "action": "add_update",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-08T01:36:27+00:00",
+  "response": {
+    "created": true,
+    "id": 321,
+    "url": "https://zonawrestling.net/diretta-live-wwe-raw-del-07-12-2026/#update-321"
+  }
+}
