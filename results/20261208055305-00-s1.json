@@ -1,0 +1,44 @@
+{
+  "file": "20261208055305-00-s1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-08T05:53:15+00:00",
+  "response": [
+    {
+      "date": "2026-12-08T04:28:42",
+      "link": "https://zonawrestling.net/raw-07-12-2026-last-show-before-wrestlepalooza/",
+      "title": {
+        "rendered": "Raw 07.12.2026 Last show before Wrestlepalooza"
+      }
+    },
+    {
+      "date": "2026-12-06T11:58:38",
+      "link": "https://zonawrestling.net/vince-russo-roman-reigns-non-puo-piu-essere-il-volto-della-wwe/",
+      "title": {
+        "rendered": "Vince Russo: &#8220;Roman Reigns non può più essere il volto della WWE&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-05T08:47:36",
+      "link": "https://zonawrestling.net/smackdown-04-12-2026-dovera-il-capitano/",
+      "title": {
+        "rendered": "SmackDown 04.12.2026 Dov&#8217;era il capitano?"
+      }
+    },
+    {
+      "date": "2026-12-05T02:23:40",
+      "link": "https://zonawrestling.net/wwe-roman-reigns-avrebbe-gia-chiuso-il-suo-2026/",
+      "title": {
+        "rendered": "WWE: Roman Reigns avrebbe già chiuso il suo 2026"
+      }
+    },
+    {
+      "date": "2026-12-04T11:51:09",
+      "link": "https://zonawrestling.net/bully-ray-furioso-per-la-gestione-dei-946-avete-insultato-la-mia-intelligenza/",
+      "title": {
+        "rendered": "Bully Ray furioso per la gestione dei 946: &#8220;Avete insultato la mia intelligenza!&#8221;"
+      }
+    }
+  ]
+}

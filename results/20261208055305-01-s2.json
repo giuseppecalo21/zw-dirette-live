@@ -1,0 +1,44 @@
+{
+  "file": "20261208055305-01-s2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-08T05:53:18+00:00",
+  "response": [
+    {
+      "date": "2026-12-08T04:28:42",
+      "link": "https://zonawrestling.net/raw-07-12-2026-last-show-before-wrestlepalooza/",
+      "title": {
+        "rendered": "Raw 07.12.2026 Last show before Wrestlepalooza"
+      }
+    },
+    {
+      "date": "2026-12-07T16:13:45",
+      "link": "https://zonawrestling.net/wwe-raw-annunciati-due-incontri-e-una-firma-del-contratto-per-la-puntata-del-7-dicembre/",
+      "title": {
+        "rendered": "WWE: Raw, annunciati due incontri e una firma del contratto per la puntata del 7 dicembre"
+      }
+    },
+    {
+      "date": "2026-12-05T08:02:17",
+      "link": "https://zonawrestling.net/wwe-prende-forma-wrestlepalooza-annunciati-tre-nuovi-match/",
+      "title": {
+        "rendered": "WWE: Prende forma Wrestlepalooza, annunciati tre nuovi match"
+      }
+    },
+    {
+      "date": "2026-12-01T10:56:24",
+      "link": "https://zonawrestling.net/raw-30-11-2026-fallout-from-survivor-series/",
+      "title": {
+        "rendered": "Raw 30.11.2026 Fallout from Survivor Series"
+      }
+    },
+    {
+      "date": "2026-12-01T07:05:47",
+      "link": "https://zonawrestling.net/risultati-wwe-raw-30-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Raw 30.11.2026"
+      }
+    }
+  ]
+}

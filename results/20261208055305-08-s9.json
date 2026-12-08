@@ -1,0 +1,14 @@
+{
+  "file": "20261208055305-08-s9.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-08T05:53:27+00:00",
+  "response": [
+    {
+      "id": 14995,
+      "count": 144,
+      "name": "Lyra Valkyria"
+    }
+  ]
+}
