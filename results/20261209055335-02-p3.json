@@ -1,0 +1,44 @@
+{
+  "file": "20261209055335-02-p3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-09T05:53:47+00:00",
+  "response": [
+    {
+      "date": "2026-12-04T08:00:00",
+      "link": "https://zonawrestling.net/la-lezione-di-thea-hail/",
+      "title": {
+        "rendered": "La lezione di Thea Hail"
+      }
+    },
+    {
+      "date": "2026-12-02T14:29:03",
+      "link": "https://zonawrestling.net/nxt-01-12-2026-zilla-fatu-non-e-pronto-per-il-main-roster/",
+      "title": {
+        "rendered": "NXT 01.12.2026 Zilla Fatu non è pronto per il Main Roster"
+      }
+    },
+    {
+      "date": "2026-12-02T07:20:51",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-01-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 01.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-27T10:36:50",
+      "link": "https://zonawrestling.net/wwe-thea-hail-si-racconta-dopo-il-toccante-segmento-a-nxt/",
+      "title": {
+        "rendered": "WWE: Thea Hail si racconta dopo il toccante segmento a NXT"
+      }
+    },
+    {
+      "date": "2026-11-25T13:56:30",
+      "link": "https://zonawrestling.net/nxt-24-11-2026-non-supererai-mai-il-liceo/",
+      "title": {
+        "rendered": "NXT 24.11.2026 Non supererai mai il liceo"
+      }
+    }
+  ]
+}
