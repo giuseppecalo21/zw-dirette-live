@@ -1,0 +1,1 @@
+{"action": "get", "path": "wp/v2/posts?search=WWE%20NXT%20del%2008.12.2026&status=publish,draft,pending,private&per_page=10&_fields=id,title,link,status,date"}
