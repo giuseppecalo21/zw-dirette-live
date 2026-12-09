@@ -1,0 +1,44 @@
+{
+  "file": "20261209055243-05-q6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-09T05:53:07+00:00",
+  "response": [
+    {
+      "date": "2026-09-11T10:25:05",
+      "link": "https://zonawrestling.net/rusev-pronto-a-tornare-sul-ring-cj-perry-chiarisce-non-era-arrabbiato-per-la-sconfitta/",
+      "title": {
+        "rendered": "Rusev pronto a tornare sul ring, CJ Perry chiarisce: “Non era arrabbiato per la sconfitta”"
+      }
+    },
+    {
+      "date": "2026-08-24T08:00:00",
+      "link": "https://zonawrestling.net/paul-heyman-ha-confermato-la-grave-crisi-del-roster-wwe/",
+      "title": {
+        "rendered": "Paul Heyman ha confermato la grave crisi del roster WWE"
+      }
+    },
+    {
+      "date": "2026-06-11T14:51:08",
+      "link": "https://zonawrestling.net/wwe-sheamus-vittima-di-un-incidente-in-palestra-mentre-prepara-il-ritorno-sul-ring/",
+      "title": {
+        "rendered": "WWE: Sheamus vittima di un incidente in palestra mentre prepara il ritorno sul ring"
+      }
+    },
+    {
+      "date": "2026-05-27T23:27:48",
+      "link": "https://zonawrestling.net/nxt-26-05-2026-lalleanza-tra-giappone-e-italia/",
+      "title": {
+        "rendered": "NXT 26.05.2026 L&#8217;alleanza tra Giappone e Italia"
+      }
+    },
+    {
+      "date": "2026-05-26T15:34:45",
+      "link": "https://zonawrestling.net/raw-25-05-2026-next-stop-clash-in-italy/",
+      "title": {
+        "rendered": "Raw 25.05.2026 Next Stop&#8230;Clash in Italy"
+      }
+    }
+  ]
+}
