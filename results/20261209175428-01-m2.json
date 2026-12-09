@@ -1,0 +1,51 @@
+{
+  "file": "20261209175428-01-m2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-09T17:54:46+00:00",
+  "response": [
+    {
+      "date": "2026-12-09T15:20:47",
+      "link": "https://zonawrestling.net/nxt-08-12-2026-john-cena-politicamente-impreciso-smashdown-classic/",
+      "title": {
+        "rendered": "NXT 08.12.2026 John Cena &#8220;Politicamente impreciso Smashdown&#8221; Classic"
+      }
+    },
+    {
+      "date": "2026-12-09T12:03:43",
+      "link": "https://zonawrestling.net/paul-london-boccia-il-wrestling-attuale-nel-mirino-la-wwe-e-la-divisione-femminile-sono-tutte-cloni-di-onlyfans/",
+      "title": {
+        "rendered": "Paul London boccia il wrestling attuale, nel mirino la WWE e la divisione femminile: &#8220;Sono tutte cloni di OnlyFans&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-08T00:53:35",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-cape-girardeau-06-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event Cape Girardeau 06.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-07T07:56:04",
+      "link": "https://zonawrestling.net/wwe-morte-di-bronson-reed-lavvocata-e-conduttrice-di-espn-ipotizza-una-causa-pesante/",
+      "title": {
+        "rendered": "WWE: Morte di Bronson Reed, l&#8217;avvocata e conduttrice di ESPN ipotizza una causa pesante"
+      }
+    },
+    {
+      "date": "2026-12-06T13:00:51",
+      "link": "https://zonawrestling.net/jeff-hardy-e-stato-ad-un-passo-dallavere-un-reality-show-a-lui-dedicato/",
+      "title": {
+        "rendered": "Jeff Hardy è stato ad un passo dall&#8217;avere un reality show a lui dedicato"
+      }
+    },
+    {
+      "date": "2026-12-06T08:11:59",
+      "link": "https://zonawrestling.net/paige-pensa-al-dopo-ring-vorrei-sedermi-al-tavolo-degli-autori/",
+      "title": {
+        "rendered": "Paige pensa al dopo-ring: &#8220;Vorrei sedermi al tavolo degli autori&#8221;"
+      }
+    }
+  ]
+}
