@@ -1,0 +1,27 @@
+{
+  "file": "20261209084257-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-09T08:43:15+00:00",
+  "response": [
+    {
+      "id": 387047,
+      "date": "2026-12-09T06:56:32",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-08-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 08.12.2026"
+      }
+    },
+    {
+      "id": 387042,
+      "date": "2026-12-09T02:20:21",
+      "status": "publish",
+      "link": "https://zonawrestling.net/diretta-live-wwe-nxt-del-08-12-2026/",
+      "title": {
+        "rendered": "DIRETTA LIVE: WWE NXT del 08.12.2026"
+      }
+    }
+  ]
+}
