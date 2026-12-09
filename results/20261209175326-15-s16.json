@@ -1,0 +1,59 @@
+{
+  "file": "20261209175326-15-s16.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-09T17:53:58+00:00",
+  "response": [
+    {
+      "id": 15939,
+      "count": 0,
+      "name": "+LIVE EVENT"
+    },
+    {
+      "id": 5583,
+      "count": 1,
+      "name": "John Cena Kevin Owens Live Event Japan WWE Battleground Finn Bàlor"
+    },
+    {
+      "id": 889,
+      "count": 332,
+      "name": "Live Event"
+    },
+    {
+      "id": 6866,
+      "count": 1,
+      "name": "Live Event Chicago"
+    },
+    {
+      "id": 9676,
+      "count": 1,
+      "name": "Live Event China"
+    },
+    {
+      "id": 7773,
+      "count": 1,
+      "name": "live event e tapings WWE"
+    },
+    {
+      "id": 6963,
+      "count": 1,
+      "name": "Live event florida"
+    },
+    {
+      "id": 7747,
+      "count": 4,
+      "name": "live event Hawaii"
+    },
+    {
+      "id": 9819,
+      "count": 1,
+      "name": "Live Event India"
+    },
+    {
+      "id": 9836,
+      "count": 1,
+      "name": "Live Event Italia"
+    }
+  ]
+}

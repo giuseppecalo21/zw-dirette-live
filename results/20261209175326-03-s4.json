@@ -1,0 +1,44 @@
+{
+  "file": "20261209175326-03-s4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-09T17:53:48+00:00",
+  "response": [
+    {
+      "date": "2026-12-05T08:47:36",
+      "link": "https://zonawrestling.net/smackdown-04-12-2026-dovera-il-capitano/",
+      "title": {
+        "rendered": "SmackDown 04.12.2026 Dov&#8217;era il capitano?"
+      }
+    },
+    {
+      "date": "2026-12-05T08:36:41",
+      "link": "https://zonawrestling.net/wwe-cm-punk-accusa-cody-rhodes-dopo-survivor-series-scintille-anche-con-penta/",
+      "title": {
+        "rendered": "WWE: CM Punk accusa Cody Rhodes dopo Survivor Series, scintille anche con Penta"
+      }
+    },
+    {
+      "date": "2026-12-05T07:56:01",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-04-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 04.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-03T23:05:53",
+      "link": "https://zonawrestling.net/wwe-il-titolo-di-campione-wwe-tornera-in-un-ple-dopo-oltre-quattro-mesi/",
+      "title": {
+        "rendered": "WWE: Il titolo di campione WWE tornerà in un PLE dopo oltre quattro mesi"
+      }
+    },
+    {
+      "date": "2026-11-28T06:55:35",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-27-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 27.11.2026"
+      }
+    }
+  ]
+}
