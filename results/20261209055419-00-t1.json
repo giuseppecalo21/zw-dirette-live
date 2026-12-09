@@ -1,0 +1,39 @@
+{
+  "file": "20261209055419-00-t1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-09T05:54:30+00:00",
+  "response": [
+    {
+      "id": 17135,
+      "count": 23,
+      "name": "Dion Lennox"
+    },
+    {
+      "id": 81,
+      "count": 6219,
+      "name": "NXT"
+    },
+    {
+      "id": 18545,
+      "count": 12,
+      "name": "Perros Del Mal"
+    },
+    {
+      "id": 15448,
+      "count": 41,
+      "name": "Thea Hail"
+    },
+    {
+      "id": 69,
+      "count": 47361,
+      "name": "WWE"
+    },
+    {
+      "id": 16876,
+      "count": 73,
+      "name": "ZARIA"
+    }
+  ]
+}
