@@ -1,0 +1,21 @@
+{
+  "file": "20261209084325-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-09T08:43:39+00:00",
+  "response": {
+    "id": 387042,
+    "status": "publish",
+    "content": {
+      "raw": "<p>Benvenuti alla diretta testuale di WWE NXT, in onda dal WWE Performance Center di Orlando, in Florida, nell’ultima puntata prima di TLC: Tables, Ladders and Chairs. Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>",
+      "rendered": "<p>Benvenuti alla diretta testuale di WWE NXT, in onda dal WWE Performance Center di Orlando, in Florida, nell’ultima puntata prima di TLC: Tables, Ladders and Chairs. Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>\n",
+      "protected": false,
+      "block_version": 0
+    },
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    }
+  }
+}
