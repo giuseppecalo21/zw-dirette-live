@@ -256,7 +256,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1796817104&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1796838693&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -282,7 +282,7 @@ jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","curr
 //# sourceURL=jquery-ui-datepicker-js-after
 </script>
 <script id="wpdp-scripts2-js-extra">
-var wpdp_obj = {"nonce":"187f8ccd47","wpml_current_language":null};
+var wpdp_obj = {"nonce":"7961de8797","wpml_current_language":null};
 //# sourceURL=wpdp-scripts2-js-extra
 </script>
 <script id="wpdp-scripts2-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/scripts-front.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
@@ -989,7 +989,7 @@ gtag("config", "GT-MQP9FZ6");
         </div>                
                 <div class="ad-sidebar-portrait"></div>
 
-                <div class="widget-title the-global-title"><div class="the-subtitle"><h3>RESULTS</h3></div></div><div class="results sidebar-list"><ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-results-12-8-2026-birthright-vs-darkstate-tony-dangelo-vs-myles-borne-more/">WWE NXT Results (12/8/2026): BirthRight vs. DarkState, Tony D’Angelo vs. Myles Borne, More</a> <span class="date">December 8, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-holiday-live-tour-results-12-5-rusev-competes/">WWE NXT Holiday Live Tour Results (12/5): Rusev Competes</a> <span class="date">December 8, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more/">CMLL Lunes Clásico Results (12/7/2026): Sky Team vs. Soberano Jr. &amp; Yutani, Villano III Jr., More</a> <span class="date">December 8, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/nwa-powerrr-results-12-5-heath-wins-gold/">NWA Powerrr Results (12/5): Heath Wins Gold</a> <span class="date">December 7, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-raw-results-12-7-2026-sol-ruca-vs-lyra-valkyria-bayley-stephanie-vaquer-vs-judgment-day-more/">WWE Raw Results (12/7/2026): Sol Ruca vs. Lyra Valkyria, Bayley &amp; Stephanie Vaquer vs. Judgment Day, More</a> <span class="date">December 7, 2026 </span></li></ul></div>            </div><!-- /sidebar-container -->
+                <div class="widget-title the-global-title"><div class="the-subtitle"><h3>RESULTS</h3></div></div><div class="results sidebar-list"><ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/">CMLL Martes de Arena Mexico Results (12/8/2026): Místico &amp; Brillante Jr. vs. Depredadores, Two Title Matches, More</a> <span class="date">December 9, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/">WWE Live From Melbourne, Australia Results (12/9)</a> <span class="date">December 9, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9/">NJPW World Tag League Night 13 Results (12/9)</a> <span class="date">December 9, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-results-12-8-2026-birthright-vs-darkstate-tony-dangelo-vs-myles-borne-more/">WWE NXT Results (12/8/2026): BirthRight vs. DarkState, Tony D’Angelo vs. Myles Borne, More</a> <span class="date">December 8, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-holiday-live-tour-results-12-5-rusev-competes/">WWE NXT Holiday Live Tour Results (12/5): Rusev Competes</a> <span class="date">December 8, 2026 </span></li></ul></div>            </div><!-- /sidebar-container -->
 
                         <div class="latest-posts-container">
                 <div class="latest-posts-list-container">
@@ -998,6 +998,69 @@ gtag("config", "GT-MQP9FZ6");
                     </div>
 
                     <div class="latest-posts-list">
+
+                        
+                            <div class="latest-post-item">
+                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/">
+                                        <div class="image-container">
+                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484.png"
+                                                alt="CMLL Martes de Arena Mexico Results (12/8/2026): Místico &amp; Brillante Jr. vs. Depredadores, Two Title Matches, More">
+                                        </div>
+                                    </a>
+                                
+                                <div class="featured-text">
+                                    <div class="title"><a
+                                            href="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/">CMLL Martes de Arena Mexico Results (12/8/2026): Místico &amp; Brillante Jr. vs. Depredadores, Two Title Matches, More</a>
+                                    </div>
+                                    <div class="post-excerpt">Full results for the December 8, 2026, episode of CMLL Martes de...</div>
+                                    <div class="post-meta">
+                                        <span class="post-date">December 9, 2026 11:30 am</span>
+                                                                                    | <span class="post-author">By Luis Pulido</span>
+                                                                            </div>
+                                </div>
+                            </div><!-- /latest-post-item -->
+
+                        
+                            <div class="latest-post-item">
+                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/">
+                                        <div class="image-container">
+                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080-768x432.jpg"
+                                                alt="WWE Live From Melbourne, Australia Results (12/9)">
+                                        </div>
+                                    </a>
+                                
+                                <div class="featured-text">
+                                    <div class="title"><a
+                                            href="https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/">WWE Live From Melbourne, Australia Results (12/9)</a>
+                                    </div>
+                                    <div class="post-excerpt">WWE held a live event on December 9 from Rod Laver Arena...</div>
+                                    <div class="post-meta">
+                                        <span class="post-date">December 9, 2026 7:37 am</span>
+                                                                                    | <span class="post-author">By Jeremy Lambert</span>
+                                                                            </div>
+                                </div>
+                            </div><!-- /latest-post-item -->
+
+                        
+                            <div class="latest-post-item">
+                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9/">
+                                        <div class="image-container">
+                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09072648/cardmaker-image2-10.jpg"
+                                                alt="NJPW World Tag League Night 13 Results (12/9)">
+                                        </div>
+                                    </a>
+                                
+                                <div class="featured-text">
+                                    <div class="title"><a
+                                            href="https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9/">NJPW World Tag League Night 13 Results (12/9)</a>
+                                    </div>
+                                    <div class="post-excerpt">New Japan Pro-Wrestling held night 13 of its NJPW World Tag League...</div>
+                                    <div class="post-meta">
+                                        <span class="post-date">December 9, 2026 7:27 am</span>
+                                                                                    | <span class="post-author">By Jeremy Lambert</span>
+                                                                            </div>
+                                </div>
+                            </div><!-- /latest-post-item -->
 
                         
                             <div class="latest-post-item">
@@ -1252,78 +1315,15 @@ gtag("config", "GT-MQP9FZ6");
                             </div><!-- /latest-post-item -->
 
                         
-                            <div class="latest-post-item">
-                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/lucha-libre-aaa-results-12-5/">
-                                        <div class="image-container">
-                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05105927/HYpQ3B0aoAAarlS-768x432.jpeg"
-                                                alt="Lucha Libre AAA Results (12/5)">
-                                        </div>
-                                    </a>
-                                
-                                <div class="featured-text">
-                                    <div class="title"><a
-                                            href="https://www.fightful.com/wrestling/lucha-libre-aaa-results-12-5/">Lucha Libre AAA Results (12/5)</a>
-                                    </div>
-                                    <div class="post-excerpt">Lucha Libre AAA held its latest AAA on FOX event on December...</div>
-                                    <div class="post-meta">
-                                        <span class="post-date">December 6, 2026 12:57 pm</span>
-                                                                                    | <span class="post-author">By Jeremy Lambert</span>
-                                                                            </div>
-                                </div>
-                            </div><!-- /latest-post-item -->
-
-                        
-                            <div class="latest-post-item">
-                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/njpw-world-tag-leage-night-11-results-12-6/">
-                                        <div class="image-container">
-                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/06111045/cardmaker-image-13.jpg"
-                                                alt="NJPW World Tag Leage Night 11 Results (12/6)">
-                                        </div>
-                                    </a>
-                                
-                                <div class="featured-text">
-                                    <div class="title"><a
-                                            href="https://www.fightful.com/wrestling/njpw-world-tag-leage-night-11-results-12-6/">NJPW World Tag Leage Night 11 Results (12/6)</a>
-                                    </div>
-                                    <div class="post-excerpt">New Japan Pro-Wrestling held night 11 of its NJPW World Tag League...</div>
-                                    <div class="post-meta">
-                                        <span class="post-date">December 6, 2026 11:11 am</span>
-                                                                                    | <span class="post-author">By Jeremy Lambert</span>
-                                                                            </div>
-                                </div>
-                            </div><!-- /latest-post-item -->
-
-                        
-                            <div class="latest-post-item">
-                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/roh-tv-spoilers-taped-on-12-5/">
-                                        <div class="image-container">
-                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/05/05173015/roh-2023_60.jpg"
-                                                alt="ROH TV Spoilers (Taped On 12/5)">
-                                        </div>
-                                    </a>
-                                
-                                <div class="featured-text">
-                                    <div class="title"><a
-                                            href="https://www.fightful.com/wrestling/roh-tv-spoilers-taped-on-12-5/">ROH TV Spoilers (Taped On 12/5)</a>
-                                    </div>
-                                    <div class="post-excerpt">Spoilers from Ring Of Honor&#8217;s television taping on December 5th from the...</div>
-                                    <div class="post-meta">
-                                        <span class="post-date">December 6, 2026 9:02 am</span>
-                                                                                    | <span class="post-author">By Corey Brennan</span>
-                                                                            </div>
-                                </div>
-                            </div><!-- /latest-post-item -->
-
-                        
                     </div><!-- /latest-posts-list -->
 
                     <div class="pagination">
                         <span aria-current="page" class="page-numbers current">1</span>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202612091252&#038;zwts=20261209115144">2</a>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=3&#038;nocache=202612091252&#038;zwts=20261209115144">3</a>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202612091853&#038;zwts=20261209175133">2</a>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=3&#038;nocache=202612091853&#038;zwts=20261209175133">3</a>
 <span class="page-numbers dots">&hellip;</span>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=943&#038;nocache=202612091252&#038;zwts=20261209115144">943</a>
-<a class="next page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202612091252&#038;zwts=20261209115144">>></a>                    </div>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=943&#038;nocache=202612091853&#038;zwts=20261209175133">943</a>
+<a class="next page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202612091853&#038;zwts=20261209175133">>></a>                    </div>
 
                 </div><!-- /list-container -->
             </div><!-- /posts-container -->
@@ -1351,22 +1351,22 @@ gtag("config", "GT-MQP9FZ6");
 	<div class="the-subtitle"><h3>LATEST WRESTLING PODCAST</h3></div>
 </div>
 <div class="sidebar-single">
-	<div class="latest-wrestling-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/tony-dangelo-vs-myles-borne-on-wwe-nxt-12-8-2026-full-show-review-highlights/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/Dojmd-XvzrE/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
+	<div class="latest-wrestling-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/the-hardy-bros-departing-tna-mark-shapiros-controversial-comments-the-hump-12-9-2026-w-srs/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/cPcabi4XU68/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
 </div><div class="clearfix"></div></div><!-- .widget /--><div id="block-115" class="container-wrapper widget widget_block"><div class="widget-title the-global-title">
 	<div class="the-subtitle"><h3>LATEST THE HUMP</h3></div>
 </div>
 <div class="sidebar-single">
-	<div class="fightful-overbooked-podcasts sidebar-listing"><div class="podcast-item"><a class="sidebar-video" href="https://www.fightful.com/podcasts/we-remember-bronson-reed-aew-revolution-at-sofi-the-hump-12-2-2026-w-srs/"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/5SsOPj1OHoE/maxresdefault.jpg" alt="We Remember Bronson Reed; AEW Revolution At Sofi | The Hump 12/2/2026 w/ SRS Thumbnail"></a></div></div>
+	<div class="fightful-overbooked-podcasts sidebar-listing"><div class="podcast-item"><a class="sidebar-video" href="https://www.fightful.com/podcasts/the-hardy-bros-departing-tna-mark-shapiros-controversial-comments-the-hump-12-9-2026-w-srs/"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/cPcabi4XU68/maxresdefault.jpg" alt="The Hardy Bros Departing TNA? Mark Shapiro&#8217;s Controversial Comments | The Hump 12/9/2026 w/ SRS Thumbnail"></a></div></div>
 </div><div class="clearfix"></div></div><!-- .widget /--><div id="block-116" class="container-wrapper widget widget_block"><div class="widget-title the-global-title">
 	<div class="the-subtitle"><h3>LATEST FIGHTFUL OVERBOOKED</h3></div>
 </div>
 <div class="sidebar-single">
-	<div class="fightful-overbooked-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/mark-shapiro-loves-tko-staff-not-tko-talent-in-the-weeds-12-8-26/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/IUINX3zoNF8/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
+	<div class="fightful-overbooked-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/wwe-is-family-in-the-weeds-12-9-26/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/jYsbfVXx1eI/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
 </div><div class="clearfix"></div></div><!-- .widget /--><div id="block-117" class="container-wrapper widget widget_block"><div class="widget-title the-global-title">
 <div class="the-subtitle"><h3>RESULTS</h3></div>
 </div>
 <div class="sidebar-list">
-<ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-results-12-8-2026-birthright-vs-darkstate-tony-dangelo-vs-myles-borne-more/">WWE NXT Results (12/8/2026): BirthRight vs. DarkState, Tony D’Angelo vs. Myles Borne, More</a> <span class="date">December 8, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-holiday-live-tour-results-12-5-rusev-competes/">WWE NXT Holiday Live Tour Results (12/5): Rusev Competes</a> <span class="date">December 8, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more/">CMLL Lunes Clásico Results (12/7/2026): Sky Team vs. Soberano Jr. &amp; Yutani, Villano III Jr., More</a> <span class="date">December 8, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/nwa-powerrr-results-12-5-heath-wins-gold/">NWA Powerrr Results (12/5): Heath Wins Gold</a> <span class="date">December 7, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-raw-results-12-7-2026-sol-ruca-vs-lyra-valkyria-bayley-stephanie-vaquer-vs-judgment-day-more/">WWE Raw Results (12/7/2026): Sol Ruca vs. Lyra Valkyria, Bayley &amp; Stephanie Vaquer vs. Judgment Day, More</a> <span class="date">December 7, 2026 </span></li></ul>
+<ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/">CMLL Martes de Arena Mexico Results (12/8/2026): Místico &amp; Brillante Jr. vs. Depredadores, Two Title Matches, More</a> <span class="date">December 9, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/">WWE Live From Melbourne, Australia Results (12/9)</a> <span class="date">December 9, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9/">NJPW World Tag League Night 13 Results (12/9)</a> <span class="date">December 9, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-results-12-8-2026-birthright-vs-darkstate-tony-dangelo-vs-myles-borne-more/">WWE NXT Results (12/8/2026): BirthRight vs. DarkState, Tony D’Angelo vs. Myles Borne, More</a> <span class="date">December 8, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-holiday-live-tour-results-12-5-rusev-competes/">WWE NXT Holiday Live Tour Results (12/5): Rusev Competes</a> <span class="date">December 8, 2026 </span></li></ul>
 </div>
 <div class="clearfix"></div></div><!-- .widget /-->						</div><!-- .theiaStickySidebar /-->
 					</aside><!-- .sidebar /-->
@@ -1493,7 +1493,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/results/?nocache=202612091252&amp;zwts=20261209115144"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/results/?nocache=202612091853&amp;zwts=20261209175133"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -1517,7 +1517,7 @@ gtag("config", "GT-MQP9FZ6");
 		</div><!-- .tie-popup-container /-->
 	</div><!-- .tie-popup /-->
 	<style type="text/css" data-ctf-style="3">.ctf-feed-3 .ctf-tweet-actions a{font-size:12px!important;}.ctf-feed-3 .ctf-quoted-tweet{font-size:20px!important;}.ctf-feed-3 .ctf-twitterlink{font-size:9px!important;}.ctf-feed-3.ctf-regular-style .ctf-item, .ctf-feed-3 .ctf-header{border-bottom:1px solid #DDD!important;}</style><script id="patreon-wordpress-js-js" src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/js/app.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
-<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612091151"></script>
+<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612090551"></script>
 <script id="tie-scripts-js-extra">
 var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.php","is_side_aside_light":"","is_taqyeem_active":"","is_sticky_video":"","mobile_menu_top":"","mobile_menu_active":"area_1","mobile_menu_parent":"","lightbox_all":"true","lightbox_gallery":"true","lightbox_skin":"dark","lightbox_thumb":"horizontal","lightbox_arrows":"true","is_singular":"1","autoload_posts":"","reading_indicator":"true","lazyload":"","select_share":"true","select_share_twitter":"true","select_share_facebook":"true","select_share_linkedin":"","select_share_email":"","facebook_app_id":"5303202981","twitter_username":"","responsive_tables":"true","ad_blocker_detector":"","sticky_behavior":"default","sticky_desktop":"true","sticky_mobile":"true","sticky_mobile_behavior":"default","ajax_loader":"\u003Cdiv class=\"loader-overlay\"\u003E\n\t\t\t\t\u003Cdiv class=\"spinner\"\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce1\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce2\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce3\"\u003E \u003C/div\u003E\n\t\t\t\t\u003C/div\u003E\n\t\t\t\u003C/div\u003E","type_to_search":"","lang_no_results":"Nothing Found","sticky_share_mobile":"true","sticky_share_post":"","sticky_share_post_menu":""};
 //# sourceURL=tie-scripts-js-extra
@@ -1529,7 +1529,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="tie-js-desktop-js" src="https://www.fightful.com/wp-content/themes/jannah/assets/js/desktop.min.js?ver=7.3.0"></script>
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="ctf_scripts-js-extra">
-var ctfOptions = {"ajax_url":"https://www.fightful.com/wp-admin/admin-ajax.php","nonce":"1d4951e2f4","font_method":"svg","placeholder":"https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/img/placeholder.png","resized_url":"https://www.fightful.com/wp-content/uploads/sb-twitter-feed-images/"};
+var ctfOptions = {"ajax_url":"https://www.fightful.com/wp-admin/admin-ajax.php","nonce":"afd81d3e03","font_method":"svg","placeholder":"https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/img/placeholder.png","resized_url":"https://www.fightful.com/wp-content/uploads/sb-twitter-feed-images/"};
 //# sourceURL=ctf_scripts-js-extra
 </script>
 <script id="ctf_scripts-js" src="https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/js/ctf-scripts.min.js?ver=2.5.0"></script>
@@ -1568,5 +1568,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-09 06:51:51 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-09 12:51:40 by W3 Total Cache
 -->
