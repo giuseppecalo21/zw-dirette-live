@@ -7,27 +7,28 @@
 <script data-cfasync="false">window.ramp = window.ramp || {};window.ramp.que = window.ramp.que || [];</script>
 
 	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
-	<title>CMLL Martes de Arena Mexico Results (12/8/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
-	<meta name="description" content="Full results for the December 8, 2026, episode of CMLL Martes de Arena Mexico live from Arena Mexico in Mexico City, Mexico." />
-	<link rel="canonical" href="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" />
+	<title>WWE Live From Melbourne, Australia Results (12/9) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
+	<meta name="description" content="WWE held a live event on December 9 from Rod Laver Arena in Melbourne, Australia." />
+	<link rel="canonical" href="https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" />
 	<meta property="og:locale" content="en_US" />
 	<meta property="og:type" content="article" />
-	<meta property="og:title" content="CMLL Martes de Arena Mexico Results (12/8/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="og:description" content="Full results for the December 8, 2026, episode of CMLL Martes de Arena Mexico live from Arena Mexico in Mexico City, Mexico." />
-	<meta property="og:url" content="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more?xv=20261209082619" />
+	<meta property="og:title" content="WWE Live From Melbourne, Australia Results (12/9) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
+	<meta property="og:description" content="WWE held a live event on December 9 from Rod Laver Arena in Melbourne, Australia." />
+	<meta property="og:url" content="https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9?xv=20261209124000" />
 	<meta property="og:site_name" content="Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="article:published_time" content="2026-12-09T16:30:00+00:00" />
-	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484.png?v=20261209082619" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484-1024x576.png" />
-	<meta property="og:image:width" content="1024" />
-	<meta property="og:image:height" content="576" />
-	<meta property="og:image:type" content="image/png" />
-	<meta name="author" content="Luis Pulido" />
+	<meta property="article:published_time" content="2026-12-09T12:37:39+00:00" />
+	<meta property="article:modified_time" content="2026-12-09T12:40:00+00:00" />
+	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg?v=20261209124000" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg?v=20261209124000" />
+	<meta property="og:image:width" content="1920" />
+	<meta property="og:image:height" content="1080" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Jeremy Lambert" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484.png?v=20261209082619" />
+	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg?v=20261209124000" />
 	<meta name="twitter:creator" content="@Fightful" />
 	<meta name="twitter:site" content="@Fightful" />
 	<meta name="twitter:label1" content="Written by" />
-	<meta name="twitter:data1" content="Luis Pulido" />
+	<meta name="twitter:data1" content="Jeremy Lambert" />
 	<meta name="twitter:label2" content="Est. reading time" />
 	<meta name="twitter:data2" content="1 minute" />
 	<script type="application/ld+json" class="yoast-schema-graph">{
@@ -35,27 +36,32 @@
 	    "@graph": [
 	        {
 	            "@type": "NewsArticle",
-	            "@id": "https:\/\/www.fightful.com\/?p=343038#article",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/#article",
 	            "isPartOf": {
-	                "@id": "https:\/\/www.fightful.com\/?p=343038"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/"
 	            },
 	            "author": {
-	                "name": "Luis Pulido",
-	                "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/b8c3d25189e2b973e55d8335df83801d"
+	                "name": "Jeremy Lambert",
+	                "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/3bccc860a190a35948665f9f5abe4a90"
 	            },
-	            "headline": "CMLL Martes de Arena Mexico Results (12\/8\/2026): Místico &amp; Brillante Jr. vs. Depredadores, Two Title Matches, More",
-	            "datePublished": "2026-12-09T16:30:00+00:00",
+	            "headline": "WWE Live From Melbourne, Australia Results (12\/9)",
+	            "datePublished": "2026-12-09T12:37:39+00:00",
+	            "dateModified": "2026-12-09T12:40:00+00:00",
 	            "mainEntityOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/?p=343038"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/"
 	            },
-	            "wordCount": 194,
+	            "wordCount": 179,
 	            "publisher": {
 	                "@id": "https:\/\/www.fightful.com\/#organization"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/?p=343038#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/09030329\/image-484.png",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/10\/11190617\/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg",
+	            "keywords": [
+	                "WWE Live Results",
+	                "WWE Results"
+	            ],
 	            "articleSection": [
 	                "Wrestling"
 	            ],
@@ -63,30 +69,31 @@
 	        },
 	        {
 	            "@type": "WebPage",
-	            "@id": "https:\/\/www.fightful.com\/?p=343038",
-	            "url": "https:\/\/www.fightful.com\/?p=343038",
-	            "name": "CMLL Martes de Arena Mexico Results (12\/8\/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/",
+	            "url": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/",
+	            "name": "WWE Live From Melbourne, Australia Results (12\/9) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
 	            "isPartOf": {
 	                "@id": "https:\/\/www.fightful.com\/#website"
 	            },
 	            "primaryImageOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/?p=343038#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/#primaryimage"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/?p=343038#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/09030329\/image-484.png",
-	            "datePublished": "2026-12-09T16:30:00+00:00",
-	            "description": "Full results for the December 8, 2026, episode of CMLL Martes de Arena Mexico live from Arena Mexico in Mexico City, Mexico.",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/10\/11190617\/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg",
+	            "datePublished": "2026-12-09T12:37:39+00:00",
+	            "dateModified": "2026-12-09T12:40:00+00:00",
+	            "description": "WWE held a live event on December 9 from Rod Laver Arena in Melbourne, Australia.",
 	            "breadcrumb": {
-	                "@id": "https:\/\/www.fightful.com\/?p=343038#breadcrumb"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/#breadcrumb"
 	            },
 	            "inLanguage": "en-US",
 	            "potentialAction": [
 	                {
 	                    "@type": "ReadAction",
 	                    "target": [
-	                        "https:\/\/www.fightful.com\/?p=343038"
+	                        "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/"
 	                    ]
 	                }
 	            ]
@@ -94,16 +101,16 @@
 	        {
 	            "@type": "ImageObject",
 	            "inLanguage": "en-US",
-	            "@id": "https:\/\/www.fightful.com\/?p=343038#primaryimage",
-	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/09030329\/image-484.png",
-	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/09030329\/image-484.png",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/#primaryimage",
+	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/10\/11190617\/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg",
+	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/10\/11190617\/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg",
 	            "width": 1920,
 	            "height": 1080,
-	            "caption": "CMLL Martes de Arena Mexico Results"
+	            "caption": "wwe australia"
 	        },
 	        {
 	            "@type": "BreadcrumbList",
-	            "@id": "https:\/\/www.fightful.com\/?p=343038#breadcrumb",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-live-from-melbourne-australia-results-12-9\/#breadcrumb",
 	            "itemListElement": [
 	                {
 	                    "@type": "ListItem",
@@ -114,7 +121,7 @@
 	                {
 	                    "@type": "ListItem",
 	                    "position": 2,
-	                    "name": "CMLL Martes de Arena Mexico Results (12\/8\/2026): Místico &amp; Brillante Jr. vs. Depredadores, Two Title Matches, More"
+	                    "name": "WWE Live From Melbourne, Australia Results (12\/9)"
 	                }
 	            ]
 	        },
@@ -167,17 +174,17 @@
 	        },
 	        {
 	            "@type": "Person",
-	            "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/b8c3d25189e2b973e55d8335df83801d",
-	            "name": "Luis Pulido",
+	            "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/3bccc860a190a35948665f9f5abe4a90",
+	            "name": "Jeremy Lambert",
 	            "image": {
 	                "@type": "ImageObject",
 	                "inLanguage": "en-US",
-	                "@id": "https:\/\/secure.gravatar.com\/avatar\/4e303fe3955c0b0f7280a69075eb3627ffc8e483603774524c7b06008acce500?s=96&d=mm&r=g",
-	                "url": "https:\/\/secure.gravatar.com\/avatar\/4e303fe3955c0b0f7280a69075eb3627ffc8e483603774524c7b06008acce500?s=96&d=mm&r=g",
-	                "contentUrl": "https:\/\/secure.gravatar.com\/avatar\/4e303fe3955c0b0f7280a69075eb3627ffc8e483603774524c7b06008acce500?s=96&d=mm&r=g",
-	                "caption": "Luis Pulido"
+	                "@id": "https:\/\/secure.gravatar.com\/avatar\/6373b6078a913983f1df59b5dde573534dfd7dc5107f3321104f48a27891c95a?s=96&d=mm&r=g",
+	                "url": "https:\/\/secure.gravatar.com\/avatar\/6373b6078a913983f1df59b5dde573534dfd7dc5107f3321104f48a27891c95a?s=96&d=mm&r=g",
+	                "contentUrl": "https:\/\/secure.gravatar.com\/avatar\/6373b6078a913983f1df59b5dde573534dfd7dc5107f3321104f48a27891c95a?s=96&d=mm&r=g",
+	                "caption": "Jeremy Lambert"
 	            },
-	            "url": "https:\/\/www.fightful.com\/author\/luispulido\/"
+	            "url": "https:\/\/www.fightful.com\/author\/jeremyl\/"
 	        }
 	    ]
 	}</script>
@@ -221,8 +228,8 @@
 				--tie-buttons-color: #0070bb;--tie-buttons-text: #ffffff;--tie-buttons-hover-color: #003e89;--tie-buttons-hover-text: #FFFFFF;
 			}
 		</style>
-	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more%2F&#038;format=xml" />
+	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fwwe-live-from-melbourne-australia-results-12-9%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fwwe-live-from-melbourne-australia-results-12-9%2F&#038;format=xml" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" /><style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
@@ -283,7 +290,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1796838739&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1796838762&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -328,9 +335,9 @@ gtag("set", "developer_id.dZTNiMT", true);
 gtag("config", "GT-MQP9FZ6");
 //# sourceURL=google_gtagjs-js-after
 </script>
-<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/343038" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fightful.com/xmlrpc.php?rsd" />
+<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/343050" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fightful.com/xmlrpc.php?rsd" />
 
-<link rel='shortlink' href='https://www.fightful.com/?p=343038' />
+<link rel='shortlink' href='https://www.fightful.com/?p=343050' />
     <style id="fightful-bluesky-share-icon">
         .share-links .share-btn-icon.tie-icon-bluesky {
             background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjUzMCIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogPHBhdGggZD0ibTEzNS43MiA0NC4wM2M2Ni40OTYgNDkuOTIxIDEzOC4wMiAxNTEuMTQgMTY0LjI4IDIwNS40NiAyNi4yNjItNTQuMzE2IDk3Ljc4Mi0xNTUuNTQgMTY0LjI4LTIwNS40NiA0Ny45OC0zNi4wMjEgMTI1LjcyLTYzLjg5MiAxMjUuNzIgMjQuNzk1IDAgMTcuNzEyLTEwLjE1NSAxNDguNzktMTYuMTExIDE3MC4wNy0yMC43MDMgNzMuOTg0LTk2LjE0NCA5Mi44NTQtMTYzLjI1IDgxLjQzMyAxMTcuMyAxOS45NjQgMTQ3LjE0IDg2LjA5MiA4Mi42OTcgMTUyLjIyLTEyMi4zOSAxMjUuNTktMTc1LjkxLTMxLjUxMS0xODkuNjMtNzEuNzY2LTIuNTE0LTcuMzc5Ny0zLjY5MDQtMTAuODMyLTMuNzA3Ny03Ljg5NjQtMC4wMTc0LTIuOTM1Ny0xLjE5MzcgMC41MTY2OS0zLjcwNzcgNy44OTY0LTEzLjcxNCA0MC4yNTUtNjcuMjMzIDE5Ny4zNi0xODkuNjMgNzEuNzY2LTY0LjQ0NC02Ni4xMjgtMzQuNjA1LTEzMi4yNiA4Mi42OTctMTUyLjIyLTY3LjEwOCAxMS40MjEtMTQyLjU1LTcuNDQ5MS0xNjMuMjUtODEuNDMzLTUuOTU2Mi0yMS4yODItMTYuMTExLTE1Mi4zNi0xNi4xMTEtMTcwLjA3IDAtODguNjg3IDc3Ljc0Mi02MC44MTYgMTI1LjcyLTI0Ljc5NXoiIGZpbGw9IiMxMTg1ZmUiLz4KPC9zdmc+Cg==');
@@ -360,7 +367,7 @@ gtag("config", "GT-MQP9FZ6");
 <meta name="msapplication-TileImage" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/05/27195652/favicon.png" />
 </head>
 
-<body id="tie-body" class="wp-singular post-template-default single single-post postid-343038 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
+<body id="tie-body" class="wp-singular post-template-default single single-post postid-343050 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
 
 <div id="pw-stickytop-mobile"></div>
 
@@ -488,7 +495,7 @@ gtag("config", "GT-MQP9FZ6");
 <li id="menu-item-216386" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-216386"><a title="Podcasts" href="/podcasts-shows/">Podcasts</a></li>
 <li id="menu-item-181594" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181594"><a title="Gaming" href="/gaming/">Gaming</a></li>
 <li id="menu-item-181537" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181537"><a title="SHOP" href="https://shop.fightful.com">SHOP</a></li>
-<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9jbWxsLW1hcnRlcy1kZS1hcmVuYS1tZXhpY28tcmVzdWx0cy0xMi04LTIwMjYtbWlzdGljby1icmlsbGFudGUtanItdnMtZGVwcmVkYWRvcmVzLXR3by10aXRsZS1tYXRjaGVzLW1vcmVcLyJ9&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
+<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC93d2UtbGl2ZS1mcm9tLW1lbGJvdXJuZS1hdXN0cmFsaWEtcmVzdWx0cy0xMi05XC8ifQ%3D%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fwwe-live-from-melbourne-australia-results-12-9%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
 </ul></div>					</div><!-- .main-menu /-->
 
 					<ul class="components"></ul><!-- Components -->
@@ -516,10 +523,9 @@ gtag("config", "GT-MQP9FZ6");
 
 		<span class="post-cat-wrap"><a class="post-cat tie-cat-3" href="https://www.fightful.com/./wrestling/">Wrestling</a></span>
 		<h1 class="post-title entry-title">
-			CMLL Martes de Arena Mexico Results (12/8/2026): Místico &amp; Brillante Jr. vs. Depredadores, Two Title Matches, More		</h1>
+			WWE Live From Melbourne, Australia Results (12/9)		</h1>
 
-					<h2 class="entry-sub-title">CMLL Martes de Arena Mexico Results (12/8/2026): Místico & Brillante Jr. vs. Depredadores, Two Title Matches, More</h2>
-			<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>December 9, 2026, 11:30 am</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
+		<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 9, 2026, 7:37 am</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
 
 	
 	
@@ -530,57 +536,61 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29&#038;url=https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29%20https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
 
-		<div  class="featured-area"><div class="featured-area-inner"><img width="1920" height="1080" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484.png" class="attachment- size- wp-post-image" alt="CMLL Martes de Arena Mexico Results" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484.png 1920w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484-300x169.png 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484-1024x576.png 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484-768x432.png 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484-1536x864.png 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09030329/image-484-390x220.png 390w" sizes="(max-width: 1920px) 100vw, 1920px" /></div></div>		
+		<div  class="featured-area"><div class="featured-area-inner"><img width="1920" height="1080" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg" class="attachment- size- wp-post-image" alt="wwe australia" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg 1920w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080-300x169.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080-1024x576.jpg 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080-768x432.jpg 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080-1536x864.jpg 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080-390x220.jpg 390w" sizes="(max-width: 1920px) 100vw, 1920px" /></div></div>		
 		
 		<div class="entry-content entry clearfix">
 
-									<p><span style="font-weight: 400">Full results for the December 8, 2026, episode of CMLL Martes de Arena Mexico live from Arena Mexico in Mexico City, Mexico.</span><span id="more-343038"></span></p>
-<p><span style="font-weight: 400">Consejo Mundial de Lucha Libre held the event &#8220;Martes de Arena Mexico&#8221; on December 8, 2026, at Arena Mexico in Mexico City, Distrito Federal, Mexico. The show aired on CMLL&#8217;s YouTube Channel on a Membership Tier.</span></p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
+									<p>WWE held a live event on December 9 from Rod Laver Arena in Melbourne, Australia.</p>
+<p>Full results (courtesy of <a href="https://wrestling-bodyslam.com/2026/12/09/wednesday-december-9-2026-wwe-australia-live-tour-melbourne-au-the-complete-results/">Wrestling Bodyslam</a>) are below.</p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
 	
 </div></div></div>
-<p><span style="font-weight: 400">Fans can find the show&#8217;s results &amp; highlights below.</span></p>
-<p><span style="font-weight: 400">CMLL Martes de Arena Mexico (12/8/2026).</span></p>
+<p>WWE Live From Melbourne, Australia Results (12/9)</p>
 <ul>
-<li style="font-weight: 400"><strong>Okumura &amp; Shoma Kato def. Fuego &amp; Volcano.</strong></li>
-<li style="font-weight: 400"><strong>Cibernetico: Hijos Del Olimpo (Alexius, Astral &amp; Pendulo) def. Ola Negra (Dark Magic, Espanto Jr. &amp; Raider), Siniestros (Cerebro Negro Jr., Disturbio &amp; Infartro) and Forajidos (El Coyote, Polvora &amp; Vaquero Jr.)</strong></li>
-<li style="font-weight: 400"><strong>CMLL Mexican National Welterweight Championship Match: Capitan Suicida (c) def. Calavera Jr. II to retain the title.</strong></li>
-<li style="font-weight: 400"><strong>CMLL World Welterweight Championship Match: Titan (c) def. Yutani to retain the title.</strong></li>
-<li style="font-weight: 400"><strong>2/3 Falls Match: Místico &amp; Brillante Jr. def. Depredadores (Volador Jr. &amp; Vegas Depredador).</strong></li>
+<li>A ten-bell salute is held for Bronson Reed (Jermaine Haley). The roster comes onto the stage and CM Punk delivers a speech remembering Reed.</li>
+<li>Kevin Owens def. Johnny Gargano via DQ</li>
+<li>Kevin Owens &amp; Giulia def. Johnny Gargano &amp; Candice LeRae</li>
+<li>WWE Women&#8217;s Tag Team Championships: Charlotte Flair &amp; Tatum Paxley (c) def. Fatal Influence (Lainey Reid &amp; Fallon Henley)</li>
+<li>Gunther def. Finn Balor</li>
+<li>WWE Tag Team Championships: MFT (Tama Tonga &amp; Talla Tonga) def. Fraxiom (Nathan Frazer &amp; Axiom), Bakusai (Shinsuke Nakamura &amp; Koyoki) and The Miz &amp; Kit Wilson</li>
+<li>Street Fight: Cody Rhodes def. Baron Corbin</li>
+<li>Danhausen def. Ricky Saints</li>
+<li>WWE United States Championship: Trick Williams (c) def. Damian Priest</li>
+<li>WWE Women&#8217;s Championship: Tiffany Stratton (c) def. Paige</li>
+<li>Undisputed WWE Championship: Sami Zayn (c) def. CM Punk</li>
 </ul>
-<blockquote><p>https://twitter.com/CMLL_OFICIAL/status/2130512911642837215?s=20</p></blockquote>
-<p><span style="font-weight: 400">For more results from CMLL &amp; across the wrestling world, check out Fightful’s <a href="https://fightful.com/wrestling/results">results section</a>.</span></p>
+<p>You can find results from around the wrestling world at <a href="https://www.fightful.com/wrestling/results">Fightful&#8217;s results section</a>.</p>
 
 			<div class="stream-item stream-item-below-post-content"><div class="stream-item-size" style=""><div class="article-ad">
 	
-</div></div></div>
+</div></div></div><div class="post-bottom-meta post-bottom-tags post-tags-classic"><div class="post-bottom-meta-title"><span class="tie-icon-tags" aria-hidden="true"></span> Tags</div><span class="tagcloud"><a href="https://www.fightful.com/tag/wwe-live-results/" rel="tag">WWE Live Results</a> <a href="https://www.fightful.com/tag/wwe-results/" rel="tag">WWE Results</a></span></div>
 		</div><!-- .entry-content /-->
 		<div class="cmb-audio">
 					</div>
 						<div id="post-extra-info">
 			<div class="theiaStickySidebar">
-				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>December 9, 2026, 11:30 am</span></div><!-- .post-meta -->
+				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 9, 2026, 7:37 am</span></div><!-- .post-meta -->
 
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29&#038;url=https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29%20https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -598,13 +608,13 @@ gtag("config", "GT-MQP9FZ6");
 							<span> Share</span>
 						</div>
 						
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29&#038;url=https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29%20https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -617,33 +627,33 @@ gtag("config", "GT-MQP9FZ6");
 
 		<div class="prev-next-post-nav container-wrapper media-overlay">
 			<div class="tie-col-xs-6 prev-post">
-				<a href="https://www.fightful.com/wrestling/darby-allin-and-steven-borden-to-face-mark-davis-and-kazuchika-okada-at-aew-collision-winter-is-coming/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09112921/HZEEXMsXQAAMhBP-390x220.jpeg" class="post-thumb lazy" rel="prev">
+				<a href="https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/08093301/Untitled-Design-1-390x220.jpg" class="post-thumb lazy" rel="prev">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">Darby Allin And Steven Borden To Face Mark Davis And Kazuchika Okada At AEW Collision Winter Is Coming</span>
+							<span class="screen-reader-text">NJPW World Tag League 2026 Standings And Results Archive</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/darby-allin-and-steven-borden-to-face-mark-davis-and-kazuchika-okada-at-aew-collision-winter-is-coming/" rel="prev">
-					<h3 class="post-title">Darby Allin And Steven Borden To Face Mark Davis And Kazuchika Okada At AEW Collision Winter Is Coming</h3>
+				<a href="https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive/" rel="prev">
+					<h3 class="post-title">NJPW World Tag League 2026 Standings And Results Archive</h3>
 				</a>
 			</div>
 
 			
 			<div class="tie-col-xs-6 next-post">
-				<a href="https://www.fightful.com/wrestling/hangman-page-says-it-wouldnt-matter-if-he-regrets-stipulation-of-never-challenging-for-the-aew-world-title-again-ive-given-my-word/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/11/23000944/G6aiZYfbgAAGngU-390x220.jpeg" class="post-thumb lazy" rel="next">
+				<a href="https://www.fightful.com/wrestling/trish-stratus-myself-and-tiffany-stratton-have-really-good-chemistry/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/18222453/083_EVOLUTION_07132025CK_18494-8f243bdcd9d6a6aea7e4b4633d983c1b-390x220.jpg" class="post-thumb lazy" rel="next">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">Hangman Page Says &#039;It Wouldn&#039;t Matter&#039; If He Regrets Stipulation Of Never Challenging For The AEW World Title Again: &#039;I&#039;ve Given My Word&#039;</span>
+							<span class="screen-reader-text">Trish Stratus: Myself And Tiffany Stratton Have Really Good Chemistry</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/hangman-page-says-it-wouldnt-matter-if-he-regrets-stipulation-of-never-challenging-for-the-aew-world-title-again-ive-given-my-word/" rel="next">
-					<h3 class="post-title">Hangman Page Says &#039;It Wouldn&#039;t Matter&#039; If He Regrets Stipulation Of Never Challenging For The AEW World Title Again: &#039;I&#039;ve Given My Word&#039;</h3>
+				<a href="https://www.fightful.com/wrestling/trish-stratus-myself-and-tiffany-stratton-have-really-good-chemistry/" rel="next">
+					<h3 class="post-title">Trish Stratus: Myself And Tiffany Stratton Have Really Good Chemistry</h3>
 				</a>
 			</div>
 
@@ -797,22 +807,22 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-mobile" class="share-buttons share-buttons-mobile">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29&#038;url=https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://api.whatsapp.com/send?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
+				<a href="https://api.whatsapp.com/send?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29%20https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-whatsapp"></span> <span class="screen-reader-text">WhatsApp</span>
 				</a>
-				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/&text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
+				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/&text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
 					<span class="share-btn-icon tie-icon-paper-plane"></span> <span class="screen-reader-text">Telegram</span>
 				</a>
-				<a href="viber://forward?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
+				<a href="viber://forward?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29%20https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-phone"></span> <span class="screen-reader-text">Viber</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=CMLL%20Martes%20de%20Arena%20Mexico%20Results%20%2812%2F8%2F2026%29%3A%20M%C3%ADstico%20%26%20Brillante%20Jr.%20vs.%20Depredadores%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=WWE%20Live%20From%20Melbourne%2C%20Australia%20Results%20%2812%2F9%29%20https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -910,7 +920,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more/?zwts=20261209175218"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/wwe-live-from-melbourne-australia-results-12-9/?zwts=20261209175241"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -919,7 +929,7 @@ gtag("config", "GT-MQP9FZ6");
             .ptrn-button{display:block !important;;margin-top:20px !important;margin-bottom:20px !important;}
             .ptrn-button img {width: 272px; height:42px;}
             .patreon-msg {-webkit-border-radius: 6px;-moz-border-radius: 6px;-ms-border-radius: 6px;-o-border-radius: 6px;border-radius: 6px;padding:8px;margin-bottom:20px!important;display:block;border:1px solid #E6461A;background-color:#484848;color:#ffffff;}
-        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
+        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fwwe-live-from-melbourne-australia-results-12-9" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
 			
 			<button type="submit" class="button fullwidth login-submit">Log In</button>
 
@@ -948,7 +958,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="fightful-views-js-after">
 (function(){
-  var pid = 343038; if(!pid) return;
+  var pid = 343050; if(!pid) return;
   var key = 'pv_'+pid;
 
   function hasMark(){
@@ -1004,5 +1014,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-09 12:52:19 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-09 12:52:42 by W3 Total Cache
 -->
