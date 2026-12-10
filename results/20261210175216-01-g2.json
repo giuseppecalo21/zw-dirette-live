@@ -1,0 +1,51 @@
+{
+  "file": "20261210175216-01-g2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-10T17:52:28+00:00",
+  "response": [
+    {
+      "date": "2026-12-10T17:00:00",
+      "link": "https://zonawrestling.net/the-ajpw-odyssey-13/",
+      "title": {
+        "rendered": "The AJPW Odyssey #13"
+      }
+    },
+    {
+      "date": "2026-12-10T10:51:21",
+      "link": "https://zonawrestling.net/aew-continental-classic-2026-risultati-e-classifiche-dopo-la-night-7/",
+      "title": {
+        "rendered": "AEW: Continental Classic 2026, risultati e classifiche dopo la Night 7"
+      }
+    },
+    {
+      "date": "2026-12-10T06:58:04",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-winter-is-coming-09-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Dynamite Winter Is Coming 09.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-09T18:56:44",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-09-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 09.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-09T08:00:00",
+      "link": "https://zonawrestling.net/njpw-awards-2026-yota-tsuji-e-lmvp-oiwa-e-uemura-firmano-il-match-dellanno/",
+      "title": {
+        "rendered": "NJPW Awards 2026. Yota Tsuji è l’MVP, Oiwa e Uemura firmano il match dell’anno"
+      }
+    },
+    {
+      "date": "2026-12-06T18:54:35",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-06-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 06.12.2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "20261210175216-06-g7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-10T17:52:32+00:00",
+  "response": [
+    {
+      "id": 19043,
+      "count": 2,
+      "name": "Boltin Oleg"
+    }
+  ]
+}
