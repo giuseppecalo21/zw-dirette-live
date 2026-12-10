@@ -1,0 +1,19 @@
+{
+  "file": "20261210055432-08-q09.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-10T05:54:46+00:00",
+  "response": [
+    {
+      "id": 14829,
+      "count": 5,
+      "name": "THE UPRISING"
+    },
+    {
+      "id": 5887,
+      "count": 2,
+      "name": "Uprising"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file": "20261210055432-09-q10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-10T05:54:47+00:00",
+  "response": [
+    {
+      "id": 3076,
+      "count": 7,
+      "name": "Bull Dempsey"
+    },
+    {
+      "id": 14729,
+      "count": 34,
+      "name": "Charlie Dempsey"
+    }
+  ]
+}
