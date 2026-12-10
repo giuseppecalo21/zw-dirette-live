@@ -1,0 +1,30 @@
+{
+  "file": "20261210061914-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-10T06:19:27+00:00",
+  "response": [
+    {
+      "id": 387108,
+      "date": "2026-12-10T07:18:17",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-evolve-09-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE EVOLVE 09.12.2026"
+      },
+      "author": 1,
+      "featured_media": 387109,
+      "categories": [
+        2,
+        53
+      ],
+      "tags": [
+        14729,
+        354,
+        18904,
+        14428
+      ]
+    }
+  ]
+}
