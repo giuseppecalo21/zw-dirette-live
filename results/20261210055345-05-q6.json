@@ -1,0 +1,44 @@
+{
+  "file": "20261210055345-05-q6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-10T05:54:05+00:00",
+  "response": [
+    {
+      "date": "2026-10-11T00:31:01",
+      "link": "https://zonawrestling.net/risultati-dreamwave-trick-or-treat-2026/",
+      "title": {
+        "rendered": "RISULTATI: Dreamwave Trick or Treat 2026"
+      }
+    },
+    {
+      "date": "2025-03-16T22:28:13",
+      "link": "https://zonawrestling.net/josh-alexander-fa-unapparizione-a-sorpresa-a-maple-leaf-pro-wrestling-e-annuncia-il-suo-ritorno/",
+      "title": {
+        "rendered": "Josh Alexander fa un&#8217;apparizione a sorpresa a Maple Leaf Pro Wrestling e annuncia il suo ritorno"
+      }
+    },
+    {
+      "date": "2024-12-16T10:02:44",
+      "link": "https://zonawrestling.net/aew-njpw-mercedes-mone-sfidera-mina-shirakawa-a-wrestle-dynasty-due-titoli-in-palio/",
+      "title": {
+        "rendered": "AEW/NJPW: Mercedes Moné sfiderà Mina Shirakawa a Wrestle Dynasty due titoli in palio"
+      }
+    },
+    {
+      "date": "2023-12-17T22:57:48",
+      "link": "https://zonawrestling.net/revpro-annunciato-per-febbraio-lultimo-incontro-di-will-ospreay/",
+      "title": {
+        "rendered": "RevPro: Annunciato per febbraio l&#8217;ultimo incontro di Will Ospreay"
+      }
+    },
+    {
+      "date": "2023-12-17T12:50:00",
+      "link": "https://zonawrestling.net/risultati-revpro-uprising-2023-16-12-2023-finale-great-british-tag-league-2023/",
+      "title": {
+        "rendered": "RISULTATI: RevPro &#8220;Uprising 2023&#8221; 16.12.2023 (Finale Great British Tag League 2023)"
+      }
+    }
+  ]
+}

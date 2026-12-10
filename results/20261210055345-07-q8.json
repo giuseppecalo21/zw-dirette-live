@@ -1,0 +1,109 @@
+{
+  "file": "20261210055345-07-q8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-10T05:54:09+00:00",
+  "response": [
+    {
+      "id": 18133,
+      "count": 1,
+      "name": "#AEW"
+    },
+    {
+      "id": 18577,
+      "count": 3,
+      "name": "#AEW REDEMPTION"
+    },
+    {
+      "id": 18837,
+      "count": 1,
+      "name": "#AEWAllin"
+    },
+    {
+      "id": 18921,
+      "count": 1,
+      "name": "#AEWALLOUT"
+    },
+    {
+      "id": 16524,
+      "count": 1,
+      "name": "#AEWDoN"
+    },
+    {
+      "id": 18229,
+      "count": 3,
+      "name": "#AEWDynamite"
+    },
+    {
+      "id": 15511,
+      "count": 0,
+      "name": "AAEW"
+    },
+    {
+      "id": 13348,
+      "count": 0,
+      "name": "AEAEWWaew"
+    },
+    {
+      "id": 10650,
+      "count": 10392,
+      "name": "AEW"
+    },
+    {
+      "id": 15179,
+      "count": 2,
+      "name": "AEW All Access"
+    },
+    {
+      "id": 15290,
+      "count": 32,
+      "name": "aew all in"
+    },
+    {
+      "id": 18765,
+      "count": 2,
+      "name": "AEW All In 2023"
+    },
+    {
+      "id": 15861,
+      "count": 7,
+      "name": "AEW All In 2024"
+    },
+    {
+      "id": 17588,
+      "count": 1,
+      "name": "AEW All In 2025"
+    },
+    {
+      "id": 18434,
+      "count": 48,
+      "name": "AEW All In 2026"
+    },
+    {
+      "id": 15613,
+      "count": 13,
+      "name": "aew all in london"
+    },
+    {
+      "id": 15751,
+      "count": 2,
+      "name": "AEW All In London 2"
+    },
+    {
+      "id": 18337,
+      "count": 3,
+      "name": "AEW All In London 2026"
+    },
+    {
+      "id": 17602,
+      "count": 2,
+      "name": "AEW All In Texas"
+    },
+    {
+      "id": 17625,
+      "count": 3,
+      "name": "AEW All In Texas 2025"
+    }
+  ]
+}
