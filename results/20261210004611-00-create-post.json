@@ -1,0 +1,179 @@
+{
+  "file": "20261210004611-00-create-post.json",
+  "action": "create_post",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-10T00:46:42+00:00",
+  "response": {
+    "id": 387101,
+    "date": "2026-12-10T01:46:21",
+    "date_gmt": "2026-12-10T00:46:21",
+    "guid": {
+      "rendered": "https://zonawrestling.net/diretta-live-aew-dynamite-del-09-12-2026/",
+      "raw": "https://zonawrestling.net/diretta-live-aew-dynamite-del-09-12-2026/"
+    },
+    "modified": "2026-12-10T01:46:21",
+    "modified_gmt": "2026-12-10T00:46:21",
+    "password": "",
+    "slug": "diretta-live-aew-dynamite-del-09-12-2026",
+    "status": "publish",
+    "type": "post",
+    "link": "https://zonawrestling.net/diretta-live-aew-dynamite-del-09-12-2026/",
+    "title": {
+      "raw": "DIRETTA LIVE: AEW Dynamite del 09.12.2026",
+      "rendered": "DIRETTA LIVE: AEW Dynamite del 09.12.2026"
+    },
+    "content": {
+      "raw": "<p>Benvenuti alla diretta testuale di AEW Dynamite Winter is Coming, in onda dall’Arena Monterrey di Monterrey, in Messico. Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>",
+      "rendered": "<p>Benvenuti alla diretta testuale di AEW Dynamite Winter is Coming, in onda dall’Arena Monterrey di Monterrey, in Messico. Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>\n",
+      "protected": false,
+      "block_version": 0
+    },
+    "excerpt": {
+      "raw": "",
+      "rendered": "<p>Benvenuti alla diretta testuale di AEW Dynamite Winter is Coming, in onda dall’Arena Monterrey di Monterrey, in Messico. Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 319727,
+    "comment_status": "open",
+    "ping_status": "open",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "footnotes": ""
+    },
+    "categories": [
+      10805,
+      45
+    ],
+    "tags": [],
+    "permalink_template": "https://zonawrestling.net/%postname%/",
+    "generated_slug": "diretta-live-aew-dynamite-del-09-12-2026",
+    "class_list": [
+      "post-387101",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "has-post-thumbnail",
+      "category-aew",
+      "category-news"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/comments?post=387101"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 0,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101/revisions"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/media/319727"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/media?parent=387101"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/categories?post=387101"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/tags?post=387101"
+        }
+      ],
+      "wp:action-publish": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101"
+        }
+      ],
+      "wp:action-unfiltered-html": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101"
+        }
+      ],
+      "wp:action-sticky": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101"
+        }
+      ],
+      "wp:action-assign-author": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101"
+        }
+      ],
+      "wp:action-create-categories": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101"
+        }
+      ],
+      "wp:action-assign-categories": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101"
+        }
+      ],
+      "wp:action-create-tags": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101"
+        }
+      ],
+      "wp:action-assign-tags": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387101"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+}
