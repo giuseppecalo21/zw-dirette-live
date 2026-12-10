@@ -1,0 +1,28 @@
+{
+  "file": "20261210060038-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-10T06:00:49+00:00",
+  "response": [
+    {
+      "id": 387105,
+      "date": "2026-12-05T20:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-uprising-womens-athletes-12-04-12-2026/",
+      "title": {
+        "raw": "RISULTATI: Uprising Women’s Athletes 12 04.12.2026"
+      },
+      "author": 1,
+      "featured_media": 387106,
+      "categories": [
+        52,
+        2
+      ],
+      "tags": [
+        12596,
+        15788
+      ]
+    }
+  ]
+}
