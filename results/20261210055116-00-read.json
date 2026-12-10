@@ -1,0 +1,10 @@
+{
+  "file": "20261210055116-00-read.json",
+  "action": "fetch",
+  "http_status": 0,
+  "ok": false,
+  "processed_at": "2026-12-10T05:51:55+00:00",
+  "response": {
+    "error": "The read operation timed out"
+  }
+}
