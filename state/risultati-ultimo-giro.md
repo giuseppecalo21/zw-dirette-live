@@ -1,15 +1,18 @@
 # Risultati automatici – ultimo giro
 
-Ora: 10/12/2026 18:50 (ora italiana). Canale: Make (scenario 9888949).
+Ora: 11/12/2026 12:50-14:05 (ora italiana). Canale: Make (scenario 9888949).
 
-Nota: la chiamata Make ha restituito "Bad Gateway", ma l'esecuzione è andata a buon fine: articolo verificato sul sito
-(nessun rilancio, nessun doppione). Il clone locale era di nuovo in "HEAD detached": risolto con `git checkout -B main origin/main`.
+Nota: tutte e tre le chiamate Make hanno restituito "Bad Gateway", ma le esecuzioni sono andate a buon fine:
+articoli verificati sul sito (nessun rilancio, nessun doppione). Clone locale di nuovo in "HEAD detached": risolto con `git checkout -B main origin/main`.
 
-## Candidati (elenco Fightful con anti-cache, data in testa: Thursday, December 10 2026)
-- NJPW World Tag League Night 14 (10.12, pubblicato da Fightful alle 12:45 UTC) – PUBBLICATO:
-  https://zonawrestling.net/risultati-njpw-world-tag-league-10-12-2026/ (ID 387135, publish, autore 1, immagine 387136, categorie 2 + 10273).
-- ACTION Wrestling Bangers Only 7 (12/4) – ESCLUSO (federazione da saltare per richiesta di Giuseppe).
-- Già presenti sul sito: AEW Dynamite Winter Is Coming 09.12, Uprising Women's Athletes 12 04.12, WWE EVOLVE 09.12,
-  CMLL Martes de Arena México 08.12, WWE Live Event Melbourne 09.12, NJPW World Tag League Night 13 09.12, WWE NXT 08.12,
-  NXT Holiday Live Tour 05.12, CMLL Lunes Clásico 07.12, NWA Powerrr 05.12, WWE Raw 07.12, WWE Holiday Live Tour 06.12,
-  NOAH Legacy Rise 06.12.
+## Candidati (elenco Fightful con anti-cache, data in testa: Friday, December 11 2026)
+- ROH TV 10.12 (pubblicato da Fightful 11.12 02:45 UTC) – PUBBLICATO:
+  https://zonawrestling.net/risultati-roh-tv-10-12-2026/ (ID 387182, publish, autore 1, immagine 387183, categorie 2 + 50).
+- Bodyzoi Pressure 06.12 (pubblicato da Fightful 10.12 21:02 UTC, retrodatato al 07.12 20:00) – PUBBLICATO:
+  https://zonawrestling.net/risultati-bodyzoi-pressure-2026/ (ID 387185, publish, autore 1, immagine 387186, categorie 2 + 52).
+- TNA iMPACT 10.12 (pubblicato 02:32 UTC, modificato 11:30 UTC: atteso il superamento dei 90 minuti) – PUBBLICATO alle 14:01:
+  https://zonawrestling.net/risultati-tna-impact-10-12-2026/ (ID 387188, publish, autore 1, immagine 387189, categorie 2 + 9547).
+- WWE SmackDown 11.12 (Perth, pubblicato da Fightful alle 11:38 UTC, ancora in corso: solo 2 segmenti) – ANCORA IN CORSO, da fare al prossimo giro.
+- ACTION Wrestling Bangers Only 7 – ESCLUSO (federazione da saltare).
+- Già presenti sul sito: NJPW World Tag League Night 14 10.12, WWE EVOLVE 09.12, AEW Dynamite Winter Is Coming 09.12,
+  CMLL Martes 08.12, WWE Live Event Melbourne 09.12, Uprising Women's Athletes 12, NJPW WTL Night 13, NXT 08.12 e precedenti.
