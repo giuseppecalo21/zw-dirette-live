@@ -1,0 +1,24 @@
+{
+  "file": "20261211175619-00-v1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-11T17:56:28+00:00",
+  "response": [
+    {
+      "id": 387210,
+      "date": "2026-12-11T18:56:02",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-11-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE SmackDown 11.12.2026"
+      },
+      "author": 1,
+      "featured_media": 387211,
+      "categories": [
+        2,
+        53
+      ]
+    }
+  ]
+}
