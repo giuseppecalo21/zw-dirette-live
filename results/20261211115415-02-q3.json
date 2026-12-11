@@ -1,0 +1,44 @@
+{
+  "file": "20261211115415-02-q3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-11T11:54:30+00:00",
+  "response": [
+    {
+      "date": "2026-12-04T12:57:49",
+      "link": "https://zonawrestling.net/risultati-tna-impact-03-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 03.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-30T11:05:25",
+      "link": "https://zonawrestling.net/tna-la-compagnia-punta-al-risparmio-contratti-senza-stipendi-garantiti-per-molti-wrestler/",
+      "title": {
+        "rendered": "TNA: La compagnia punta al risparmio, contratti senza stipendi garantiti per molti wrestler"
+      }
+    },
+    {
+      "date": "2026-11-27T21:00:00",
+      "link": "https://zonawrestling.net/risultati-tna-impact-26-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 26.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-21T08:00:00",
+      "link": "https://zonawrestling.net/tna-destination-x-2026-una-piccola-gemma-nonostante-le-intemperie/",
+      "title": {
+        "rendered": "TNA Destination X 2026: Una piccola gemma nonostante le intemperie"
+      }
+    },
+    {
+      "date": "2026-11-20T15:34:18",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026-2/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    }
+  ]
+}

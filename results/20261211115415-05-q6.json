@@ -1,0 +1,44 @@
+{
+  "file": "20261211115415-05-q6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-11T11:54:45+00:00",
+  "response": [
+    {
+      "date": "2026-12-05T08:26:27",
+      "link": "https://zonawrestling.net/risultati-roh-final-battle-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH Final Battle 2026"
+      }
+    },
+    {
+      "date": "2026-12-04T12:59:59",
+      "link": "https://zonawrestling.net/risultati-roh-tv-03-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH TV 03.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-20T19:02:01",
+      "link": "https://zonawrestling.net/risultati-roh-tv-19-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH TV 19.11.2026"
+      }
+    },
+    {
+      "date": "2026-10-23T06:32:03",
+      "link": "https://zonawrestling.net/risultati-roh-tv-22-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH TV 22.10.2026"
+      }
+    },
+    {
+      "date": "2026-10-16T18:23:06",
+      "link": "https://zonawrestling.net/risultati-roh-tv-15-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH TV 15.10.2026"
+      }
+    }
+  ]
+}
