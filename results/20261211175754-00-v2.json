@@ -1,0 +1,24 @@
+{
+  "file": "20261211175754-00-v2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-11T17:58:03+00:00",
+  "response": [
+    {
+      "id": 387213,
+      "date": "2026-12-07T21:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-etu-enough-aint-enough-2026/",
+      "title": {
+        "raw": "RISULTATI: ETU Enough Ain't Enough 2026"
+      },
+      "author": 1,
+      "featured_media": 387214,
+      "categories": [
+        52,
+        2
+      ]
+    }
+  ]
+}
