@@ -1,0 +1,44 @@
+{
+  "file": "20261211175238-05-q6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-11T17:53:03+00:00",
+  "response": [
+    {
+      "date": "2026-12-08T00:53:35",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-cape-girardeau-06-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event Cape Girardeau 06.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-05T08:47:36",
+      "link": "https://zonawrestling.net/smackdown-04-12-2026-dovera-il-capitano/",
+      "title": {
+        "rendered": "SmackDown 04.12.2026 Dov&#8217;era il capitano?"
+      }
+    },
+    {
+      "date": "2026-12-05T08:33:01",
+      "link": "https://zonawrestling.net/wwe-alexa-bliss-deve-fermarsi-charlotte-trova-la-soluzione-con-tatum-paxley/",
+      "title": {
+        "rendered": "WWE: Alexa Bliss deve fermarsi, Charlotte trova la soluzione con Tatum Paxley"
+      }
+    },
+    {
+      "date": "2026-12-05T07:56:01",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-04-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 04.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-04T16:05:09",
+      "link": "https://zonawrestling.net/wwe-smackdown-annunciati-cody-rhodes-cm-punk-e-altre-grandi-star-dopo-survivor-series/",
+      "title": {
+        "rendered": "WWE: SmackDown, annunciati Cody Rhodes, CM Punk e altre grandi star dopo Survivor Series"
+      }
+    }
+  ]
+}
