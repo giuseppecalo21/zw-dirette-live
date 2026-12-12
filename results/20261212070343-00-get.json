@@ -1,0 +1,17 @@
+{
+  "file": "20261212070343-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T07:03:53+00:00",
+  "response": [
+    {
+      "id": 14571,
+      "name": "Tiffany Stratton"
+    },
+    {
+      "id": 16614,
+      "name": "Tiffany Strattone"
+    }
+  ]
+}
