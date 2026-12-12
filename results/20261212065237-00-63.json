@@ -1,0 +1,25 @@
+{
+  "file": "20261212065237-00-63.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T06:52:47+00:00",
+  "response": [
+    {
+      "id": 6507,
+      "name": "Featured"
+    },
+    {
+      "id": 45,
+      "name": "News"
+    },
+    {
+      "id": 2,
+      "name": "Risultati"
+    },
+    {
+      "id": 53,
+      "name": "WWE"
+    }
+  ]
+}
