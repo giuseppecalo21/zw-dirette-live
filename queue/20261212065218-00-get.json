@@ -1,0 +1,1 @@
+{"action": "get", "path": "wp/v2/posts/386375?context=edit&_fields=id,title,content,categories,tags,featured_media,excerpt,meta,slug,status,date"}
