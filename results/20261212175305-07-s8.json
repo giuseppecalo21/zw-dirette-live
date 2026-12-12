@@ -1,0 +1,49 @@
+{
+  "file": "20261212175305-07-s8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:53:42+00:00",
+  "response": [
+    {
+      "id": 386873,
+      "date": "2026-12-10T17:00:00",
+      "link": "https://zonawrestling.net/the-ajpw-odyssey-13/",
+      "title": {
+        "rendered": "The AJPW Odyssey #13"
+      }
+    },
+    {
+      "id": 386766,
+      "date": "2026-12-05T01:37:22",
+      "link": "https://zonawrestling.net/arriva-la-fine-per-trillertv-resta-senza-dipendenti-e-la-gcw-cerca-una-nuova-casa/",
+      "title": {
+        "rendered": "Arriva la fine per TrillerTV, resta senza dipendenti e la GCW cerca una nuova casa"
+      }
+    },
+    {
+      "id": 386753,
+      "date": "2026-11-30T19:00:00",
+      "link": "https://zonawrestling.net/risultati-progress-chapter-200-vendetta-4-2026/",
+      "title": {
+        "rendered": "RISULTATI: PROGRESS Chapter 200: Vendetta 4 2026"
+      }
+    },
+    {
+      "id": 386403,
+      "date": "2026-11-29T03:49:53",
+      "link": "https://zonawrestling.net/wwe-the-rock-si-ritira-ringrazia-i-fan-e-lascia-microfono-e-occhiali-sul-ring-a-survivor-series/",
+      "title": {
+        "rendered": "WWE: The Rock si ritira? Ringrazia i fan e lascia microfono e occhiali sul ring a Survivor Series"
+      }
+    },
+    {
+      "id": 386005,
+      "date": "2026-11-15T23:00:00",
+      "link": "https://zonawrestling.net/risultati-pridestyle-marvelous-west-coast-tidalshift-2026/",
+      "title": {
+        "rendered": "RISULTATI: PrideStyle x Marvelous x West Coast Tidalshift 2026"
+      }
+    }
+  ]
+}

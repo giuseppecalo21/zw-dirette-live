@@ -1,0 +1,14 @@
+{
+  "file": "20261212175305-15-t8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:53:49+00:00",
+  "response": [
+    {
+      "id": 4985,
+      "count": 16,
+      "name": "amazing red"
+    }
+  ]
+}

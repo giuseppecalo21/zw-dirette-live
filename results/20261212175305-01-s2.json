@@ -1,0 +1,49 @@
+{
+  "file": "20261212175305-01-s2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:53:20+00:00",
+  "response": [
+    {
+      "id": 387299,
+      "date": "2026-12-12T17:43:58",
+      "link": "https://zonawrestling.net/sami-zayn-commenta-il-suo-match-contro-kevin-owens-e-risponde-alle-aspre-critiche-intorno-alla-sua-vittoria/",
+      "title": {
+        "rendered": "WWE: Sami Zayn commenta il suo match contro Kevin Owens e risponde alle aspre critiche intorno alla sua vittoria"
+      }
+    },
+    {
+      "id": 387188,
+      "date": "2026-12-11T14:01:33",
+      "link": "https://zonawrestling.net/risultati-tna-impact-10-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 10.12.2026"
+      }
+    },
+    {
+      "id": 386582,
+      "date": "2026-12-03T17:00:00",
+      "link": "https://zonawrestling.net/the-ajpw-odyssey-12/",
+      "title": {
+        "rendered": "The AJPW Odyssey #12"
+      }
+    },
+    {
+      "id": 386014,
+      "date": "2026-11-23T10:13:49",
+      "link": "https://zonawrestling.net/dopo-la-morte-di-hulk-hogan-linda-hogan-avverte-i-suoi-detrattori-non-sentitevi-troppo-al-sicuro/",
+      "title": {
+        "rendered": "Dopo la morte di Hulk Hogan, Linda Hogan avverte i suoi detrattori: &#8220;Non sentitevi troppo al sicuro&#8221;"
+      }
+    },
+    {
+      "id": 385869,
+      "date": "2026-11-20T15:34:18",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026-2/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    }
+  ]
+}

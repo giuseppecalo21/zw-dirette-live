@@ -1,0 +1,49 @@
+{
+  "file": "20261212175305-06-s7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:53:38+00:00",
+  "response": [
+    {
+      "id": 387213,
+      "date": "2026-12-07T21:00:00",
+      "link": "https://zonawrestling.net/risultati-etu-enough-aint-enough-2026/",
+      "title": {
+        "rendered": "RISULTATI: ETU Enough Ain&#8217;t Enough 2026"
+      }
+    },
+    {
+      "id": 386756,
+      "date": "2026-11-30T21:30:00",
+      "link": "https://zonawrestling.net/risultati-jcw-series-of-survivals-2026/",
+      "title": {
+        "rendered": "RISULTATI: JCW Series Of Survivals 2026"
+      }
+    },
+    {
+      "id": 386303,
+      "date": "2026-11-27T15:43:04",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-27-29-novembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Survivor Series WarGames, World Tag League, Goddesses of STARDOM e tanto altro"
+      }
+    },
+    {
+      "id": 386325,
+      "date": "2026-11-23T20:00:00",
+      "link": "https://zonawrestling.net/risultati-pwj-loyalty-over-everything-2026/",
+      "title": {
+        "rendered": "RISULTATI: PWJ Loyalty Over Everything 2026"
+      }
+    },
+    {
+      "id": 386136,
+      "date": "2026-11-23T01:30:00",
+      "link": "https://zonawrestling.net/risultati-beyond-wrestling-rent-free-2026/",
+      "title": {
+        "rendered": "RISULTATI: Beyond Wrestling Rent Free 2026"
+      }
+    }
+  ]
+}

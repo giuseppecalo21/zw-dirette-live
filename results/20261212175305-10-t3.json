@@ -1,0 +1,59 @@
+{
+  "file": "20261212175305-10-t3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:53:45+00:00",
+  "response": [
+    {
+      "id": 14325,
+      "count": 1,
+      "name": "acclaimed vs hardy boyz"
+    },
+    {
+      "id": 13598,
+      "count": 0,
+      "name": "bartholomew hardy"
+    },
+    {
+      "id": 9996,
+      "count": 1,
+      "name": "broken hardy"
+    },
+    {
+      "id": 8314,
+      "count": 9,
+      "name": "Broken Hardys"
+    },
+    {
+      "id": 8365,
+      "count": 34,
+      "name": "Broken Matt Hardy"
+    },
+    {
+      "id": 14638,
+      "count": 1,
+      "name": "Greg Hardy"
+    },
+    {
+      "id": 2480,
+      "count": 28,
+      "name": "Hardy"
+    },
+    {
+      "id": 8936,
+      "count": 21,
+      "name": "Hardy Boys"
+    },
+    {
+      "id": 9190,
+      "count": 79,
+      "name": "hardy boyz"
+    },
+    {
+      "id": 9342,
+      "count": 3,
+      "name": "Hardy Boyz ritorno"
+    }
+  ]
+}

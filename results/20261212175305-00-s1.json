@@ -1,0 +1,49 @@
+{
+  "file": "20261212175305-00-s1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:53:17+00:00",
+  "response": [
+    {
+      "id": 386118,
+      "date": "2026-11-24T18:25:31",
+      "link": "https://zonawrestling.net/tommy-end-svela-quanto-intende-andare-avanti-nel-wrestling-professionistico/",
+      "title": {
+        "rendered": "Tommy End svela quanto intende andare avanti nel wrestling professionistico"
+      }
+    },
+    {
+      "id": 383655,
+      "date": "2026-10-21T19:45:53",
+      "link": "https://zonawrestling.net/tna-amazing-red-continua-la-sua-avventura-con-la-compagnia-dopo-la-vittoria-dellx-divison-championship/",
+      "title": {
+        "rendered": "TNA: Amazing Red continua la sua avventura con la compagnia dopo la vittoria dell&#8217;X-Divison Championship"
+      }
+    },
+    {
+      "id": 382788,
+      "date": "2026-10-11T21:36:58",
+      "link": "https://zonawrestling.net/video-hog-salvation-evento-completo/",
+      "title": {
+        "rendered": "VIDEO: HOG Salvation &#8211; Evento completo"
+      }
+    },
+    {
+      "id": 382703,
+      "date": "2026-10-11T00:15:00",
+      "link": "https://zonawrestling.net/risultati-house-of-glory-salvation-2026/",
+      "title": {
+        "rendered": "RISULTATI: House of Glory Salvation 2026"
+      }
+    },
+    {
+      "id": 381443,
+      "date": "2026-09-26T12:09:02",
+      "link": "https://zonawrestling.net/xelina-senza-filtri-in-wwe-ero-infelice-poi-lancia-un-duro-messaggio-ai-troll/",
+      "title": {
+        "rendered": "Xelina senza filtri: &#8220;In WWE ero infelice&#8221; poi lancia un duro messaggio ai troll"
+      }
+    }
+  ]
+}

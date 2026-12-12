@@ -1,0 +1,49 @@
+{
+  "file": "20261212175305-02-s3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:53:23+00:00",
+  "response": [
+    {
+      "id": 382963,
+      "date": "2026-10-13T23:15:23",
+      "link": "https://zonawrestling.net/tna-review-bound-for-glory-2026/",
+      "title": {
+        "rendered": "TNA: REVIEW BOUND FOR GLORY 2026"
+      }
+    },
+    {
+      "id": 382889,
+      "date": "2026-10-13T00:17:53",
+      "link": "https://zonawrestling.net/risultati-gcw-fight-club-2026-night-two/",
+      "title": {
+        "rendered": "RISULTATI: GCW Fight Club 2026 – Night Two"
+      }
+    },
+    {
+      "id": 381899,
+      "date": "2026-10-02T07:20:50",
+      "link": "https://zonawrestling.net/tna-mustafa-ali-contro-tre-ex-alleati-a-bound-for-glory-la-card-aggiornata/",
+      "title": {
+        "rendered": "TNA: Mustafa Ali contro tre ex alleati a Bound For Glory, la card aggiornata"
+      }
+    },
+    {
+      "id": 381359,
+      "date": "2026-09-25T07:36:35",
+      "link": "https://zonawrestling.net/tna-gli-ex-wyatt-sicks-joe-gacy-e-dexter-lumis-sono-i-misteriosi-aggressori-ora-si-chiamano-syx/",
+      "title": {
+        "rendered": "TNA: Gli ex Wyatt Sicks Joe Gacy e Dexter Lumis sono i misteriosi aggressori, ora si chiamano Syx"
+      }
+    },
+    {
+      "id": 379678,
+      "date": "2026-09-05T17:00:00",
+      "link": "https://zonawrestling.net/game-of-thrones-tenersi-stretti-leon-slater/",
+      "title": {
+        "rendered": "Game of Thrones: tenersi stretti Leon Slater"
+      }
+    }
+  ]
+}
