@@ -1,0 +1,13 @@
+{
+  "file": "20261212070356-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T07:04:10+00:00",
+  "response": [
+    {
+      "id": 2833,
+      "name": "Chelsea Green"
+    }
+  ]
+}
