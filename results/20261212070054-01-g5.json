@@ -1,0 +1,30 @@
+{
+  "file": "20261212070054-01-g5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T07:01:05+00:00",
+  "response": [
+    {
+      "id": 386376,
+      "title": {
+        "rendered": "survivor-series-2026.jpg"
+      },
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/11/28/survivor-series-2026.jpg.webp"
+    },
+    {
+      "id": 384457,
+      "title": {
+        "rendered": "WWE Wrestlepalooza 2026"
+      },
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/10/31/wwe-wrestlepalooza-2026.jpg"
+    },
+    {
+      "id": 378363,
+      "title": {
+        "rendered": "kevin-owens-ritorno-summerslam-2026"
+      },
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/08/03/kevin-owens-ritorno-summerslam-2026.jpg"
+    }
+  ]
+}
