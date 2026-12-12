@@ -1,0 +1,113 @@
+{
+  "file": "20261212055425-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T05:54:40+00:00",
+  "response": [
+    {
+      "id": 387231,
+      "date": "2026-11-21T20:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aaw-windy-city-classic-xxi-2026/",
+      "title": {
+        "raw": "RISULTATI: AAW Windy City Classic XXI 2026"
+      },
+      "author": 1,
+      "featured_media": 387232,
+      "categories": [
+        52,
+        2
+      ],
+      "tags": [
+        579,
+        13399,
+        5430,
+        1942,
+        12765
+      ]
+    },
+    {
+      "id": 348288,
+      "date": "2025-04-05T09:19:57",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-cm-punk-svela-il-favore-e-abbatte-roman-reigns-con-la-gts/",
+      "title": {
+        "raw": "WWE: CM Punk svela il favore e abbatte Roman Reigns con la GTS"
+      },
+      "author": 500,
+      "featured_media": 348289,
+      "categories": [
+        53
+      ],
+      "tags": [
+        128,
+        465,
+        564,
+        15544
+      ]
+    },
+    {
+      "id": 347565,
+      "date": "2025-03-25T23:18:41",
+      "status": "publish",
+      "link": "https://zonawrestling.net/stardom-mina-shirakawa-lascera-la-compagnia-probabile-la-firma-con-la-aew/",
+      "title": {
+        "raw": "STARDOM: Mina Shirakawa lascerà la compagnia, probabile la firma con la AEW"
+      },
+      "author": 570,
+      "featured_media": 339211,
+      "categories": [
+        10805,
+        14933
+      ],
+      "tags": [
+        10650,
+        14910,
+        612
+      ]
+    },
+    {
+      "id": 341993,
+      "date": "2025-01-12T23:01:57",
+      "status": "publish",
+      "link": "https://zonawrestling.net/njpw-sara-takeshita-lultimo-avversario-di-tanahashi-in-america/",
+      "title": {
+        "raw": "NJPW: Sarà Takeshita l'ultimo avversario di Tanahashi in America"
+      },
+      "author": 570,
+      "featured_media": 341994,
+      "categories": [
+        10805,
+        10273,
+        53
+      ],
+      "tags": [
+        10650,
+        127,
+        13171,
+        123,
+        14324
+      ]
+    },
+    {
+      "id": 337555,
+      "date": "2024-11-14T09:28:17",
+      "status": "publish",
+      "link": "https://zonawrestling.net/dynamite-13-11-2024-abbandonate-ogni-speranza/",
+      "title": {
+        "raw": "Dynamite 13.11.2024 \"Abbandonate ogni speranza\""
+      },
+      "author": 1,
+      "featured_media": 319727,
+      "categories": [
+        11400,
+        6507
+      ],
+      "tags": [
+        10650,
+        11389
+      ]
+    }
+  ]
+}
