@@ -1,0 +1,14 @@
+{
+  "file": "20261212140324-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T14:03:43+00:00",
+  "response": {
+    "id": 387241,
+    "date": "2026-12-12T14:30:00",
+    "modified": "2026-12-12T15:03:10",
+    "status": "publish",
+    "link": "https://zonawrestling.net/risultati-wwe-wrestlepalooza-2026/"
+  }
+}
