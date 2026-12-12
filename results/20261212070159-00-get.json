@@ -1,0 +1,13 @@
+{
+  "file": "20261212070159-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T07:02:08+00:00",
+  "response": {
+    "id": 386375,
+    "meta": {
+      "footnotes": ""
+    }
+  }
+}
