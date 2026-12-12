@@ -1,0 +1,12 @@
+{
+  "file": "20261212175155-00-read.json",
+  "action": "fetch",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:52:15+00:00",
+  "response": {
+    "bytes": 182212,
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "body_file": "20261212175155-00-read.body"
+}
