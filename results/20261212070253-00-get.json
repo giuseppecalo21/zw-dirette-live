@@ -1,0 +1,41 @@
+{
+  "file": "20261212070253-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T07:03:01+00:00",
+  "response": [
+    {
+      "id": 6156,
+      "name": "chad gable"
+    },
+    {
+      "id": 7069,
+      "name": "chad gable &amp; Jason Jordan"
+    },
+    {
+      "id": 17621,
+      "name": "chadgable"
+    },
+    {
+      "id": 16511,
+      "name": "Gable"
+    },
+    {
+      "id": 10704,
+      "name": "Gable and Roode"
+    },
+    {
+      "id": 16301,
+      "name": "Gable Stevenson"
+    },
+    {
+      "id": 13716,
+      "name": "Gable Steveson"
+    },
+    {
+      "id": 13169,
+      "name": "GableSteveson"
+    }
+  ]
+}
