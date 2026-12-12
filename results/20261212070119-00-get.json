@@ -1,0 +1,14 @@
+{
+  "file": "20261212070119-00-get.json",
+  "action": "get",
+  "http_status": 404,
+  "ok": false,
+  "processed_at": "2026-12-12T07:01:28+00:00",
+  "response": {
+    "code": "rest_no_route",
+    "message": "Nessun percorso fornisce una corrispondenza tra l'URL ed il metodo richiesto.",
+    "data": {
+      "status": 404
+    }
+  }
+}
