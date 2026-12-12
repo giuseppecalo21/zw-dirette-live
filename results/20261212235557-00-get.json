@@ -1,0 +1,30 @@
+{
+  "file": "20261212235557-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T23:56:09+00:00",
+  "response": [
+    {
+      "id": 387319,
+      "date": "2026-12-07T21:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-revpro-live-in-london-114-06-12-2026/",
+      "title": {
+        "raw": "RISULTATI: RevPro Live In London 114 06.12.2026"
+      },
+      "author": 1,
+      "featured_media": 387320,
+      "categories": [
+        15936,
+        2
+      ],
+      "tags": [
+        10093,
+        1297,
+        7528,
+        6808
+      ]
+    }
+  ]
+}
