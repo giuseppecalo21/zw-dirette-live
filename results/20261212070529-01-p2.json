@@ -1,0 +1,188 @@
+{
+  "file": "20261212070529-01-p2.json",
+  "action": "create_post",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-12T07:05:42+00:00",
+  "response": {
+    "id": 387242,
+    "date": "2026-12-12T12:00:00",
+    "date_gmt": "2026-12-12T11:00:00",
+    "guid": {
+      "rendered": "https://zonawrestling.net/?p=387242",
+      "raw": "https://zonawrestling.net/?p=387242"
+    },
+    "modified": "2026-12-12T12:00:00",
+    "modified_gmt": "2026-12-12T11:00:00",
+    "password": "",
+    "slug": "commenta-wrestlepalooza-2026-live",
+    "status": "future",
+    "type": "post",
+    "link": "https://zonawrestling.net/?p=387242",
+    "title": {
+      "raw": "Commenta Wrestlepalooza 2026 Live!",
+      "rendered": "Commenta Wrestlepalooza 2026 Live!"
+    },
+    "content": {
+      "raw": "<!-- wp:paragraph -->\n<p><em>Dalla RAC Arena di Perth l'ultimo PLE del 2026, da commentare insieme in diretta</em></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Alle 13 parte <strong>Wrestlepalooza 2026</strong>, in diretta su <strong>Netflix</strong>. Nel main event <strong>Sami Zayn</strong> difende il titolo WWE contro <strong>Kevin Owens</strong>, <strong>Tiffany Stratton</strong> mette in palio il Women's Championship contro <strong>Chelsea Green</strong> ed <strong>Ethan Page</strong> l'Intercontinental Title contro <strong>Chad Gable</strong>. In card anche <strong>Gunther</strong> contro <strong>\"The Demon\" Finn Balor</strong> e <strong>Seth Rollins</strong> e <strong>CM Punk</strong> contro i <strong>946</strong>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Scrivete qui sotto pronostici, reazioni a caldo e lamentele. Se invece vi interessano solo gli esiti, trovate tutto nei <a href=\"https://zonawrestling.net/risultati-wwe-wrestlepalooza-2026/\">risultati di Wrestlepalooza 2026</a>, aggiornati match dopo match e con la cronaca in diretta. Buona visione!</p>\n<!-- /wp:paragraph -->",
+      "rendered": "\n<p class=\"wp-block-paragraph\"><em>Dalla RAC Arena di Perth l&#8217;ultimo PLE del 2026, da commentare insieme in diretta</em></p>\n\n\n\n<p class=\"wp-block-paragraph\">Alle 13 parte <strong>Wrestlepalooza 2026</strong>, in diretta su <strong>Netflix</strong>. Nel main event <strong>Sami Zayn</strong> difende il titolo WWE contro <strong>Kevin Owens</strong>, <strong>Tiffany Stratton</strong> mette in palio il Women&#8217;s Championship contro <strong>Chelsea Green</strong> ed <strong>Ethan Page</strong> l&#8217;Intercontinental Title contro <strong>Chad Gable</strong>. In card anche <strong>Gunther</strong> contro <strong>&#8220;The Demon&#8221; Finn Balor</strong> e <strong>Seth Rollins</strong> e <strong>CM Punk</strong> contro i <strong>946</strong>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Scrivete qui sotto pronostici, reazioni a caldo e lamentele. Se invece vi interessano solo gli esiti, trovate tutto nei <a href=\"https://zonawrestling.net/risultati-wwe-wrestlepalooza-2026/\">risultati di Wrestlepalooza 2026</a>, aggiornati match dopo match e con la cronaca in diretta. Buona visione!</p>\n",
+      "protected": false,
+      "block_version": 1
+    },
+    "excerpt": {
+      "raw": "",
+      "rendered": "<p>Dalla RAC Arena di Perth l&#8217;ultimo PLE del 2026, da commentare insieme in diretta Alle 13 parte Wrestlepalooza 2026, in diretta su Netflix. Nel main event Sami Zayn difende il titolo WWE contro Kevin Owens, Tiffany Stratton mette in palio il Women&#8217;s Championship contro Chelsea Green ed Ethan Page l&#8217;Intercontinental Title contro Chad Gable. In [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 384457,
+    "comment_status": "open",
+    "ping_status": "open",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "footnotes": ""
+    },
+    "categories": [
+      6507,
+      45
+    ],
+    "tags": [
+      17723,
+      18810,
+      69,
+      18809
+    ],
+    "permalink_template": "https://zonawrestling.net/%postname%/",
+    "generated_slug": "commenta-wrestlepalooza-2026-live",
+    "class_list": [
+      "post-387242",
+      "post",
+      "type-post",
+      "status-future",
+      "format-standard",
+      "has-post-thumbnail",
+      "category-featured",
+      "category-news",
+      "tag-wrestlepalooza",
+      "tag-wrestlepalooza-2026",
+      "tag-wwe",
+      "tag-wwe-wrestlepalooza-2026"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/comments?post=387242"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 0,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242/revisions"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/media/384457"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/media?parent=387242"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/categories?post=387242"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/tags?post=387242"
+        }
+      ],
+      "wp:action-publish": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242"
+        }
+      ],
+      "wp:action-unfiltered-html": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242"
+        }
+      ],
+      "wp:action-sticky": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242"
+        }
+      ],
+      "wp:action-assign-author": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242"
+        }
+      ],
+      "wp:action-create-categories": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242"
+        }
+      ],
+      "wp:action-assign-categories": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242"
+        }
+      ],
+      "wp:action-create-tags": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242"
+        }
+      ],
+      "wp:action-assign-tags": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/posts/387242"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+}
