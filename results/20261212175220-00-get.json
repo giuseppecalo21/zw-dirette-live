@@ -1,0 +1,129 @@
+{
+  "file": "20261212175220-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:52:29+00:00",
+  "response": [
+    {
+      "id": 387241,
+      "date": "2026-12-12T14:30:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Wrestlepalooza 2026"
+      }
+    },
+    {
+      "id": 387269,
+      "date": "2026-12-12T12:54:59",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Viernes Espectacular 11.12.2026"
+      }
+    },
+    {
+      "id": 387210,
+      "date": "2026-12-11T18:56:02",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE SmackDown 11.12.2026"
+      }
+    },
+    {
+      "id": 387188,
+      "date": "2026-12-11T14:01:33",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: TNA iMPACT 10.12.2026"
+      }
+    },
+    {
+      "id": 387182,
+      "date": "2026-12-11T12:58:31",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ROH TV 10.12.2026"
+      }
+    },
+    {
+      "id": 387135,
+      "date": "2026-12-10T18:55:17",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 10.12.2026"
+      }
+    },
+    {
+      "id": 387108,
+      "date": "2026-12-10T07:18:17",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE EVOLVE 09.12.2026"
+      }
+    },
+    {
+      "id": 387102,
+      "date": "2026-12-10T06:58:04",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite Winter Is Coming 09.12.2026"
+      }
+    },
+    {
+      "id": 387098,
+      "date": "2026-12-10T00:55:29",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Martes de Arena México 08.12.2026"
+      }
+    },
+    {
+      "id": 387084,
+      "date": "2026-12-09T18:58:58",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Live Event Melbourne 09.12.2026"
+      }
+    },
+    {
+      "id": 387081,
+      "date": "2026-12-09T18:56:44",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 09.12.2026"
+      }
+    },
+    {
+      "id": 387047,
+      "date": "2026-12-09T06:56:32",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE NXT 08.12.2026"
+      }
+    },
+    {
+      "id": 387018,
+      "date": "2026-12-08T12:54:25",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Lunes Clásico 07.12.2026"
+      }
+    },
+    {
+      "id": 387013,
+      "date": "2026-12-08T11:35:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: IWA \"Fight for LILT 2026\" 06.12.2026"
+      }
+    },
+    {
+      "id": 386990,
+      "date": "2026-12-08T06:56:51",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Raw 07.12.2026"
+      }
+    }
+  ]
+}
