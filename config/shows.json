@@ -99,6 +99,24 @@
         "tipo": "wrestleview"
       },
       "_nota": "Diretta dentro l'articolo risultati 386375, già creato e attivato da Giuseppe: non creare articoli."
+    },
+    "wrestlepalooza": {
+      "nome": "WWE Wrestlepalooza 2026",
+      "titolo_articolo": "RISULTATI: WWE Wrestlepalooza 2026",
+      "federazione": "WWE",
+      "categoria_fed": 53,
+      "logo_media_id": 384457,
+      "giorno_us": "sabato 12.12.2026 (PLE dall'Australia, mattina USA)",
+      "inizio_italia": "13:00",
+      "durata_ore": 4,
+      "evento_speciale": true,
+      "parole": [
+        "wrestlepalooza"
+      ],
+      "fonte": {
+        "tipo": "wrestleview"
+      },
+      "_nota": "Diretta dentro l'articolo risultati 387241 (programmato da Claude per le 12:00 del 12.12, con 387242 'Commenta Wrestlepalooza 2026 Live!'): non creare articoli. Oltre alla diretta va aggiornata la lista dei risultati nell'articolo."
     }
   }
 }
