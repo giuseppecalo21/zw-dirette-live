@@ -1,0 +1,94 @@
+{
+  "file": "20261212175650-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-12T17:57:01+00:00",
+  "response": [
+    {
+      "id": 387303,
+      "date": "2026-12-12T18:55:55",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-house-of-glory-revelations-2026/",
+      "title": {
+        "raw": "RISULTATI: House of Glory Revelations 2026"
+      },
+      "author": 1,
+      "featured_media": 387304,
+      "categories": [
+        52,
+        2
+      ]
+    },
+    {
+      "id": 296060,
+      "date": "2023-04-17T15:40:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-icw-fight-forever-revelations-15-04-2023/",
+      "title": {
+        "raw": "RISULTATI: ICW Fight Forever: Revelations 15.04.2023"
+      },
+      "author": 319,
+      "featured_media": 295042,
+      "categories": [
+        52,
+        56,
+        45,
+        57,
+        2
+      ]
+    },
+    {
+      "id": 295123,
+      "date": "2023-04-14T12:15:45",
+      "status": "publish",
+      "link": "https://zonawrestling.net/icw-info-card-finale-fight-forever-revelations/",
+      "title": {
+        "raw": "ICW: Info & Card finale \"Fight Forever: Revelations\""
+      },
+      "author": 319,
+      "featured_media": 295042,
+      "categories": [
+        52,
+        56,
+        45,
+        57
+      ]
+    },
+    {
+      "id": 259133,
+      "date": "2022-01-23T23:30:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-progress-chapter-127-and-the-word-was-progress-23-01-2022/",
+      "title": {
+        "raw": "RISULTATI: PROGRESS Chapter 127: And The Word Was PROGRESS 23.01.2022"
+      },
+      "author": 319,
+      "featured_media": 259134,
+      "categories": [
+        52,
+        45,
+        13818,
+        2,
+        49
+      ]
+    },
+    {
+      "id": 252561,
+      "date": "2021-11-14T14:30:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-progress-chapter-125-castle-of-illusion-13-11-2021/",
+      "title": {
+        "raw": "RISULTATI: PROGRESS Chapter 125: Castle Of Illusion 13.11.2021"
+      },
+      "author": 319,
+      "featured_media": 252564,
+      "categories": [
+        52,
+        45,
+        13818,
+        2
+      ]
+    }
+  ]
+}
