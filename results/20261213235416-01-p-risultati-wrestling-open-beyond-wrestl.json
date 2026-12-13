@@ -1,0 +1,26 @@
+{
+  "file": "20261213235416-01-p-risultati-wrestling-open-beyond-wrestl.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T23:54:25+00:00",
+  "response": [
+    {
+      "id": 386838,
+      "date": "2026-12-04T21:00:00",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open (Beyond Wrestling) 03.12.2026"
+      },
+      "content": {
+        "raw": "<!-- wp:paragraph -->\n<p>La <strong>Beyond Wrestling</strong> è tornata in scena il 3 dicembre con una nuova puntata di <strong>Wrestling Open</strong>, al White Eagle di Worcester, in Massachusetts, trasmessa su <strong>IWTV</strong>. Nell'ultimo match della serata i <strong>Vibe</strong> (<strong>Mani Ariez</strong> e <strong>Sammy Diaz</strong>) vincono la finale della Eliminator Cup contro <strong>Peter Gianni</strong> e <strong>23 Hazard</strong>, mentre <strong>Stan Michael</strong> supera <strong>Omar La Casa</strong> nel Discovery Gauntlet.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Tutti i risultati di Wrestling Open del 3 dicembre</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Spotlight Match: <strong>Shannon Levangie</strong> batte <strong>Nat Castle</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Kylon King</strong> e <strong>Armani Kayos</strong> battono <strong>Aaron Ortiz</strong> e <strong>Devin Reno</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Bobby Casale</strong> batte <strong>Nick Robles</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Discovery Gauntlet: <strong>Stan Michael</strong> batte <strong>Omar La Casa</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Danny Miles</strong> batte <strong>Buck Sawin</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>TJ Crawford</strong> batte <strong>Brett Mettro</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Brad Hollister</strong> batte <strong>Victor Chase</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Myles Hawkins</strong> batte <strong>Rain Conway</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Finale della Eliminator Cup: <strong>The Vibe</strong> (<strong>Mani Ariez</strong> e <strong>Sammy Diaz</strong>) battono <strong>Peter Gianni</strong> e <strong>23 Hazard</strong></li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">I Vibe vincono la Eliminator Cup</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>La finale della Eliminator Cup chiude la serata: <strong>Mani Ariez</strong> e <strong>Sammy Diaz</strong> hanno la meglio su <strong>Peter Gianni</strong> e <strong>23 Hazard</strong> e si aggiudicano il torneo. Il precedente appuntamento era stato <a href=\"https://zonawrestling.net/risultati-wrestling-open-ri-30-11-2026/\">Wrestling Open RI del 30 novembre</a>.</p>\n<!-- /wp:paragraph -->\n\n"
+      },
+      "categories": [
+        52,
+        2
+      ],
+      "tags": [
+        3802
+      ]
+    }
+  ]
+}
