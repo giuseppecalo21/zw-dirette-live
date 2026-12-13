@@ -1,0 +1,37 @@
+{
+  "file": "20261213055812-00-risultato-2.json",
+  "action": "create_post_image",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-13T05:59:00+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 387332,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/12/13/risultati-aew-collision-winter-is-coming-12-12-2026.jpeg"
+    },
+    "post": {
+      "id": 387333,
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aew-collision-winter-is-coming-12-12-2026/",
+      "slug": "risultati-aew-collision-winter-is-coming-12-12-2026",
+      "date": "2026-12-13T06:58:45",
+      "featured_media": 387332,
+      "categories": [
+        10805,
+        2
+      ],
+      "tags": [
+        15173,
+        10896,
+        15784,
+        2979,
+        12768,
+        11589,
+        11994,
+        12746
+      ],
+      "title": "RISULTATI: AEW Collision Winter Is Coming 12.12.2026"
+    }
+  }
+}
