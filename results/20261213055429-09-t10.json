@@ -1,0 +1,39 @@
+{
+  "file": "20261213055429-09-t10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T05:54:46+00:00",
+  "response": [
+    {
+      "id": 18070,
+      "count": 3,
+      "name": "AEW Dynamite Winter is Coming"
+    },
+    {
+      "id": 19173,
+      "count": 1,
+      "name": "AEW Dynamite: Winter Is Coming"
+    },
+    {
+      "id": 12753,
+      "count": 11,
+      "name": "aew winter is coming"
+    },
+    {
+      "id": 18771,
+      "count": 1,
+      "name": "Dynamite: Winter Is Coming"
+    },
+    {
+      "id": 12746,
+      "count": 24,
+      "name": "winter is coming"
+    },
+    {
+      "id": 18024,
+      "count": 1,
+      "name": "Winter is Coming 2025"
+    }
+  ]
+}

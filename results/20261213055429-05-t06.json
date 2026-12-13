@@ -1,0 +1,14 @@
+{
+  "file": "20261213055429-05-t06.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T05:54:43+00:00",
+  "response": [
+    {
+      "id": 17466,
+      "count": 25,
+      "name": "Jackson Drake"
+    }
+  ]
+}

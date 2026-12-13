@@ -1,0 +1,44 @@
+{
+  "file": "20261213055429-11-t12.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T05:54:52+00:00",
+  "response": [
+    {
+      "date": "2026-12-12T11:37:19",
+      "link": "https://zonawrestling.net/mason-rook-risponde-a-chi-non-lo-ritiene-adatto-alla-wwe-non-ho-laspetto-da-superstar-problema-vostro/",
+      "title": {
+        "rendered": "Mason Rook risponde a chi non lo ritiene adatto alla WWE: &#8220;Non ho l&#8217;aspetto da Superstar? Problema vostro&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-11T15:41:54",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-11-13-dicembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Wrestlepalooza, NXT TLC, World Tag League e tanto altro"
+      }
+    },
+    {
+      "date": "2026-12-09T15:20:47",
+      "link": "https://zonawrestling.net/nxt-08-12-2026-john-cena-politicamente-impreciso-smashdown-classic/",
+      "title": {
+        "rendered": "NXT 08.12.2026 John Cena &#8220;Politicamente impreciso Smashdown&#8221; Classic"
+      }
+    },
+    {
+      "date": "2026-12-09T06:56:32",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-08-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 08.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-06T20:00:00",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-holiday-live-tour-riverside-05-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT Holiday Live Tour Riverside 05.12.2026"
+      }
+    }
+  ]
+}

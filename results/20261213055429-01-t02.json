@@ -1,0 +1,59 @@
+{
+  "file": "20261213055429-01-t02.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T05:54:40+00:00",
+  "response": [
+    {
+      "id": 6799,
+      "count": 1,
+      "name": "DVD TLC"
+    },
+    {
+      "id": 19118,
+      "count": 1,
+      "name": "NXT TLC"
+    },
+    {
+      "id": 19119,
+      "count": 4,
+      "name": "NXT TLC 2026"
+    },
+    {
+      "id": 2292,
+      "count": 176,
+      "name": "TLC"
+    },
+    {
+      "id": 13678,
+      "count": 2,
+      "name": "TLC 2009"
+    },
+    {
+      "id": 6553,
+      "count": 5,
+      "name": "tlc 2015"
+    },
+    {
+      "id": 8663,
+      "count": 2,
+      "name": "TLC 2016"
+    },
+    {
+      "id": 14100,
+      "count": 1,
+      "name": "tlc 2017"
+    },
+    {
+      "id": 10407,
+      "count": 5,
+      "name": "TLC 2018"
+    },
+    {
+      "id": 11576,
+      "count": 2,
+      "name": "TLC 2019"
+    }
+  ]
+}
