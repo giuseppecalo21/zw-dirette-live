@@ -1,1 +1,0 @@
-{"action": "get", "path": "wp/v2/posts?search=Collision&per_page=3&_fields=id,title,status,date,link"}
