@@ -1,0 +1,44 @@
+{
+  "file": "20261213235451-06-q-07.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T23:55:12+00:00",
+  "response": [
+    {
+      "date": "2026-12-03T09:47:15",
+      "link": "https://zonawrestling.net/aew-will-ospreay-lascia-vacante-laew-world-championship/",
+      "title": {
+        "rendered": "AEW: Will Ospreay lascia vacante l’AEW World Championship"
+      }
+    },
+    {
+      "date": "2026-11-30T17:00:00",
+      "link": "https://zonawrestling.net/lautostrada-del-wrestling-italiano/",
+      "title": {
+        "rendered": "L&#8217;Autostrada del Wrestling italiano"
+      }
+    },
+    {
+      "date": "2026-11-17T15:57:09",
+      "link": "https://zonawrestling.net/wwe-liv-morgan-ufficialmente-una-nuova-partecipante-del-john-cena-classic/",
+      "title": {
+        "rendered": "WWE: Liv Morgan ufficialmente una nuova partecipante del John Cena Classic"
+      }
+    },
+    {
+      "date": "2026-09-30T20:43:58",
+      "link": "https://zonawrestling.net/roman-reigns-si-racconta-combatto-ancora-con-la-dismorfia-corporea-e-la-leucemia/",
+      "title": {
+        "rendered": "Roman Reigns si racconta: &#8220;Combatto ancora con la dismorfia corporea e la leucemia&#8221;"
+      }
+    },
+    {
+      "date": "2026-09-26T15:05:20",
+      "link": "https://zonawrestling.net/aew-britt-baker-replica-alle-critiche-sulla-sua-salute-mentale-e-accusa-una-giornalista/",
+      "title": {
+        "rendered": "AEW: Britt Baker replica alle critiche sulla sua salute mentale e accusa una giornalista"
+      }
+    }
+  ]
+}

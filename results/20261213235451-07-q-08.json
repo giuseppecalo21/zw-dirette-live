@@ -1,0 +1,44 @@
+{
+  "file": "20261213235451-07-q-08.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T23:55:16+00:00",
+  "response": [
+    {
+      "date": "2026-11-13T20:59:00",
+      "link": "https://zonawrestling.net/risultati-wrestling-open-12-11-2026-2/",
+      "title": {
+        "rendered": "RISULTATI: Wrestling Open (Beyond Wrestling) 12.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-13T12:00:00",
+      "link": "https://zonawrestling.net/risultati-wrestling-open-12-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: Wrestling Open 12.11.2026"
+      }
+    },
+    {
+      "date": "2026-10-31T13:00:00",
+      "link": "https://zonawrestling.net/risultati-lol-wrestling-mischief-night-mayhem-5-2026/",
+      "title": {
+        "rendered": "RISULTATI: LOL Wrestling Mischief Night Mayhem 5 2026"
+      }
+    },
+    {
+      "date": "2026-10-30T12:00:00",
+      "link": "https://zonawrestling.net/risultati-wrestling-open-29-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: Wrestling Open 29.10.2026"
+      }
+    },
+    {
+      "date": "2026-10-26T20:00:00",
+      "link": "https://zonawrestling.net/risultati-glory-pro-fear-of-the-dark-2026/",
+      "title": {
+        "rendered": "RISULTATI: Glory Pro Fear Of The Dark 2026"
+      }
+    }
+  ]
+}
