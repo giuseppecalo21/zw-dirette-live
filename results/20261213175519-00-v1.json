@@ -1,0 +1,41 @@
+{
+  "file": "20261213175519-00-v1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T17:55:30+00:00",
+  "response": [
+    {
+      "id": 387381,
+      "date": "2026-12-13T18:54:06",
+      "slug": "risultati-njpw-world-tag-league-13-12-2026",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-13-12-2026/",
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 13.12.2026"
+      },
+      "author": 1,
+      "featured_media": 387380,
+      "categories": [
+        10273,
+        2
+      ]
+    },
+    {
+      "id": 313526,
+      "date": "2023-12-14T23:48:45",
+      "slug": "dynamite-13-12-2023-winter-is-coming-night-1",
+      "status": "publish",
+      "link": "https://zonawrestling.net/dynamite-13-12-2023-winter-is-coming-night-1/",
+      "title": {
+        "raw": "Dynamite 13.12.2023 Winter Is Coming Night 1"
+      },
+      "author": 524,
+      "featured_media": 286901,
+      "categories": [
+        11400,
+        6507
+      ]
+    }
+  ]
+}
