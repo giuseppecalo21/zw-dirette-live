@@ -1,0 +1,44 @@
+{
+  "file": "20261213055323-02-q03.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T05:53:47+00:00",
+  "response": [
+    {
+      "date": "2026-12-07T21:00:00",
+      "link": "https://zonawrestling.net/risultati-etu-enough-aint-enough-2026/",
+      "title": {
+        "rendered": "RISULTATI: ETU Enough Ain&#8217;t Enough 2026"
+      }
+    },
+    {
+      "date": "2026-09-05T12:02:44",
+      "link": "https://zonawrestling.net/wwe-sami-zayn-interferisce-nel-match-tra-cm-punk-e-johnny-gargano-titolo-in-palio-la-prossima-settimana/",
+      "title": {
+        "rendered": "WWE: Sami Zayn interferisce nel match tra CM Punk e Johnny Gargano, titolo in palio la prossima settimana"
+      }
+    },
+    {
+      "date": "2026-08-22T10:57:20",
+      "link": "https://zonawrestling.net/wwe-lil-yachty-contro-baron-corbin-a-sunday-nights-main-event-una-sfida-folle-con-una-grande-posta-in-palio/",
+      "title": {
+        "rendered": "WWE: Lil Yachty contro Baron Corbin a Sunday Night’s Main Event, una sfida folle con una posta in palio"
+      }
+    },
+    {
+      "date": "2026-07-09T11:07:15",
+      "link": "https://zonawrestling.net/aew-kyle-fletcher-detronizza-konosuke-takeshita-e-conquista-laew-international-championship/",
+      "title": {
+        "rendered": "AEW: Kyle Fletcher detronizza Konosuke Takeshita e conquista l’AEW International Championship"
+      }
+    },
+    {
+      "date": "2026-07-01T15:07:48",
+      "link": "https://zonawrestling.net/wwe-roman-reigns-vs-seth-rollins-a-summerslam-ma-il-wwe-universe-si-ribella/",
+      "title": {
+        "rendered": "WWE: Roman Reigns vs Seth Rollins a SummerSlam, ma il WWE Universe si ribella"
+      }
+    }
+  ]
+}

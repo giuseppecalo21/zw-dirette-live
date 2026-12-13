@@ -1,0 +1,24 @@
+{
+  "file": "20261213055323-19-q20.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T05:54:11+00:00",
+  "response": [
+    {
+      "id": 2565,
+      "count": 219,
+      "name": "KAZUCHIKA OKADA"
+    },
+    {
+      "id": 14108,
+      "count": 33,
+      "name": "Okada"
+    },
+    {
+      "id": 17730,
+      "count": 3,
+      "name": "Taro Okada"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "file": "20261213055323-06-q07.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T05:53:54+00:00",
+  "response": [
+    {
+      "date": "2026-12-11T15:41:54",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-11-13-dicembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Wrestlepalooza, NXT TLC, World Tag League e tanto altro"
+      }
+    },
+    {
+      "date": "2026-12-10T21:54:29",
+      "link": "https://zonawrestling.net/wwe-pareri-del-backstage-sui-perros-del-mal-tra-aaa-ed-nxt/",
+      "title": {
+        "rendered": "WWE: Pareri del backstage sui Perros del Mal tra AAA ed NXT"
+      }
+    },
+    {
+      "date": "2026-12-09T15:20:47",
+      "link": "https://zonawrestling.net/nxt-08-12-2026-john-cena-politicamente-impreciso-smashdown-classic/",
+      "title": {
+        "rendered": "NXT 08.12.2026 John Cena &#8220;Politicamente impreciso Smashdown&#8221; Classic"
+      }
+    },
+    {
+      "date": "2026-12-09T11:34:59",
+      "link": "https://zonawrestling.net/wwe-saranno-i-darkstate-a-sfidare-i-los-perros-del-mal-per-i-titoli-aaa-trios-a-nxt-tlc/",
+      "title": {
+        "rendered": "WWE: Saranno i DarkState a sfidare i Los Perros del Mal per i titoli AAA Trios a NXT TLC"
+      }
+    },
+    {
+      "date": "2026-12-09T10:36:25",
+      "link": "https://zonawrestling.net/wwe-kelani-jordan-e-izzi-dame-cadono-prima-di-tlc-kendal-grey-e-wren-sinclair-conquistano-la-vittoria/",
+      "title": {
+        "rendered": "WWE: Kelani Jordan e Izzi Dame cadono prima di TLC, Kendal Grey e Wren Sinclair conquistano la vittoria"
+      }
+    },
+    {
+      "date": "2026-12-09T06:56:32",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-08-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 08.12.2026"
+      }
+    }
+  ]
+}
