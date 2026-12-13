@@ -7,23 +7,23 @@
 <script data-cfasync="false">window.ramp = window.ramp || {};window.ramp.que = window.ramp.que || [];</script>
 
 	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
-	<title>Limitless Recipe For Hate Results And Stream (12/11) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
-	<meta name="description" content="Limitless Wrestling held its Limitless Recipe For Hate event on December 11 from Yarmouth, ME. The event aired on YouTube." />
-	<link rel="canonical" href="https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" />
+	<title>EVE 158: A Night On The Naughty List Results (12/11) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
+	<meta name="description" content="Pro Wrestling EVE held its EVE 158: A Night On The Naughty List event on December 11 from The Big Penny Social in London, England." />
+	<link rel="canonical" href="https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" />
 	<meta property="og:locale" content="en_US" />
 	<meta property="og:type" content="article" />
-	<meta property="og:title" content="Limitless Recipe For Hate Results And Stream (12/11) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="og:description" content="Limitless Wrestling held its Limitless Recipe For Hate event on December 11 from Yarmouth, ME. The event aired on YouTube." />
-	<meta property="og:url" content="https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11?xv=20261213234845" />
+	<meta property="og:title" content="EVE 158: A Night On The Naughty List Results (12/11) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
+	<meta property="og:description" content="Pro Wrestling EVE held its EVE 158: A Night On The Naughty List event on December 11 from The Big Penny Social in London, England." />
+	<meta property="og:url" content="https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11?xv=20261213213530" />
 	<meta property="og:site_name" content="Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="article:published_time" content="2026-12-13T23:48:45+00:00" />
-	<meta property="og:image" content="https://www.fightful.com/social-thumb/youtube/U8EROgETMIQ.jpg" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13184848/maxresdefault-71.jpg" />
-	<meta property="og:image:width" content="1280" />
-	<meta property="og:image:height" content="720" />
-	<meta property="og:image:type" content="image/jpeg" />
+	<meta property="article:published_time" content="2026-12-13T21:35:30+00:00" />
+	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg.webp?v=20261213213530" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg.webp?v=20261213213530" />
+	<meta property="og:image:width" content="1446" />
+	<meta property="og:image:height" content="563" />
+	<meta property="og:image:type" content="image/webp" />
 	<meta name="author" content="Jeremy Lambert" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:image" content="https://www.fightful.com/social-thumb/youtube/U8EROgETMIQ.jpg" />
+	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg.webp?v=20261213213530" />
 	<meta name="twitter:creator" content="@Fightful" />
 	<meta name="twitter:site" content="@Fightful" />
 	<meta name="twitter:label1" content="Written by" />
@@ -35,30 +35,30 @@
 	    "@graph": [
 	        {
 	            "@type": "NewsArticle",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/#article",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/#article",
 	            "isPartOf": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/"
 	            },
 	            "author": {
 	                "name": "Jeremy Lambert",
 	                "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/3bccc860a190a35948665f9f5abe4a90"
 	            },
-	            "headline": "Limitless Recipe For Hate Results And Stream (12\/11)",
-	            "datePublished": "2026-12-13T23:48:45+00:00",
+	            "headline": "EVE 158: A Night On The Naughty List Results (12\/11)",
+	            "datePublished": "2026-12-13T21:35:30+00:00",
 	            "mainEntityOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/"
 	            },
-	            "wordCount": 134,
+	            "wordCount": 145,
 	            "publisher": {
 	                "@id": "https:\/\/www.fightful.com\/#organization"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/13184848\/maxresdefault-71.jpg",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/13163501\/HYJ0rtzX0AAJrKp.jpg.webp",
 	            "keywords": [
-	                "Limitless Results",
-	                "Limitless Wrestling"
+	                "EVE Results",
+	                "pro-wrestling: eve"
 	            ],
 	            "articleSection": [
 	                "Wrestling"
@@ -67,30 +67,30 @@
 	        },
 	        {
 	            "@type": "WebPage",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/",
-	            "url": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/",
-	            "name": "Limitless Recipe For Hate Results And Stream (12\/11) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/",
+	            "url": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/",
+	            "name": "EVE 158: A Night On The Naughty List Results (12\/11) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
 	            "isPartOf": {
 	                "@id": "https:\/\/www.fightful.com\/#website"
 	            },
 	            "primaryImageOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/#primaryimage"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/13184848\/maxresdefault-71.jpg",
-	            "datePublished": "2026-12-13T23:48:45+00:00",
-	            "description": "Limitless Wrestling held its Limitless Recipe For Hate event on December 11 from Yarmouth, ME. The event aired on YouTube.",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/13163501\/HYJ0rtzX0AAJrKp.jpg.webp",
+	            "datePublished": "2026-12-13T21:35:30+00:00",
+	            "description": "Pro Wrestling EVE held its EVE 158: A Night On The Naughty List event on December 11 from The Big Penny Social in London, England.",
 	            "breadcrumb": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/#breadcrumb"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/#breadcrumb"
 	            },
 	            "inLanguage": "en-US",
 	            "potentialAction": [
 	                {
 	                    "@type": "ReadAction",
 	                    "target": [
-	                        "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/"
+	                        "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/"
 	                    ]
 	                }
 	            ]
@@ -98,15 +98,16 @@
 	        {
 	            "@type": "ImageObject",
 	            "inLanguage": "en-US",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/#primaryimage",
-	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/13184848\/maxresdefault-71.jpg",
-	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/13184848\/maxresdefault-71.jpg",
-	            "width": 1280,
-	            "height": 720
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/#primaryimage",
+	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/13163501\/HYJ0rtzX0AAJrKp.jpg.webp",
+	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/13163501\/HYJ0rtzX0AAJrKp.jpg.webp",
+	            "width": 1446,
+	            "height": 563,
+	            "caption": "eve 158"
 	        },
 	        {
 	            "@type": "BreadcrumbList",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/limitless-recipe-for-hate-results-and-stream-12-11\/#breadcrumb",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/eve-158-a-night-on-the-naughty-list-results-12-11\/#breadcrumb",
 	            "itemListElement": [
 	                {
 	                    "@type": "ListItem",
@@ -117,7 +118,7 @@
 	                {
 	                    "@type": "ListItem",
 	                    "position": 2,
-	                    "name": "Limitless Recipe For Hate Results And Stream (12\/11)"
+	                    "name": "EVE 158: A Night On The Naughty List Results (12\/11)"
 	                }
 	            ]
 	        },
@@ -224,8 +225,8 @@
 				--tie-buttons-color: #0070bb;--tie-buttons-text: #ffffff;--tie-buttons-hover-color: #003e89;--tie-buttons-hover-text: #FFFFFF;
 			}
 		</style>
-	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Flimitless-recipe-for-hate-results-and-stream-12-11%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Flimitless-recipe-for-hate-results-and-stream-12-11%2F&#038;format=xml" />
+	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Feve-158-a-night-on-the-naughty-list-results-12-11%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Feve-158-a-night-on-the-naughty-list-results-12-11%2F&#038;format=xml" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" /><style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
@@ -286,7 +287,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797205968&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797205986&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -331,9 +332,9 @@ gtag("set", "developer_id.dZTNiMT", true);
 gtag("config", "GT-MQP9FZ6");
 //# sourceURL=google_gtagjs-js-after
 </script>
-<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/343833" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fightful.com/xmlrpc.php?rsd" />
+<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/343829" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fightful.com/xmlrpc.php?rsd" />
 
-<link rel='shortlink' href='https://www.fightful.com/?p=343833' />
+<link rel='shortlink' href='https://www.fightful.com/?p=343829' />
     <style id="fightful-bluesky-share-icon">
         .share-links .share-btn-icon.tie-icon-bluesky {
             background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjUzMCIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogPHBhdGggZD0ibTEzNS43MiA0NC4wM2M2Ni40OTYgNDkuOTIxIDEzOC4wMiAxNTEuMTQgMTY0LjI4IDIwNS40NiAyNi4yNjItNTQuMzE2IDk3Ljc4Mi0xNTUuNTQgMTY0LjI4LTIwNS40NiA0Ny45OC0zNi4wMjEgMTI1LjcyLTYzLjg5MiAxMjUuNzIgMjQuNzk1IDAgMTcuNzEyLTEwLjE1NSAxNDguNzktMTYuMTExIDE3MC4wNy0yMC43MDMgNzMuOTg0LTk2LjE0NCA5Mi44NTQtMTYzLjI1IDgxLjQzMyAxMTcuMyAxOS45NjQgMTQ3LjE0IDg2LjA5MiA4Mi42OTcgMTUyLjIyLTEyMi4zOSAxMjUuNTktMTc1LjkxLTMxLjUxMS0xODkuNjMtNzEuNzY2LTIuNTE0LTcuMzc5Ny0zLjY5MDQtMTAuODMyLTMuNzA3Ny03Ljg5NjQtMC4wMTc0LTIuOTM1Ny0xLjE5MzcgMC41MTY2OS0zLjcwNzcgNy44OTY0LTEzLjcxNCA0MC4yNTUtNjcuMjMzIDE5Ny4zNi0xODkuNjMgNzEuNzY2LTY0LjQ0NC02Ni4xMjgtMzQuNjA1LTEzMi4yNiA4Mi42OTctMTUyLjIyLTY3LjEwOCAxMS40MjEtMTQyLjU1LTcuNDQ5MS0xNjMuMjUtODEuNDMzLTUuOTU2Mi0yMS4yODItMTYuMTExLTE1Mi4zNi0xNi4xMTEtMTcwLjA3IDAtODguNjg3IDc3Ljc0Mi02MC44MTYgMTI1LjcyLTI0Ljc5NXoiIGZpbGw9IiMxMTg1ZmUiLz4KPC9zdmc+Cg==');
@@ -347,15 +348,7 @@ gtag("config", "GT-MQP9FZ6");
             content: '';
         }
     </style>
-    <style>
-        /* Hide all thumbnail/featured image elements when YouTube is present */
-        .single-featured-image,
-        .post-featured-image,
-        .entry-featured-image,
-        .acf-thumbnail {
-            display: none !important;
-        }
-        </style><!--advanced-views:styles--><meta name="cdp-version" content="1.5.8" /><meta name="generator" content="Site Kit by Google 1.193.0" /><style>@font-face {
+    <!--advanced-views:styles--><meta name="cdp-version" content="1.5.8" /><meta name="generator" content="Site Kit by Google 1.193.0" /><style>@font-face {
             font-family: 'Libre Franklin Extra Bold';
             src: url('https://www.fightful.com/wp-content/plugins/patreon-connect/assets/fonts/librefranklin-extrabold-webfont.woff2') format('woff2'),
                  url('https://www.fightful.com/wp-content/plugins/patreon-connect/assets/fonts/librefranklin-extrabold-webfont.woff') format('woff');
@@ -371,7 +364,7 @@ gtag("config", "GT-MQP9FZ6");
 <meta name="msapplication-TileImage" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/05/27195652/favicon.png" />
 </head>
 
-<body id="tie-body" class="wp-singular post-template-default single single-post postid-343833 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
+<body id="tie-body" class="wp-singular post-template-default single single-post postid-343829 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
 
 <div id="pw-stickytop-mobile"></div>
 
@@ -499,7 +492,7 @@ gtag("config", "GT-MQP9FZ6");
 <li id="menu-item-216386" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-216386"><a title="Podcasts" href="/podcasts-shows/">Podcasts</a></li>
 <li id="menu-item-181594" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181594"><a title="Gaming" href="/gaming/">Gaming</a></li>
 <li id="menu-item-181537" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181537"><a title="SHOP" href="https://shop.fightful.com">SHOP</a></li>
-<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9saW1pdGxlc3MtcmVjaXBlLWZvci1oYXRlLXJlc3VsdHMtYW5kLXN0cmVhbS0xMi0xMVwvIn0%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Flimitless-recipe-for-hate-results-and-stream-12-11%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
+<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9ldmUtMTU4LWEtbmlnaHQtb24tdGhlLW5hdWdodHktbGlzdC1yZXN1bHRzLTEyLTExXC8ifQ%3D%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Feve-158-a-night-on-the-naughty-list-results-12-11%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
 </ul></div>					</div><!-- .main-menu /-->
 
 					<ul class="components"></ul><!-- Components -->
@@ -527,9 +520,9 @@ gtag("config", "GT-MQP9FZ6");
 
 		<span class="post-cat-wrap"><a class="post-cat tie-cat-3" href="https://www.fightful.com/./wrestling/">Wrestling</a></span>
 		<h1 class="post-title entry-title">
-			Limitless Recipe For Hate Results And Stream (12/11)		</h1>
+			EVE 158: A Night On The Naughty List Results (12/11)		</h1>
 
-		<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 13, 2026, 6:48 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
+		<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 13, 2026, 4:35 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
 
 	
 	
@@ -540,58 +533,57 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29&#038;url=https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29&#038;url=https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29%20https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29%20https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
 
-		<div  class="featured-area"><div class="featured-area-inner"><div class="post-video"><iframe width="560" height="315" src="https://www.youtube.com/embed/U8EROgETMIQ" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div></div>		
+		<div  class="featured-area"><div class="featured-area-inner"><img width="1446" height="563" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg.webp" class="attachment- size- wp-post-image" alt="eve 158" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg.webp 1446w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg-300x117.webp 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg-1024x399.webp 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg-768x299.webp 768w" sizes="(max-width: 1446px) 100vw, 1446px" /></div></div>		
 		
 		<div class="entry-content entry clearfix">
 
-									<p>Limitless Wrestling held its Limitless Recipe For Hate event on December 11 from Yarmouth, ME. The event aired on <a href="https://www.youtube.com/watch?v=U8EROgETMIQ">YouTube</a>.</p>
+									<p>Pro Wrestling EVE held its EVE 158: A Night On The Naughty List event on December 11 from The Big Penny Social in London, England. The event aired on YouTube and <a href="http://myaew.com">MyAEW</a>.</p>
 <p>Full results are below.</p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
 	
 </div></div></div>
-<p>Limitless Recipe For Hate Results And Stream (12/11)</p>
+<p><strong>EVE 158: A Night On The Naughty List Results (12/11)</strong></p>
 <ul>
-<li>Joseph Alexander def. Anthony Greene</li>
-<li>MSP (Daphne DeVille &amp; Aiden Aggro) def. Northern Thunder (London Lightning &amp; Storm Ryder)</li>
-<li>Layla Wilde def. Tiara James</li>
-<li>Simply The Best (BRG &amp; Oxx Adams) def. Above The Rest (Gabriel Skye &amp; Ikuro Kwon)</li>
-<li>Kato Sykes def. Donovan Dijak (w/ Sidney Bakabella)</li>
-<li>Jingle All The Six-Way: Bear Bronson def. Leo Sparrow, Kristian Robinson, Rudy Lockhart, Bobby Orlando and Puf</li>
-<li>Limitless World Championship: Gabby Forza (c) def. Richard Holliday to retain the title.</li>
-<li>Maggie Lee def. Aaron Rourke</li>
+<li>French Art (Cory Zero &amp; JGU) def. Driven By Mayhem (Angel Hayze &amp; Daisy Jenkins)</li>
+<li>Lucy Deathmatch def. Molly Spartan</li>
+<li>Spirit Of Eve Match: Emersyn Jayne def. Session Moth Martina</li>
+<li>It is announced that the EVE Tag Team Titles will be defending in STARDOM.</li>
+<li>Alexxis Falcon def. Lana Austin</li>
+<li>Chantal Jordan &amp; Stephanie Maze def. NyteSkye (Violet Nyte &amp; Skye Smitson)</li>
+<li>If Abi can last five minutes with Kay Lee Ray, she stays in EVE: Kay Lee Ray def. Abi in 4:55</li>
 </ul>
 <p>You can find results from around the wrestling world at <a href="https://www.fightful.com/wrestling/results">Fightful&#8217;s results section</a>.</p>
 
 			<div class="stream-item stream-item-below-post-content"><div class="stream-item-size" style=""><div class="article-ad">
 	
-</div></div></div><div class="post-bottom-meta post-bottom-tags post-tags-classic"><div class="post-bottom-meta-title"><span class="tie-icon-tags" aria-hidden="true"></span> Tags</div><span class="tagcloud"><a href="https://www.fightful.com/tag/limitless-results/" rel="tag">Limitless Results</a> <a href="https://www.fightful.com/tag/limitless-wrestling/" rel="tag">Limitless Wrestling</a></span></div>
+</div></div></div><div class="post-bottom-meta post-bottom-tags post-tags-classic"><div class="post-bottom-meta-title"><span class="tie-icon-tags" aria-hidden="true"></span> Tags</div><span class="tagcloud"><a href="https://www.fightful.com/tag/eve-results/" rel="tag">EVE Results</a> <a href="https://www.fightful.com/tag/pro-wrestling-eve/" rel="tag">pro-wrestling: eve</a></span></div>
 		</div><!-- .entry-content /-->
 		<div class="cmb-audio">
 					</div>
 						<div id="post-extra-info">
 			<div class="theiaStickySidebar">
-				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 13, 2026, 6:48 pm</span></div><!-- .post-meta -->
+				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 13, 2026, 4:35 pm</span></div><!-- .post-meta -->
 
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29&#038;url=https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29&#038;url=https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29%20https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29%20https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -609,13 +601,13 @@ gtag("config", "GT-MQP9FZ6");
 							<span> Share</span>
 						</div>
 						
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29&#038;url=https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29&#038;url=https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29%20https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29%20https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -628,7 +620,23 @@ gtag("config", "GT-MQP9FZ6");
 
 		<div class="prev-next-post-nav container-wrapper media-overlay">
 			<div class="tie-col-xs-6 prev-post">
-				<a href="https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-14/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-390x220.jpg" class="post-thumb lazy" rel="prev">
+				<a href="https://www.fightful.com/wrestling/charlotte-flair-says-she-never-had-an-expectation-of-who-she-wanted-to-be-like-for-me-it-was-just-man-i-want-to-be-the-best/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/06/12204216/HKp3BAPaYAAG7kL-390x220.jpg" class="post-thumb lazy" rel="prev">
+					<div class="post-thumb-overlay-wrap">
+						<div class="post-thumb-overlay">
+							<span class="tie-icon tie-media-icon"></span>
+							<span class="screen-reader-text">Charlotte Flair Says She Never Had An Expectation Of Who She Wanted To Be Like, &#039;For Me, It Was Just, Man, I Want To Be The Best&#039;</span>
+						</div>
+					</div>
+				</a>
+
+				<a href="https://www.fightful.com/wrestling/charlotte-flair-says-she-never-had-an-expectation-of-who-she-wanted-to-be-like-for-me-it-was-just-man-i-want-to-be-the-best/" rel="prev">
+					<h3 class="post-title">Charlotte Flair Says She Never Had An Expectation Of Who She Wanted To Be Like, &#039;For Me, It Was Just, Man, I Want To Be The Best&#039;</h3>
+				</a>
+			</div>
+
+			
+			<div class="tie-col-xs-6 next-post">
+				<a href="https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-14/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-390x220.jpg" class="post-thumb lazy" rel="next">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
@@ -637,7 +645,7 @@ gtag("config", "GT-MQP9FZ6");
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-14/" rel="prev">
+				<a href="https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-14/" rel="next">
 					<h3 class="post-title">WWE Raw Preview, Start Time, How To Watch, Location (12/14)</h3>
 				</a>
 			</div>
@@ -656,21 +664,20 @@ gtag("config", "GT-MQP9FZ6");
 					
 						<div class="related-item tie-standard">
 
-							
-			<a aria-label="WWE Raw Preview, Start Time, How To Watch, Location (12/14)" href="https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-14/" class="post-thumb"><img width="390" height="220" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-390x220.jpg" class="attachment-jannah-image-large size-jannah-image-large wp-post-image" alt="wwe raw netflix 2025 logo" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-390x220.jpg 390w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-300x169.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-1024x576.jpg 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-768x432.jpg 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10.jpg 1200w" sizes="(max-width: 390px) 100vw, 390px" /></a>
-							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-14/">WWE Raw Preview, Start Time, How To Watch, Location (12/14)</a></h3>
+							<a href="https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" class="post-thumb"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/U8EROgETMIQ/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a>
+							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/">Limitless Recipe For Hate Results And Stream (12/11)</a></h3>
 
-							<!-- Debug: post_date value = '', type = NULL --><div class="post-meta clearfix">December 13, 2026, 6:00 pm</span></div><!-- .post-meta -->
+							<!-- Debug: post_date value = '', type = NULL --><div class="post-meta clearfix">December 13, 2026, 6:48 pm</span></div><!-- .post-meta -->
 						</div><!-- .related-item -->
 
 					
 						<div class="related-item tie-standard">
 
 							
-			<a aria-label="EVE 158: A Night On The Naughty List Results (12/11)" href="https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg-390x220.webp" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="eve 158" decoding="async" /></a>
-							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/">EVE 158: A Night On The Naughty List Results (12/11)</a></h3>
+			<a aria-label="WWE Raw Preview, Start Time, How To Watch, Location (12/14)" href="https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-14/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-390x220.jpg" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="wwe raw netflix 2025 logo" decoding="async" data-srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-390x220.jpg 390w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-300x169.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-1024x576.jpg 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10-768x432.jpg 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10.jpg 1200w" data-sizes="(max-width: 390px) 100vw, 390px" /></a>
+							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-14/">WWE Raw Preview, Start Time, How To Watch, Location (12/14)</a></h3>
 
-							<!-- Debug: post_date value = '', type = NULL --><div class="post-meta clearfix">December 13, 2026, 4:35 pm</span></div><!-- .post-meta -->
+							<!-- Debug: post_date value = '', type = NULL --><div class="post-meta clearfix">December 13, 2026, 6:00 pm</span></div><!-- .post-meta -->
 						</div><!-- .related-item -->
 
 					
@@ -792,22 +799,22 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-mobile" class="share-buttons share-buttons-mobile">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29&#038;url=https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29&#038;url=https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://api.whatsapp.com/send?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29%20https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
+				<a href="https://api.whatsapp.com/send?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29%20https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-whatsapp"></span> <span class="screen-reader-text">WhatsApp</span>
 				</a>
-				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/&text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
+				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/&text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
 					<span class="share-btn-icon tie-icon-paper-plane"></span> <span class="screen-reader-text">Telegram</span>
 				</a>
-				<a href="viber://forward?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29%20https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
+				<a href="viber://forward?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29%20https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-phone"></span> <span class="screen-reader-text">Viber</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=Limitless%20Recipe%20For%20Hate%20Results%20And%20Stream%20%2812%2F11%29%20https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=EVE%20158%3A%20A%20Night%20On%20The%20Naughty%20List%20Results%20%2812%2F11%29%20https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -905,7 +912,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/limitless-recipe-for-hate-results-and-stream-12-11/?zwts=20261213235248"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/?zwts=20261213235305"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -914,7 +921,7 @@ gtag("config", "GT-MQP9FZ6");
             .ptrn-button{display:block !important;;margin-top:20px !important;margin-bottom:20px !important;}
             .ptrn-button img {width: 272px; height:42px;}
             .patreon-msg {-webkit-border-radius: 6px;-moz-border-radius: 6px;-ms-border-radius: 6px;-o-border-radius: 6px;border-radius: 6px;padding:8px;margin-bottom:20px!important;display:block;border:1px solid #E6461A;background-color:#484848;color:#ffffff;}
-        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Flimitless-recipe-for-hate-results-and-stream-12-11" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
+        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Feve-158-a-night-on-the-naughty-list-results-12-11" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
 			
 			<button type="submit" class="button fullwidth login-submit">Log In</button>
 
@@ -929,7 +936,7 @@ gtag("config", "GT-MQP9FZ6");
 		</div><!-- .tie-popup-container /-->
 	</div><!-- .tie-popup /-->
 	<script id="patreon-wordpress-js-js" src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/js/app.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
-<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612131152"></script>
+<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612131153"></script>
 <script id="tie-scripts-js-extra">
 var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.php","is_side_aside_light":"","is_taqyeem_active":"","is_sticky_video":"1","mobile_menu_top":"","mobile_menu_active":"area_1","mobile_menu_parent":"","lightbox_all":"true","lightbox_gallery":"true","lightbox_skin":"dark","lightbox_thumb":"horizontal","lightbox_arrows":"true","is_singular":"1","autoload_posts":"","reading_indicator":"true","lazyload":"","select_share":"true","select_share_twitter":"true","select_share_facebook":"true","select_share_linkedin":"","select_share_email":"","facebook_app_id":"5303202981","twitter_username":"","responsive_tables":"true","ad_blocker_detector":"","sticky_behavior":"default","sticky_desktop":"true","sticky_mobile":"true","sticky_mobile_behavior":"default","ajax_loader":"\u003Cdiv class=\"loader-overlay\"\u003E\n\t\t\t\t\u003Cdiv class=\"spinner\"\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce1\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce2\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce3\"\u003E \u003C/div\u003E\n\t\t\t\t\u003C/div\u003E\n\t\t\t\u003C/div\u003E","type_to_search":"","lang_no_results":"Nothing Found","sticky_share_mobile":"true","sticky_share_post":"","sticky_share_post_menu":""};
 //# sourceURL=tie-scripts-js-extra
@@ -943,7 +950,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="fightful-views-js-after">
 (function(){
-  var pid = 343833; if(!pid) return;
+  var pid = 343829; if(!pid) return;
   var key = 'pv_'+pid;
 
   function hasMark(){
@@ -999,5 +1006,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-13 18:52:49 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-13 18:53:06 by W3 Total Cache
 -->
