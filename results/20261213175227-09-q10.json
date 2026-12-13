@@ -1,0 +1,14 @@
+{
+  "file": "20261213175227-09-q10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T17:52:50+00:00",
+  "response": [
+    {
+      "id": 2272,
+      "count": 14,
+      "name": "TAICHI"
+    }
+  ]
+}

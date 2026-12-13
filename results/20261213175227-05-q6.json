@@ -1,0 +1,24 @@
+{
+  "file": "20261213175227-05-q6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T17:52:47+00:00",
+  "response": [
+    {
+      "id": 12707,
+      "count": 33,
+      "name": "REAL WORLD TAG LEAGUE"
+    },
+    {
+      "id": 8738,
+      "count": 81,
+      "name": "world tag league"
+    },
+    {
+      "id": 3557,
+      "count": 1,
+      "name": "WORLD TAG LEAGUE 2014"
+    }
+  ]
+}
