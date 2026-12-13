@@ -1,0 +1,24 @@
+{
+  "file": "20261213235842-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-13T23:58:58+00:00",
+  "response": [
+    {
+      "id": 387403,
+      "date": "2026-12-12T22:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-eve-158-a-night-on-the-naughty-list-2026/",
+      "title": {
+        "raw": "RISULTATI: EVE 158: A Night On The Naughty List 2026"
+      },
+      "author": 1,
+      "featured_media": 387404,
+      "categories": [
+        52,
+        2
+      ]
+    }
+  ]
+}
