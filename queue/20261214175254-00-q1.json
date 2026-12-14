@@ -1,1 +1,0 @@
-{"action": "get", "path": "wp/v2/posts?search=Raw&per_page=8&_fields=id,title,link,date,categories"}
