@@ -1,0 +1,14 @@
+{
+  "file": "20261214235205-09-t6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-14T23:52:29+00:00",
+  "response": [
+    {
+      "id": 12596,
+      "count": 29,
+      "name": "IWTV"
+    }
+  ]
+}
