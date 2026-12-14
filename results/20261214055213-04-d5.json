@@ -1,0 +1,24 @@
+{
+  "file": "20261214055213-04-d5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-14T05:52:32+00:00",
+  "response": [
+    {
+      "id": 11174,
+      "count": 5,
+      "name": "Limitless"
+    },
+    {
+      "id": 11172,
+      "count": 3,
+      "name": "Limitless Wrestling"
+    },
+    {
+      "id": 15344,
+      "count": 1,
+      "name": "Natural Limitless"
+    }
+  ]
+}
