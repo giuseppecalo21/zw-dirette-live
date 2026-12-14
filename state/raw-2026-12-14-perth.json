@@ -1,7 +1,7 @@
 {
   "richiedi": "perth",
   "nota": "Puntata di Raw da Perth del 14/12 (in onda alle 12:00 italiane). Il feed considera solo il report con 'perth' in titolo o link.",
-  "updated_at": "2026-12-14T13:08:47+00:00",
+  "updated_at": "2026-12-14T13:24:34+00:00",
   "post_id": 387448,
   "status": "live",
   "refs": [
@@ -17,6 +17,7 @@
     "raw-2026-12-14-perth-rollins-mysterio-2",
     "raw-2026-12-14-perth-gable-page",
     "raw-2026-12-14-perth-knight-mcdonagh",
-    "raw-2026-12-14-perth-lynch-judgment-day"
+    "raw-2026-12-14-perth-lynch-judgment-day",
+    "raw-2026-12-14-perth-keys-rollins"
   ]
 }
