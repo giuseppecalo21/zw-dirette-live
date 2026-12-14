@@ -1,11 +1,13 @@
 {
   "richiedi": "perth",
   "nota": "Puntata di Raw da Perth del 14/12 (in onda alle 12:00 italiane). Il feed considera solo il report con 'perth' in titolo o link.",
-  "updated_at": "2026-12-14T11:14:33+00:00",
+  "updated_at": "2026-12-14T11:39:21+00:00",
   "post_id": 387448,
   "status": "live",
   "refs": [
     "raw-2026-12-14-perth-omaggio-bronson-reed",
-    "raw-2026-12-14-perth-video-wrestlepalooza"
+    "raw-2026-12-14-perth-video-wrestlepalooza",
+    "raw-2026-12-14-perth-rollins-946",
+    "raw-2026-12-14-perth-keys-pearce"
   ]
 }
