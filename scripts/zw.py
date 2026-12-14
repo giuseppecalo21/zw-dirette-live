@@ -182,6 +182,13 @@ def cmd_feed(show, d, key):
     cfg = show_config(show)
     words = cfg.get("parole") or SHOW_WORDS[show]
     dates = date_patterns(d)
+    # Filtri facoltativi nello stato della diretta (es. due puntate nello stesso giorno):
+    # "richiedi"/"escludi" = parola o lista di parole da cercare in titolo + link del report.
+    st_file = STATE / f"{key}.json"
+    st = json.loads(st_file.read_text("utf-8")) if st_file.exists() else {}
+    as_list = lambda v: [v] if isinstance(v, str) else (v or [])
+    need = [w.lower() for w in as_list(st.get("richiedi"))]
+    skip = [w.lower() for w in as_list(st.get("escludi"))]
     if cfg.get("evento_speciale"):
         dates = dates + [d[:4]]  # PPV/PLE: basta l'anno nel titolo
     for item in root.iter("item"):
@@ -190,6 +197,8 @@ def cmd_feed(show, d, key):
         hay = (title + " " + link).lower()
         if cfg.get("evento_speciale") and re.search(r"\b(dynamite|collision|rampage|raw|smackdown|nxt|preview|predictions?)\b", hay):
             continue  # puntate TV che citano il PPV, anteprime e pronostici
+        if any(w not in hay for w in need) or any(w in hay for w in skip):
+            continue  # filtri dello stato della diretta
         if any(w in hay for w in words) and "result" in hay and any(p.lower() in hay or p.replace("/", "-").lower() in hay for p in dates):
             content = item.findtext("content:encoded", default="", namespaces=ns) or item.findtext("description") or ""
             meta = {"title": title, "link": link, "pubDate": item.findtext("pubDate")}
