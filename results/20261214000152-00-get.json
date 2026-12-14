@@ -1,0 +1,24 @@
+{
+  "file": "20261214000152-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-14T00:02:01+00:00",
+  "response": [
+    {
+      "id": 387409,
+      "date": "2026-12-08T21:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wrestling-open-ri-07-12-2026/",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open RI (Beyond Wrestling) 07.12.2026"
+      },
+      "author": 1,
+      "featured_media": 387410,
+      "categories": [
+        52,
+        2
+      ]
+    }
+  ]
+}
