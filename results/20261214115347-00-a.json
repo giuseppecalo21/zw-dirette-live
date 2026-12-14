@@ -1,0 +1,24 @@
+{
+  "file": "20261214115347-00-a.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-14T11:53:55+00:00",
+  "response": [
+    {
+      "id": 386953,
+      "slug": "risultati-cmll-domingo-familiar-06-12-2026",
+      "content": {
+        "raw": "<!-- wp:paragraph -->\n<p>Domenica 6 dicembre 2026 il <strong>CMLL</strong> ha messo in scena il <strong>Domingo Familiar</strong> all'<strong>Arena México</strong> di Città del Messico. Nel main event, un match due cadute su tre, <strong>Hechicero</strong> e <strong>Difunto</strong> hanno battuto <strong>Místico</strong> e <strong>Templario</strong>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Tutti i risultati del CMLL Domingo Familiar del 6 dicembre</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Ola Negra</strong> (<strong>Raider</strong> e <strong>Dark Magic</strong>) battono i <strong>Forajidos</strong> (<strong>Vaquero Jr.</strong> e <strong>Coyote</strong>)</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Infarto</strong> batte <strong>Pólvora</strong> per squalifica</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Match due cadute su tre: i <strong>Divinos Laguneros</strong> (<strong>Blue Panther Jr.</strong>, <strong>Dark Panther</strong> e <strong>Hijo de Blue Panther</strong>) battono <strong>Crixus</strong>, <strong>Valiente</strong> e <strong>Vegas Depredador</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Match due cadute su tre: <strong>Esfinge</strong>, <strong>Xelhua</strong> e <strong>Rey Pegasus</strong> battono la <strong>Máquina de la Destrucción</strong> (<strong>Terrible</strong>, <strong>Elemental</strong> e <strong>Máquina Letal</strong>)</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Match due cadute su tre: <strong>Difunto</strong> e <strong>Hechicero</strong> battono <strong>Místico</strong> e <strong>Templario</strong></li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Hechicero e Difunto superano Místico e Templario</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Il main event va a <strong>Hechicero</strong> e <strong>Difunto</strong>, che si impongono in due cadute su tre contro la coppia formata da <strong>Místico</strong> e <strong>Templario</strong>. Nelle altre sfide su due cadute i <strong>Divinos Laguneros</strong> hanno avuto la meglio sul trio di <strong>Crixus</strong>, <strong>Valiente</strong> e <strong>Vegas Depredador</strong>, mentre <strong>Esfinge</strong>, <strong>Xelhua</strong> e <strong>Rey Pegasus</strong> hanno sconfitto la <strong>Máquina de la Destrucción</strong>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Nell'unico match singolo della serata <strong>Infarto</strong> ha battuto <strong>Pólvora</strong> per squalifica. La settimana precedente all'<strong>Arena México</strong> si era disputato il <a href=\"https://zonawrestling.net/risultati-cmll-domingo-familiar-29-11-2026/\">Domingo Familiar del 29 novembre</a>.</p>\n<!-- /wp:paragraph -->\n\n"
+      },
+      "tags": [
+        1875,
+        4081,
+        112,
+        13814,
+        239,
+        13528
+      ]
+    }
+  ]
+}
