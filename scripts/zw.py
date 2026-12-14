@@ -187,6 +187,8 @@ def cmd_feed(show, d, key):
     st_file = STATE / f"{key}.json"
     st = json.loads(st_file.read_text("utf-8")) if st_file.exists() else {}
     as_list = lambda v: [v] if isinstance(v, str) else (v or [])
+    if st.get("parole"):
+        words = [w.lower() for w in as_list(st.get("parole"))]  # sostituisce le parole dello show
     need = [w.lower() for w in as_list(st.get("richiedi"))]
     skip = [w.lower() for w in as_list(st.get("escludi"))]
     if cfg.get("evento_speciale"):
