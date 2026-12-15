@@ -1,7 +1,7 @@
 {
   "escludi": "perth",
   "nota": "Diretta del John Cena Classic (14/12, alle 02:00 italiane). Il feed accetta report con 'raw' o 'cena classic' e scarta quello di Perth (seguito a parte con la chiave raw-2026-12-14-perth).",
-  "updated_at": "2026-12-15T03:12:39+00:00",
+  "updated_at": "2026-12-15T03:37:55+00:00",
   "parole": [
     "raw",
     "cena classic"
@@ -17,6 +17,7 @@
     "raw-2026-12-14-cena-mysterio-retirement-tour",
     "raw-2026-12-14-cena-owens-hill",
     "raw-2026-12-14-cena-video-wrestlemania",
-    "raw-2026-12-14-cena-fatal-influence-wrenqcc"
+    "raw-2026-12-14-cena-fatal-influence-wrenqcc",
+    "raw-2026-12-14-cena-fatu-rhodes"
   ]
 }
