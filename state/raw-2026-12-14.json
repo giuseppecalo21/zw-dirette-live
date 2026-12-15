@@ -1,13 +1,13 @@
 {
   "escludi": "perth",
   "nota": "Diretta del John Cena Classic (14/12, alle 02:00 italiane). Il feed accetta report con 'raw' o 'cena classic' e scarta quello di Perth (seguito a parte con la chiave raw-2026-12-14-perth).",
-  "updated_at": "2026-12-15T03:55:04+00:00",
+  "updated_at": "2026-12-15T04:12:00+00:00",
   "parole": [
     "raw",
     "cena classic"
   ],
   "post_id": 387517,
-  "status": "live",
+  "status": "ended",
   "refs": [
     "raw-2026-12-14-cena-apertura-cena",
     "raw-2026-12-14-cena-morgan-jordan",
