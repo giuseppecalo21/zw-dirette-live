@@ -1,0 +1,51 @@
+{
+  "file": "20261215235307-00-a.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-15T23:53:19+00:00",
+  "response": [
+    {
+      "date": "2026-12-15T19:17:32",
+      "link": "https://zonawrestling.net/wwe-oba-femi-rompe-il-silenzio-dopo-la-morte-di-bronson-reed-il-ritorno-e-presto/",
+      "title": {
+        "rendered": "WWE: Oba Femi rompe il silenzio dopo la morte di Bronson Reed, il ritorno è &#8220;presto&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-11T14:19:46",
+      "link": "https://zonawrestling.net/wwe-smackdown-si-apre-a-perth-con-i-dieci-rintocchi-per-bronson-reed-ed-uno-splendido-omaggio/",
+      "title": {
+        "rendered": "WWE: SmackDown si apre a Perth con i dieci rintocchi per Bronson Reed ed uno splendido omaggio"
+      }
+    },
+    {
+      "date": "2026-12-11T09:46:15",
+      "link": "https://zonawrestling.net/david-otunga-sul-caso-bronson-reed-non-basta-un-infortunio-per-dimostrare-la-negligenza-della-wwe/",
+      "title": {
+        "rendered": "David Otunga sul caso Bronson Reed: &#8220;Non basta un infortunio per dimostrare la negligenza della WWE&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-09T17:40:36",
+      "link": "https://zonawrestling.net/video-la-wwe-ricorda-bronson-reed-durante-un-evento-dal-vivo-in-australia/",
+      "title": {
+        "rendered": "VIDEO: La WWE ricorda Bronson Reed durante un evento dal vivo in Australia"
+      }
+    },
+    {
+      "date": "2026-12-07T19:36:59",
+      "link": "https://zonawrestling.net/wwe-il-presidente-di-tko-elogia-lo-staff-per-crown-jewel-ma-si-dimentica-bronson-reed/",
+      "title": {
+        "rendered": "WWE: Il presidente di TKO elogia lo staff per Crown Jewel, ma si &#8220;dimentica &#8220;Bronson Reed"
+      }
+    },
+    {
+      "date": "2026-12-07T07:56:04",
+      "link": "https://zonawrestling.net/wwe-morte-di-bronson-reed-lavvocata-e-conduttrice-di-espn-ipotizza-una-causa-pesante/",
+      "title": {
+        "rendered": "WWE: Morte di Bronson Reed, l&#8217;avvocata e conduttrice di ESPN ipotizza una causa pesante"
+      }
+    }
+  ]
+}
