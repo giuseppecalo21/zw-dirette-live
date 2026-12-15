@@ -1,0 +1,44 @@
+{
+  "file": "20261215115155-01-d2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-15T11:52:06+00:00",
+  "response": [
+    {
+      "date": "2026-12-14T12:55:47",
+      "link": "https://zonawrestling.net/risultati-cmll-domingo-familiar-13-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Domingo Familiar 13.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-14T01:34:25",
+      "link": "https://zonawrestling.net/collision-12-12-2026-winter-is-coming/",
+      "title": {
+        "rendered": "Collision 12.12.2026 Winter is Coming"
+      }
+    },
+    {
+      "date": "2026-12-13T12:54:25",
+      "link": "https://zonawrestling.net/risultati-cmll-sabado-de-coliseo-12-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Sábado de Coliseo 12.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-12T12:54:59",
+      "link": "https://zonawrestling.net/risultati-cmll-viernes-espectacular-11-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Viernes Espectacular 11.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-11T15:41:54",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-11-13-dicembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Wrestlepalooza, NXT TLC, World Tag League e tanto altro"
+      }
+    }
+  ]
+}
