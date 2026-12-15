@@ -1,0 +1,89 @@
+{
+  "file": "20261215011305-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-15T01:13:18+00:00",
+  "response": [
+    {
+      "id": 387517,
+      "date": "2026-12-15T02:12:29",
+      "link": "https://zonawrestling.net/diretta-live-wwe-john-cena-classic-2026/",
+      "title": {
+        "rendered": "DIRETTA LIVE: WWE John Cena Classic 2026"
+      }
+    },
+    {
+      "id": 387508,
+      "date": "2026-12-14T22:15:05",
+      "link": "https://zonawrestling.net/wwe-john-cena-affida-ai-superfan-del-club-wwe-la-scelta-dei-primi-campioni-del-suo-classic-ecco-perche/",
+      "title": {
+        "rendered": "WWE: John Cena affida ai superfan del Club WWE la scelta dei primi campioni del suo Classic, ecco perché"
+      }
+    },
+    {
+      "id": 387467,
+      "date": "2026-12-14T14:25:17",
+      "link": "https://zonawrestling.net/wwe-la-knight-batte-jd-mcdonagh-a-raw-con-una-bft-in-volo/",
+      "title": {
+        "rendered": "WWE: LA Knight batte JD McDonagh a Raw con una BFT in volo"
+      }
+    },
+    {
+      "id": 387459,
+      "date": "2026-12-14T13:55:12",
+      "link": "https://zonawrestling.net/wwe-bayley-batte-stephanie-vaquer-a-raw-e-sfidera-liv-morgan/",
+      "title": {
+        "rendered": "WWE: Bayley batte Stephanie Vaquer a Raw e sfiderà Liv Morgan"
+      }
+    },
+    {
+      "id": 387438,
+      "date": "2026-12-14T10:26:41",
+      "link": "https://zonawrestling.net/john-cena-celebra-un-anno-dal-ritiro-si-e-chiusa-una-porta-ma-se-ne-e-aperta-una-piu-grande/",
+      "title": {
+        "rendered": "John Cena celebra un anno dal ritiro: &#8220;Si è chiusa una porta, ma se ne è aperta una più grande&#8221;"
+      }
+    },
+    {
+      "id": 387432,
+      "date": "2026-12-14T09:36:47",
+      "link": "https://zonawrestling.net/shiloh-hill-affrontare-kevin-owens-john-cena-classic-passaggio-testimone/",
+      "title": {
+        "rendered": "Shiloh Hill: &#8220;Affrontare Kevin Owens al John Cena Classic è come un passaggio di testimone&#8221;"
+      }
+    },
+    {
+      "id": 387430,
+      "date": "2026-12-14T07:49:35",
+      "link": "https://zonawrestling.net/wwe-njpw-john-cena-hiroshi-tanahashi-primo-incontro-tokyo-comic-con/",
+      "title": {
+        "rendered": "WWE/NJPW: John Cena e Hiroshi Tanahashi si incontrano per la prima volta al Tokyo Comic Con"
+      }
+    },
+    {
+      "id": 387355,
+      "date": "2026-12-13T10:33:59",
+      "link": "https://zonawrestling.net/wwe-jackson-drake-beffa-zilla-fatu-e-resta-campione-nordamericano-a-tlc/",
+      "title": {
+        "rendered": "WWE: Jackson Drake beffa Zilla Fatu e resta campione Nordamericano a TLC"
+      }
+    },
+    {
+      "id": 387351,
+      "date": "2026-12-13T10:06:52",
+      "link": "https://zonawrestling.net/wwe-izzi-dame-sopravvive-al-fatal-five-way-con-tavoli-e-conserva-il-titolo-nordamericano-nxt/",
+      "title": {
+        "rendered": "WWE: Izzi Dame sopravvive al fatal five way con tavoli e conserva il titolo nordamericano NXT"
+      }
+    },
+    {
+      "id": 387339,
+      "date": "2026-12-13T09:49:36",
+      "link": "https://zonawrestling.net/wwe-kendal-grey-riconquista-il-titolo-femminile-nxt-nel-main-event-di-tlc/",
+      "title": {
+        "rendered": "WWE: Kendal Grey riconquista il titolo femminile NXT nel main event di TLC"
+      }
+    }
+  ]
+}
