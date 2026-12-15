@@ -1,1 +1,0 @@
-{"action": "get", "path": "wp/v2/posts?search=Lunes&per_page=3&context=edit&_fields=title,link,date,content.raw"}
