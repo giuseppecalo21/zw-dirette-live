@@ -1,0 +1,31 @@
+{
+  "file": "20261215235900-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-15T23:59:09+00:00",
+  "response": {
+    "id": 387580,
+    "date": "2026-12-16T00:55:45",
+    "status": "publish",
+    "link": "https://zonawrestling.net/risultati-wwe-live-event-brisbane-15-12-2026/",
+    "title": {
+      "raw": "RISULTATI: WWE Live Event Brisbane 15.12.2026"
+    },
+    "author": 1,
+    "featured_media": 387581,
+    "categories": [
+      2,
+      53
+    ],
+    "tags": [
+      12275,
+      6758,
+      7959,
+      750,
+      15215,
+      1454,
+      7648
+    ]
+  }
+}
