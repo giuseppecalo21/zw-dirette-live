@@ -1,0 +1,51 @@
+{
+  "file": "20261215235216-02-c.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-15T23:52:32+00:00",
+  "response": [
+    {
+      "date": "2026-12-15T08:18:30",
+      "link": "https://zonawrestling.net/wwe-date-di-wrestlemania-43-ufficiali-ma-dallannuncio-sparisce-larabia-saudita/",
+      "title": {
+        "rendered": "WWE: Date di WrestleMania 43 ufficiali, ma dall&#8217;annuncio sparisce l&#8217;Arabia Saudita"
+      }
+    },
+    {
+      "date": "2026-12-12T12:15:53",
+      "link": "https://zonawrestling.net/gcw-gli-eventi-andranno-in-streaming-su-myaew-almeno-per-ora/",
+      "title": {
+        "rendered": "GCW: Gli eventi andranno in streaming su MyAEW, almeno per ora"
+      }
+    },
+    {
+      "date": "2026-12-11T15:40:00",
+      "link": "https://zonawrestling.net/squash-a-jobber-primi-ospiti-internazionali-annunciati-per-gli-show-2027/",
+      "title": {
+        "rendered": "Squash a Jobber: Primi ospiti internazionali annunciati per gli Show 2027"
+      }
+    },
+    {
+      "date": "2026-12-06T12:20:30",
+      "link": "https://zonawrestling.net/disco-inferno-scettico-su-aew-revolution-2027-al-sofi-stadium-arrivera-solo-il-pubblico-squattrinato-delle-indy/",
+      "title": {
+        "rendered": "Disco Inferno scettico su AEW Revolution 2027: &#8220;Al SoFi Stadium arriverà solo il pubblico squattrinato delle indy&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-05T10:26:35",
+      "link": "https://zonawrestling.net/la-revolution-week-dira-quanto-sapra-osare-la-aew/",
+      "title": {
+        "rendered": "La Revolution week dirà quanto saprà osare la AEW"
+      }
+    },
+    {
+      "date": "2026-12-05T01:37:22",
+      "link": "https://zonawrestling.net/arriva-la-fine-per-trillertv-resta-senza-dipendenti-e-la-gcw-cerca-una-nuova-casa/",
+      "title": {
+        "rendered": "Arriva la fine per TrillerTV, resta senza dipendenti e la GCW cerca una nuova casa"
+      }
+    }
+  ]
+}
