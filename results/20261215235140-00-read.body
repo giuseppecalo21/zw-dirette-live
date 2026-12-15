@@ -7,23 +7,23 @@
 <script data-cfasync="false">window.ramp = window.ramp || {};window.ramp.que = window.ramp.que || [];</script>
 
 	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
-	<title>MLW Fusion Results (12/10): Josh Bishop Faces Donovan Dijak - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
-	<meta name="description" content="Major League Wrestling aired the latest episode of MLW Fusion on December 10. The event aired on Tubi." />
-	<link rel="canonical" href="https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" />
+	<title>GCW Deck The Halls With Light Tubes Results (12/12) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
+	<meta name="description" content="Game Changer Wrestling held its GCW Deck The Halls with Light Tubes event on December 12 from The Webster in Hartford, Connecticut." />
+	<link rel="canonical" href="https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" />
 	<meta property="og:locale" content="en_US" />
 	<meta property="og:type" content="article" />
-	<meta property="og:title" content="MLW Fusion Results (12/10): Josh Bishop Faces Donovan Dijak - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="og:description" content="Major League Wrestling aired the latest episode of MLW Fusion on December 10. The event aired on Tubi." />
-	<meta property="og:url" content="https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak?xv=20261215233403" />
+	<meta property="og:title" content="GCW Deck The Halls With Light Tubes Results (12/12) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
+	<meta property="og:description" content="Game Changer Wrestling held its GCW Deck The Halls with Light Tubes event on December 12 from The Webster in Hartford, Connecticut." />
+	<meta property="og:url" content="https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12?xv=20261215211824" />
 	<meta property="og:site_name" content="Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="article:published_time" content="2026-12-15T23:34:03+00:00" />
-	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26.jpg?v=20261215233403" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26.jpg?v=20261215233403" />
-	<meta property="og:image:width" content="1756" />
-	<meta property="og:image:height" content="984" />
-	<meta property="og:image:type" content="image/jpeg" />
+	<meta property="article:published_time" content="2026-12-15T21:18:24+00:00" />
+	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15161758/Screenshot-2026-12-15-at-4.17.19-PM.png?v=20261215211824" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15161758/Screenshot-2026-12-15-at-4.17.19-PM.png?v=20261215211824" />
+	<meta property="og:image:width" content="1186" />
+	<meta property="og:image:height" content="728" />
+	<meta property="og:image:type" content="image/png" />
 	<meta name="author" content="Jeremy Lambert" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26.jpg?v=20261215233403" />
+	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15161758/Screenshot-2026-12-15-at-4.17.19-PM.png?v=20261215211824" />
 	<meta name="twitter:creator" content="@Fightful" />
 	<meta name="twitter:site" content="@Fightful" />
 	<meta name="twitter:label1" content="Written by" />
@@ -35,31 +35,30 @@
 	    "@graph": [
 	        {
 	            "@type": "NewsArticle",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/#article",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/#article",
 	            "isPartOf": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/"
 	            },
 	            "author": {
 	                "name": "Jeremy Lambert",
 	                "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/3bccc860a190a35948665f9f5abe4a90"
 	            },
-	            "headline": "MLW Fusion Results (12\/10): Josh Bishop Faces Donovan Dijak",
-	            "datePublished": "2026-12-15T23:34:03+00:00",
+	            "headline": "GCW Deck The Halls With Light Tubes Results (12\/12)",
+	            "datePublished": "2026-12-15T21:18:24+00:00",
 	            "mainEntityOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/"
 	            },
-	            "wordCount": 177,
+	            "wordCount": 195,
 	            "publisher": {
 	                "@id": "https:\/\/www.fightful.com\/#organization"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/10\/02161708\/Fusion-26.jpg",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/15161758\/Screenshot-2026-12-15-at-4.17.19-PM.png",
 	            "keywords": [
-	                "mlw",
-	                "mlw fusion",
-	                "MLW Fusion Results"
+	                "GCW",
+	                "GCW Results"
 	            ],
 	            "articleSection": [
 	                "Wrestling"
@@ -68,30 +67,30 @@
 	        },
 	        {
 	            "@type": "WebPage",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/",
-	            "url": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/",
-	            "name": "MLW Fusion Results (12\/10): Josh Bishop Faces Donovan Dijak - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/",
+	            "url": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/",
+	            "name": "GCW Deck The Halls With Light Tubes Results (12\/12) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
 	            "isPartOf": {
 	                "@id": "https:\/\/www.fightful.com\/#website"
 	            },
 	            "primaryImageOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/#primaryimage"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/10\/02161708\/Fusion-26.jpg",
-	            "datePublished": "2026-12-15T23:34:03+00:00",
-	            "description": "Major League Wrestling aired the latest episode of MLW Fusion on December 10. The event aired on Tubi.",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/15161758\/Screenshot-2026-12-15-at-4.17.19-PM.png",
+	            "datePublished": "2026-12-15T21:18:24+00:00",
+	            "description": "Game Changer Wrestling held its GCW Deck The Halls with Light Tubes event on December 12 from The Webster in Hartford, Connecticut.",
 	            "breadcrumb": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/#breadcrumb"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/#breadcrumb"
 	            },
 	            "inLanguage": "en-US",
 	            "potentialAction": [
 	                {
 	                    "@type": "ReadAction",
 	                    "target": [
-	                        "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/"
+	                        "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/"
 	                    ]
 	                }
 	            ]
@@ -99,16 +98,16 @@
 	        {
 	            "@type": "ImageObject",
 	            "inLanguage": "en-US",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/#primaryimage",
-	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/10\/02161708\/Fusion-26.jpg",
-	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/10\/02161708\/Fusion-26.jpg",
-	            "width": 1756,
-	            "height": 984,
-	            "caption": "mlw fusion"
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/#primaryimage",
+	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/15161758\/Screenshot-2026-12-15-at-4.17.19-PM.png",
+	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/15161758\/Screenshot-2026-12-15-at-4.17.19-PM.png",
+	            "width": 1186,
+	            "height": 728,
+	            "caption": "gcw deck the halls"
 	        },
 	        {
 	            "@type": "BreadcrumbList",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak\/#breadcrumb",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/gcw-deck-the-halls-with-light-tubes-results-12-12\/#breadcrumb",
 	            "itemListElement": [
 	                {
 	                    "@type": "ListItem",
@@ -119,7 +118,7 @@
 	                {
 	                    "@type": "ListItem",
 	                    "position": 2,
-	                    "name": "MLW Fusion Results (12\/10): Josh Bishop Faces Donovan Dijak"
+	                    "name": "GCW Deck The Halls With Light Tubes Results (12\/12)"
 	                }
 	            ]
 	        },
@@ -226,8 +225,8 @@
 				--tie-buttons-color: #0070bb;--tie-buttons-text: #ffffff;--tie-buttons-hover-color: #003e89;--tie-buttons-hover-text: #FFFFFF;
 			}
 		</style>
-	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fmlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fmlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak%2F&#038;format=xml" />
+	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fgcw-deck-the-halls-with-light-tubes-results-12-12%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fgcw-deck-the-halls-with-light-tubes-results-12-12%2F&#038;format=xml" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" /><style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
@@ -288,7 +287,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797378687&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797378708&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -333,9 +332,9 @@ gtag("set", "developer_id.dZTNiMT", true);
 gtag("config", "GT-MQP9FZ6");
 //# sourceURL=google_gtagjs-js-after
 </script>
-<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/344247" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fightful.com/xmlrpc.php?rsd" />
+<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/344218" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fightful.com/xmlrpc.php?rsd" />
 
-<link rel='shortlink' href='https://www.fightful.com/?p=344247' />
+<link rel='shortlink' href='https://www.fightful.com/?p=344218' />
     <style id="fightful-bluesky-share-icon">
         .share-links .share-btn-icon.tie-icon-bluesky {
             background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjUzMCIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogPHBhdGggZD0ibTEzNS43MiA0NC4wM2M2Ni40OTYgNDkuOTIxIDEzOC4wMiAxNTEuMTQgMTY0LjI4IDIwNS40NiAyNi4yNjItNTQuMzE2IDk3Ljc4Mi0xNTUuNTQgMTY0LjI4LTIwNS40NiA0Ny45OC0zNi4wMjEgMTI1LjcyLTYzLjg5MiAxMjUuNzIgMjQuNzk1IDAgMTcuNzEyLTEwLjE1NSAxNDguNzktMTYuMTExIDE3MC4wNy0yMC43MDMgNzMuOTg0LTk2LjE0NCA5Mi44NTQtMTYzLjI1IDgxLjQzMyAxMTcuMyAxOS45NjQgMTQ3LjE0IDg2LjA5MiA4Mi42OTcgMTUyLjIyLTEyMi4zOSAxMjUuNTktMTc1LjkxLTMxLjUxMS0xODkuNjMtNzEuNzY2LTIuNTE0LTcuMzc5Ny0zLjY5MDQtMTAuODMyLTMuNzA3Ny03Ljg5NjQtMC4wMTc0LTIuOTM1Ny0xLjE5MzcgMC41MTY2OS0zLjcwNzcgNy44OTY0LTEzLjcxNCA0MC4yNTUtNjcuMjMzIDE5Ny4zNi0xODkuNjMgNzEuNzY2LTY0LjQ0NC02Ni4xMjgtMzQuNjA1LTEzMi4yNiA4Mi42OTctMTUyLjIyLTY3LjEwOCAxMS40MjEtMTQyLjU1LTcuNDQ5MS0xNjMuMjUtODEuNDMzLTUuOTU2Mi0yMS4yODItMTYuMTExLTE1Mi4zNi0xNi4xMTEtMTcwLjA3IDAtODguNjg3IDc3Ljc0Mi02MC44MTYgMTI1LjcyLTI0Ljc5NXoiIGZpbGw9IiMxMTg1ZmUiLz4KPC9zdmc+Cg==');
@@ -365,7 +364,7 @@ gtag("config", "GT-MQP9FZ6");
 <meta name="msapplication-TileImage" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/05/27195652/favicon.png" />
 </head>
 
-<body id="tie-body" class="wp-singular post-template-default single single-post postid-344247 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
+<body id="tie-body" class="wp-singular post-template-default single single-post postid-344218 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
 
 <div id="pw-stickytop-mobile"></div>
 
@@ -493,7 +492,7 @@ gtag("config", "GT-MQP9FZ6");
 <li id="menu-item-216386" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-216386"><a title="Podcasts" href="/podcasts-shows/">Podcasts</a></li>
 <li id="menu-item-181594" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181594"><a title="Gaming" href="/gaming/">Gaming</a></li>
 <li id="menu-item-181537" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181537"><a title="SHOP" href="https://shop.fightful.com">SHOP</a></li>
-<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9tbHctZnVzaW9uLXJlc3VsdHMtMTItMTAtam9zaC1iaXNob3AtZmFjZXMtZG9ub3Zhbi1kaWpha1wvIn0%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fmlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
+<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9nY3ctZGVjay10aGUtaGFsbHMtd2l0aC1saWdodC10dWJlcy1yZXN1bHRzLTEyLTEyXC8ifQ%3D%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fgcw-deck-the-halls-with-light-tubes-results-12-12%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
 </ul></div>					</div><!-- .main-menu /-->
 
 					<ul class="components"></ul><!-- Components -->
@@ -521,9 +520,9 @@ gtag("config", "GT-MQP9FZ6");
 
 		<span class="post-cat-wrap"><a class="post-cat tie-cat-3" href="https://www.fightful.com/./wrestling/">Wrestling</a></span>
 		<h1 class="post-title entry-title">
-			MLW Fusion Results (12/10): Josh Bishop Faces Donovan Dijak		</h1>
+			GCW Deck The Halls With Light Tubes Results (12/12)		</h1>
 
-		<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 15, 2026, 6:34 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
+		<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 15, 2026, 4:18 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
 
 	
 	
@@ -534,62 +533,60 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak&#038;url=https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29&#038;url=https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak%20https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29%20https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
 
-		<div  class="featured-area"><div class="featured-area-inner"><img width="1756" height="984" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26.jpg" class="attachment- size- wp-post-image" alt="mlw fusion" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26.jpg 1756w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-300x168.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-1024x574.jpg 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-768x430.jpg 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-1536x861.jpg 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-390x220.jpg 390w" sizes="(max-width: 1756px) 100vw, 1756px" /></div></div>		
+		<div  class="featured-area"><div class="featured-area-inner"><img width="1186" height="728" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15161758/Screenshot-2026-12-15-at-4.17.19-PM.png" class="attachment- size- wp-post-image" alt="gcw deck the halls" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15161758/Screenshot-2026-12-15-at-4.17.19-PM.png 1186w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15161758/Screenshot-2026-12-15-at-4.17.19-PM-300x184.png 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15161758/Screenshot-2026-12-15-at-4.17.19-PM-1024x629.png 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15161758/Screenshot-2026-12-15-at-4.17.19-PM-768x471.png 768w" sizes="(max-width: 1186px) 100vw, 1186px" /></div></div>		
 		
 		<div class="entry-content entry clearfix">
 
-									<p>Major League Wrestling aired the latest episode of MLW Fusion on December 10. The event aired on <a href="http://tubi.tv">Tubi</a>.</p>
+									<p>Game Changer Wrestling held its GCW Deck The Halls with Light Tubes event on December 12 from The Webster in Hartford, Connecticut. The event aired on <a href="http://myaew.com">MyAEW</a>.</p>
 <p>Full results are below.</p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
 	
 </div></div></div>
-<p>MLW Fusion Results (12/10)</p>
+<p>GCW Deck The Halls With Light Tubes Results (12/12)</p>
 <ul>
-<li>MLW Southern Crown Championship: Joe Coffey (c) def. CJ Gallows</li>
-<li>Coffey and Gallus Boys On Top were set to attack but Doc Gallows and Karl Anderson made the save.</li>
-<li>Tessa Blanchard wishes Zamaya luck.</li>
-<li>Zamaya def. Corinne Joy</li>
-<li>Jazzy Yang blinds Zamaya with a spray bottle.</li>
-<li>Shotzi Blackheart says Masha got her attention.</li>
-<li>CONTRA (Big Damo, Ikuro Kwon, Brick Savage, and Okumura) def. Terry Yaki, ‘So Fly’ Manny Lo, Chase Emery, and Andrew Everett</li>
-<li>Brick Savage takes kendo shots from Everett before slamming him multiple times. Josef Samuel calls out Killer Kross.</li>
-<li>A match between Killer Kross and Mistico is being put together</li>
-<li>Austin Aries vignette featuring him winning the Opera Cup.</li>
-<li>MLW Championship: Josh Bishop (c) def. Donovan Dijak</li>
-<li>Matt Riddle knocks out Aries as he enters the locker room.</li>
+<li>Anakin Murphy, CPA, Devious Cass, Logan Cavazos &amp; Mortar def. Don Freeze, Jimmy Lloyd, Mani Ariez, TJ Crawford &amp; Tye Rockwell</li>
+<li>Janelasus (Joey Janela &amp; Megan Bayne) def. Cowboy Way (1 Called Manders &amp; Thomas Shire)</li>
+<li>Bustah And The Brain (Alec Price &amp; Jordan Oliver) def. Aaron Rourke &amp; Dustin Waller</li>
+<li>Hardcore Match: VNDL48 (Otis Cogar &amp; Christian Napier) def. Juni Underwood &amp; Sturdy Sal Mistretta</li>
+<li>Hardcore Match: SLADE (w/Amy Rose) def. Mullet Man</li>
+<li>JCW World Championship: Gabby Forza (c) def. B3CCA and Kylie Alexa to retain the title.</li>
+<li>Falls Count Anywhere Back Alley Brawl Match: Bear Bronson def. Conor Claxton</li>
+<li>Jeffrey John def. Charles Mason</li>
+<li>GCW Ultraviolent Championship Deathmatch: Vipress (c) def. Dr. Redacted to retain the title.</li>
+<li>GCW World Championship Deathmatch: Atticus Cogar (c) vs. Nick Gage ends in a no contest</li>
 </ul>
 <p>You can find results from around the wrestling world at <a href="https://www.fightful.com/wrestling/results">Fightful&#8217;s results section</a>.</p>
 
 			<div class="stream-item stream-item-below-post-content"><div class="stream-item-size" style=""><div class="article-ad">
 	
-</div></div></div><div class="post-bottom-meta post-bottom-tags post-tags-classic"><div class="post-bottom-meta-title"><span class="tie-icon-tags" aria-hidden="true"></span> Tags</div><span class="tagcloud"><a href="https://www.fightful.com/tag/mlw/" rel="tag">mlw</a> <a href="https://www.fightful.com/tag/mlw-fusion/" rel="tag">mlw fusion</a> <a href="https://www.fightful.com/tag/mlw-fusion-results/" rel="tag">MLW Fusion Results</a></span></div>
+</div></div></div><div class="post-bottom-meta post-bottom-tags post-tags-classic"><div class="post-bottom-meta-title"><span class="tie-icon-tags" aria-hidden="true"></span> Tags</div><span class="tagcloud"><a href="https://www.fightful.com/tag/gcw/" rel="tag">GCW</a> <a href="https://www.fightful.com/tag/gcw-results/" rel="tag">GCW Results</a></span></div>
 		</div><!-- .entry-content /-->
 		<div class="cmb-audio">
 					</div>
 						<div id="post-extra-info">
 			<div class="theiaStickySidebar">
-				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 15, 2026, 6:34 pm</span></div><!-- .post-meta -->
+				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 15, 2026, 4:18 pm</span></div><!-- .post-meta -->
 
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak&#038;url=https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29&#038;url=https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak%20https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29%20https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -607,13 +604,13 @@ gtag("config", "GT-MQP9FZ6");
 							<span> Share</span>
 						</div>
 						
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak&#038;url=https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29&#038;url=https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak%20https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29%20https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -626,33 +623,33 @@ gtag("config", "GT-MQP9FZ6");
 
 		<div class="prev-next-post-nav container-wrapper media-overlay">
 			<div class="tie-col-xs-6 prev-post">
-				<a href="https://www.fightful.com/wrestling/kali-armstrong-vs-lizzy-rain-added-to-12-15-wwe-nxt/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27203557/GaapF-cWMAATj0L-678x381-1-390x220.jpg" class="post-thumb lazy" rel="prev">
+				<a href="https://www.fightful.com/wrestling/action-wrestling-produce-teaming-up-for-to-live-and-dean-in-la-during-aew-revolution-week/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15154920/HZmwsd_XUAAnbdO-e1797367809580-390x220.jpg" class="post-thumb lazy" rel="prev">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">Kali Armstrong vs. Lizzy Rain Added To 12/15 WWE NXT</span>
+							<span class="screen-reader-text">ACTION Wrestling &amp; PRODUCE Teaming Up For &#039;To Live And DEAN~!!! In LA&#039; During AEW Revolution Week</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/kali-armstrong-vs-lizzy-rain-added-to-12-15-wwe-nxt/" rel="prev">
-					<h3 class="post-title">Kali Armstrong vs. Lizzy Rain Added To 12/15 WWE NXT</h3>
+				<a href="https://www.fightful.com/wrestling/action-wrestling-produce-teaming-up-for-to-live-and-dean-in-la-during-aew-revolution-week/" rel="prev">
+					<h3 class="post-title">ACTION Wrestling &amp; PRODUCE Teaming Up For &#039;To Live And DEAN~!!! In LA&#039; During AEW Revolution Week</h3>
 				</a>
 			</div>
 
 			
 			<div class="tie-col-xs-6 next-post">
-				<a href="https://www.fightful.com/wrestling/shaul-guerrero-set-for-tna-impact-tapings-in-el-paso-tx/" style="" data-bg="https://path/to/default/image.jpg" class="post-thumb lazy" rel="next">
+				<a href="https://www.fightful.com/wrestling/kevin-owens-reveals-john-cenas-role-in-wwe-main-roster-debut-hes-the-one-who-asked-for-me-to-come-do-that-with-him/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15161405/RAW_1147_Photo_189-147448681-390x220.jpg" class="post-thumb lazy" rel="next">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">Shaul Guerrero Set For TNA iMPACT! Tapings In El Paso, TX</span>
+							<span class="screen-reader-text">Kevin Owens Reveals John Cena&#039;s Role In WWE Main Roster Debut: &quot;He’s The One Who Asked For Me To Come Do That With Him&quot;</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/shaul-guerrero-set-for-tna-impact-tapings-in-el-paso-tx/" rel="next">
-					<h3 class="post-title">Shaul Guerrero Set For TNA iMPACT! Tapings In El Paso, TX</h3>
+				<a href="https://www.fightful.com/wrestling/kevin-owens-reveals-john-cenas-role-in-wwe-main-roster-debut-hes-the-one-who-asked-for-me-to-come-do-that-with-him/" rel="next">
+					<h3 class="post-title">Kevin Owens Reveals John Cena&#039;s Role In WWE Main Roster Debut: &quot;He’s The One Who Asked For Me To Come Do That With Him&quot;</h3>
 				</a>
 			</div>
 
@@ -680,6 +677,16 @@ gtag("config", "GT-MQP9FZ6");
 						<div class="related-item tie-standard">
 
 							
+			<a aria-label="MLW Fusion Results (12/10): Josh Bishop Faces Donovan Dijak" href="https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-390x220.jpg" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="mlw fusion" decoding="async" data-srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-390x220.jpg 390w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-300x168.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-1024x574.jpg 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26-1536x861.jpg 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26.jpg 1756w" data-sizes="(max-width: 390px) 100vw, 390px" /></a>
+							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/">MLW Fusion Results (12/10): Josh Bishop Faces Donovan Dijak</a></h3>
+
+							<!-- Debug: post_date value = '', type = NULL --><div class="post-meta clearfix">December 15, 2026, 6:34 pm</span></div><!-- .post-meta -->
+						</div><!-- .related-item -->
+
+					
+						<div class="related-item tie-standard">
+
+							
 			<a aria-label="Kali Armstrong vs. Lizzy Rain Added To 12/15 WWE NXT" href="https://www.fightful.com/wrestling/kali-armstrong-vs-lizzy-rain-added-to-12-15-wwe-nxt/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27203557/GaapF-cWMAATj0L-678x381-1-390x220.jpg" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="wwe nxt logo fight size" decoding="async" data-srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27203557/GaapF-cWMAATj0L-678x381-1-390x220.jpg 390w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27203557/GaapF-cWMAATj0L-678x381-1-300x169.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27203557/GaapF-cWMAATj0L-678x381-1.jpg 678w" data-sizes="(max-width: 390px) 100vw, 390px" /></a>
 							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/kali-armstrong-vs-lizzy-rain-added-to-12-15-wwe-nxt/">Kali Armstrong vs. Lizzy Rain Added To 12/15 WWE NXT</a></h3>
 
@@ -690,20 +697,10 @@ gtag("config", "GT-MQP9FZ6");
 						<div class="related-item tie-standard">
 
 							
-			<a aria-label="John Cena Thanks Hiroshi Tanahashi For Greeting Him In Tokyo" href="https://www.fightful.com/wrestling/john-cena-thanks-hiroshi-tanahashi-for-greeting-him-in-tokyo/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM-390x220.png" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="john cena hiroshi tanahashi" decoding="async" data-srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM-390x220.png 390w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM-300x168.png 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM.png 878w" data-sizes="(max-width: 390px) 100vw, 390px" /></a>
+			<a aria-label="John Cena Thanks Hiroshi Tanahashi For Greeting Him In Tokyo" href="https://www.fightful.com/wrestling/john-cena-thanks-hiroshi-tanahashi-for-greeting-him-in-tokyo/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM-390x220.png" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="john cena hiroshi tanahashi" decoding="async" data-srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM-390x220.png 390w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM-300x168.png 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM.png 878w" data-sizes="auto, (max-width: 390px) 100vw, 390px" /></a>
 							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/john-cena-thanks-hiroshi-tanahashi-for-greeting-him-in-tokyo/">John Cena Thanks Hiroshi Tanahashi For Greeting Him In Tokyo</a></h3>
 
 							<!-- Debug: post_date value = '', type = NULL --><div class="post-meta clearfix">December 15, 2026, 6:12 pm</span></div><!-- .post-meta -->
-						</div><!-- .related-item -->
-
-					
-						<div class="related-item tie-standard">
-
-							
-			<a aria-label="Stephanie Vaquer Calls Out Flammer &amp; La Hiedra For Supporting Cuatrero" href="https://www.fightful.com/wrestling/stephanie-vaquer-calls-out-flammer-la-hiedra-for-supporting-cuatrero/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/24202458/HQhtG-EWUAA9G2E-390x220.jpg" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="Stephanie Vaquer WWE Raw" decoding="async" /></a>
-							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/stephanie-vaquer-calls-out-flammer-la-hiedra-for-supporting-cuatrero/">Stephanie Vaquer Calls Out Flammer &amp; La Hiedra For Supporting Cuatrero</a></h3>
-
-							<!-- Debug: post_date value = '', type = NULL --><div class="post-meta clearfix">December 15, 2026, 6:08 pm</span></div><!-- .post-meta -->
 						</div><!-- .related-item -->
 
 					
@@ -737,14 +734,14 @@ gtag("config", "GT-MQP9FZ6");
 <li class="widget-single-post-item widget-post-list tie-standard">
 
 		<div class="post-widget-thumbnail">
-		<a href="https://www.fightful.com/wrestling/stephanie-vaquer-calls-out-flammer-la-hiedra-for-supporting-cuatrero/" class="sidebar-video"><img width="220" height="150" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20220%20150%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/24202458/HQhtG-EWUAA9G2E-220x150.jpg" class="attachment-jannah-image-small size-jannah-image-small tie-small-image wp-post-image lazy" alt="Stephanie Vaquer WWE Raw" decoding="async" /></a>	</div>
+		<a href="https://www.fightful.com/wrestling/john-cena-thanks-hiroshi-tanahashi-for-greeting-him-in-tokyo/" class="sidebar-video"><img width="220" height="150" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20220%20150%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM-220x150.png" class="attachment-jannah-image-small size-jannah-image-small tie-small-image wp-post-image lazy" alt="john cena hiroshi tanahashi" decoding="async" /></a>	</div>
 
 
 	<div class="post-widget-body ">
-		<a class="post-title the-subtitle" href="https://www.fightful.com/wrestling/stephanie-vaquer-calls-out-flammer-la-hiedra-for-supporting-cuatrero/">Stephanie Vaquer Calls Out Flammer &amp; La Hiedra For Supporting Cuatrero</a>
+		<a class="post-title the-subtitle" href="https://www.fightful.com/wrestling/john-cena-thanks-hiroshi-tanahashi-for-greeting-him-in-tokyo/">John Cena Thanks Hiroshi Tanahashi For Greeting Him In Tokyo</a>
 
 		<div class="post-meta">
-			<!-- Debug: post_date value = '', type = NULL --><span class="date meta-item tie-icon cmb2">December 15, 2026, 6:08 pm</span>		</div>
+			<!-- Debug: post_date value = '', type = NULL --><span class="date meta-item tie-icon cmb2">December 15, 2026, 6:12 pm</span>		</div>
 	</div>
 </li>
 			</ul><!-- .related-posts-list /-->
@@ -805,22 +802,22 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-mobile" class="share-buttons share-buttons-mobile">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak&#038;url=https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29&#038;url=https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://api.whatsapp.com/send?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak%20https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
+				<a href="https://api.whatsapp.com/send?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29%20https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-whatsapp"></span> <span class="screen-reader-text">WhatsApp</span>
 				</a>
-				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/&text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
+				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/&text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
 					<span class="share-btn-icon tie-icon-paper-plane"></span> <span class="screen-reader-text">Telegram</span>
 				</a>
-				<a href="viber://forward?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak%20https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
+				<a href="viber://forward?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29%20https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-phone"></span> <span class="screen-reader-text">Viber</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=MLW%20Fusion%20Results%20%2812%2F10%29%3A%20Josh%20Bishop%20Faces%20Donovan%20Dijak%20https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=GCW%20Deck%20The%20Halls%20With%20Light%20Tubes%20Results%20%2812%2F12%29%20https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -918,7 +915,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/?zwts=20261215235127"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12/?zwts=20261215235148"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -927,7 +924,7 @@ gtag("config", "GT-MQP9FZ6");
             .ptrn-button{display:block !important;;margin-top:20px !important;margin-bottom:20px !important;}
             .ptrn-button img {width: 272px; height:42px;}
             .patreon-msg {-webkit-border-radius: 6px;-moz-border-radius: 6px;-ms-border-radius: 6px;-o-border-radius: 6px;border-radius: 6px;padding:8px;margin-bottom:20px!important;display:block;border:1px solid #E6461A;background-color:#484848;color:#ffffff;}
-        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fmlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
+        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fgcw-deck-the-halls-with-light-tubes-results-12-12" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
 			
 			<button type="submit" class="button fullwidth login-submit">Log In</button>
 
@@ -956,7 +953,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="fightful-views-js-after">
 (function(){
-  var pid = 344247; if(!pid) return;
+  var pid = 344218; if(!pid) return;
   var key = 'pv_'+pid;
 
   function hasMark(){
@@ -1012,5 +1009,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-15 18:51:28 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-15 18:51:49 by W3 Total Cache
 -->
