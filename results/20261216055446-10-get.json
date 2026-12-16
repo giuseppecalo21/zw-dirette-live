@@ -1,0 +1,19 @@
+{
+  "file": "20261216055446-10-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-16T05:55:18+00:00",
+  "response": [
+    {
+      "id": 4957,
+      "count": 1,
+      "name": "Godzilla"
+    },
+    {
+      "id": 15923,
+      "count": 63,
+      "name": "Zilla Fatu"
+    }
+  ]
+}

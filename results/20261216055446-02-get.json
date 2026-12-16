@@ -1,0 +1,51 @@
+{
+  "file": "20261216055446-02-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-16T05:55:04+00:00",
+  "response": [
+    {
+      "date": "2026-12-15T12:02:49",
+      "link": "https://zonawrestling.net/wwe-john-cena-classic-torna-a-dicembre-2027-gli-otto-nxt-verso-la-royal-rumble/",
+      "title": {
+        "rendered": "WWE: John Cena Classic torna a dicembre 2027? Gli otto NXT verso la Royal Rumble"
+      }
+    },
+    {
+      "date": "2026-12-15T10:32:29",
+      "link": "https://zonawrestling.net/wwe-svelato-il-vero-motivo-della-vittoria-di-kendal-grey-a-nxt-tlc/",
+      "title": {
+        "rendered": "WWE: Svelato il vero motivo della vittoria di Kendal Grey a NXT TLC"
+      }
+    },
+    {
+      "date": "2026-12-15T10:06:22",
+      "link": "https://zonawrestling.net/raw-14-12-2026-john-cena-classic/",
+      "title": {
+        "rendered": "Raw 14.12.2026 John Cena Classic"
+      }
+    },
+    {
+      "date": "2026-12-15T07:50:51",
+      "link": "https://zonawrestling.net/wwe-zilla-fatu-e-kelani-jordan-primi-campioni-del-john-cena-classic-nonostante-le-sconfitte/",
+      "title": {
+        "rendered": "WWE: Zilla Fatu e Kelani Jordan primi campioni del John Cena Classic nonostante le sconfitte"
+      }
+    },
+    {
+      "date": "2026-12-14T09:36:47",
+      "link": "https://zonawrestling.net/shiloh-hill-affrontare-kevin-owens-john-cena-classic-passaggio-testimone/",
+      "title": {
+        "rendered": "Shiloh Hill: &#8220;Affrontare Kevin Owens al John Cena Classic è come un passaggio di testimone&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-14T07:49:35",
+      "link": "https://zonawrestling.net/wwe-njpw-john-cena-hiroshi-tanahashi-primo-incontro-tokyo-comic-con/",
+      "title": {
+        "rendered": "WWE/NJPW: John Cena e Hiroshi Tanahashi si incontrano per la prima volta al Tokyo Comic Con"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "20261216055446-09-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-16T05:55:17+00:00",
+  "response": [
+    {
+      "id": 15448,
+      "count": 44,
+      "name": "Thea Hail"
+    }
+  ]
+}
