@@ -1,0 +1,59 @@
+{
+  "file": "20261216055539-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-16T05:55:47+00:00",
+  "response": [
+    {
+      "id": 18286,
+      "count": 20,
+      "name": "Birthright"
+    },
+    {
+      "id": 17274,
+      "count": 38,
+      "name": "Darkstate"
+    },
+    {
+      "id": 18428,
+      "count": 26,
+      "name": "Mason Rook"
+    },
+    {
+      "id": 14835,
+      "count": 35,
+      "name": "Myles Borne"
+    },
+    {
+      "id": 749,
+      "count": 96,
+      "name": "NOAM DAR"
+    },
+    {
+      "id": 81,
+      "count": 6243,
+      "name": "NXT"
+    },
+    {
+      "id": 19119,
+      "count": 12,
+      "name": "NXT TLC 2026"
+    },
+    {
+      "id": 12747,
+      "count": 15,
+      "name": "Opera Cup"
+    },
+    {
+      "id": 16042,
+      "count": 7,
+      "name": "PAUL WALTER HAUSER"
+    },
+    {
+      "id": 11495,
+      "count": 72,
+      "name": "Shotzi Blackheart"
+    }
+  ]
+}

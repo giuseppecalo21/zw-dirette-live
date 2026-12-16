@@ -1,0 +1,14 @@
+{
+  "file": "20261216055539-04-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-16T05:55:50+00:00",
+  "response": [
+    {
+      "id": 18286,
+      "count": 20,
+      "name": "Birthright"
+    }
+  ]
+}

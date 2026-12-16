@@ -1,0 +1,44 @@
+{
+  "file": "20261216055539-05-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-16T05:55:53+00:00",
+  "response": [
+    {
+      "date": "2026-12-12T07:33:19",
+      "link": "https://zonawrestling.net/wwe-ecco-la-card-completa-di-worlds-collide-doomsday-cody-rhodes-e-kevin-owens-nei-triple-threat/",
+      "title": {
+        "rendered": "WWE: Ecco la card completa di Worlds Collide Doomsday, Cody Rhodes e Kevin Owens nei Triple Threat"
+      }
+    },
+    {
+      "date": "2026-12-09T15:20:47",
+      "link": "https://zonawrestling.net/nxt-08-12-2026-john-cena-politicamente-impreciso-smashdown-classic/",
+      "title": {
+        "rendered": "NXT 08.12.2026 John Cena &#8220;Politicamente impreciso Smashdown&#8221; Classic"
+      }
+    },
+    {
+      "date": "2026-12-02T14:29:03",
+      "link": "https://zonawrestling.net/nxt-01-12-2026-zilla-fatu-non-e-pronto-per-il-main-roster/",
+      "title": {
+        "rendered": "NXT 01.12.2026 Zilla Fatu non è pronto per il Main Roster"
+      }
+    },
+    {
+      "date": "2026-12-02T07:20:51",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-01-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 01.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-25T13:56:30",
+      "link": "https://zonawrestling.net/nxt-24-11-2026-non-supererai-mai-il-liceo/",
+      "title": {
+        "rendered": "NXT 24.11.2026 Non supererai mai il liceo"
+      }
+    }
+  ]
+}
