@@ -1,0 +1,101 @@
+{
+  "file": "20261216070513-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-16T07:05:26+00:00",
+  "response": [
+    {
+      "id": 387318,
+      "date": "2026-12-13T00:32:56",
+      "link": "https://zonawrestling.net/wwe-schiarita-per-oba-femi-un-indizio-durante-wrestlepalooza/",
+      "title": {
+        "rendered": "WWE: Schiarita per Oba Femi? Un indizio durante Wrestlepalooza"
+      },
+      "categories": [
+        53
+      ]
+    },
+    {
+      "id": 387234,
+      "date": "2026-12-12T07:33:19",
+      "link": "https://zonawrestling.net/wwe-ecco-la-card-completa-di-worlds-collide-doomsday-cody-rhodes-e-kevin-owens-nei-triple-threat/",
+      "title": {
+        "rendered": "WWE: Ecco la card completa di Worlds Collide Doomsday, Cody Rhodes e Kevin Owens nei Triple Threat"
+      },
+      "categories": [
+        15053,
+        53
+      ]
+    },
+    {
+      "id": 387169,
+      "date": "2026-12-11T10:01:43",
+      "link": "https://zonawrestling.net/wwe-espn-conferma-wwe-worlds-collide-doomsday-sara-trasmesso-anche-su-disney/",
+      "title": {
+        "rendered": "WWE: ESPN conferma, WWE Worlds Collide: Doomsday sarà trasmesso anche su Disney+"
+      },
+      "categories": [
+        53
+      ]
+    },
+    {
+      "id": 387010,
+      "date": "2026-12-08T11:30:01",
+      "link": "https://zonawrestling.net/wwe-possibile-accordo-con-disney-per-worlds-collide-doomsday/",
+      "title": {
+        "rendered": "WWE: Possibile accordo con Disney+ per Worlds Collide: Doomsday"
+      },
+      "categories": [
+        53
+      ]
+    },
+    {
+      "id": 386806,
+      "date": "2026-12-05T08:47:36",
+      "link": "https://zonawrestling.net/smackdown-04-12-2026-dovera-il-capitano/",
+      "title": {
+        "rendered": "SmackDown 04.12.2026 Dov&#8217;era il capitano?"
+      },
+      "categories": [
+        6507,
+        16
+      ]
+    },
+    {
+      "id": 386785,
+      "date": "2026-12-05T07:56:01",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-04-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 04.12.2026"
+      },
+      "categories": [
+        2,
+        53
+      ]
+    },
+    {
+      "id": 386399,
+      "date": "2026-11-29T03:17:40",
+      "link": "https://zonawrestling.net/foto-doctor-doom-a-survivor-series-svelate-cinque-cinture-dedicate-ad-avengers-doomsday/",
+      "title": {
+        "rendered": "FOTO: Doctor Doom a Survivor Series, svelate cinque cinture dedicate ad Avengers: Doomsday"
+      },
+      "categories": [
+        46,
+        53
+      ]
+    },
+    {
+      "id": 385349,
+      "date": "2026-11-12T10:00:02",
+      "link": "https://zonawrestling.net/wwe-cody-rhodes-presenta-il-john-cena-classic-potrebbe-diventare-una-tradizione-per-molti-anni/",
+      "title": {
+        "rendered": "WWE: Cody Rhodes presenta il John Cena Classic: “Potrebbe diventare una tradizione per molti anni”"
+      },
+      "categories": [
+        53
+      ]
+    }
+  ]
+}
