@@ -1,0 +1,14 @@
+{
+  "file": "20261217004619-00-create-post.json",
+  "action": "create_post",
+  "http_status": 401,
+  "ok": false,
+  "processed_at": "2026-12-17T00:46:28+00:00",
+  "response": {
+    "code": "incorrect_password",
+    "message": "La password fornita non è una password dell'applicazione valida.",
+    "data": {
+      "status": 401
+    }
+  }
+}
