@@ -1,0 +1,81 @@
+{
+  "file": "20261217175614-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-17T17:56:26+00:00",
+  "response": [
+    {
+      "id": 387725,
+      "date": "2026-12-17T18:55:14",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-auckland-17-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE Live Event Auckland 17.12.2026"
+      },
+      "author": 1,
+      "featured_media": 387726,
+      "categories": [
+        2,
+        53
+      ]
+    },
+    {
+      "id": 387484,
+      "date": "2026-12-14T15:27:28",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-annunciate-le-prime-26-citta-del-tour-daddio-di-rey-mysterio-diverse-date-in-europa/",
+      "title": {
+        "raw": "WWE: Annunciate le prime 26 città del tour d'addio di Rey Mysterio, diverse date in Europa"
+      },
+      "author": 1,
+      "featured_media": 386549,
+      "categories": [
+        53
+      ]
+    },
+    {
+      "id": 201572,
+      "date": "2020-05-22T09:47:23",
+      "status": "publish",
+      "link": "https://zonawrestling.net/foto-toni-storm-rivela-la-sua-relazione-con-una-star-della-njpw/",
+      "title": {
+        "raw": "FOTO: Toni Storm rivela la sua relazione con una star della NJPW?"
+      },
+      "author": 1,
+      "featured_media": 200084,
+      "categories": [
+        46,
+        53
+      ]
+    },
+    {
+      "id": 200281,
+      "date": "2020-05-05T20:55:16",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-aggiornate-alcune-date-per-un-tour-fuori-dagli-stati-uniti/",
+      "title": {
+        "raw": "WWE: Aggiornate alcune date per un tour fuori dagli Stati Uniti"
+      },
+      "author": 459,
+      "featured_media": 174953,
+      "categories": [
+        53
+      ]
+    },
+    {
+      "id": 199741,
+      "date": "2020-04-28T16:59:15",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-raw-cancella-importante-tour-di-agosto-a-causa-del-coronavirus/",
+      "title": {
+        "raw": "WWE: Raw cancella importante tour di Agosto a causa del Coronavirus"
+      },
+      "author": 1,
+      "featured_media": 195693,
+      "categories": [
+        53
+      ]
+    }
+  ]
+}
