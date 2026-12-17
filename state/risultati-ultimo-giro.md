@@ -1,15 +1,14 @@
 # Risultati automatici – ultimo giro
 
-Ora: 17/12/2026 18:50-19:00 (ora italiana). Canale: Make (scenario 9888949), esecuzione riuscita.
+Ora: 18/12/2026 00:50-00:55 (ora italiana). Canale: nessuna pubblicazione in questo giro (Make non chiamato).
 
 ## Candidati (elenco Fightful con anti-cache, data in testa: Thursday, December 17 2026)
-- WWE Live Auckland 17.12 (Fightful 14:40 UTC): PUBBLICATO, ID 387725
-  https://zonawrestling.net/risultati-wwe-live-event-auckland-17-12-2026/ (autore 1, immagine 387726, categorie 2+53, nessuna retrodatazione)
-- WWE EVOLVE 16.12, AEW Dynamite 16.12, DUSK Pro x Pandemonium Pro 5.12, CMLL Martes 15.12, WWE NXT 15.12, MLW Fusion 10.12,
-  GCW Deck The Halls 12.12, WWE Live Brisbane 15.12, CMLL Lunes Clásico 14.12: già presenti sul sito.
-- WWE Worlds Collide: Doomsday 16.12 e WWE John Cena Classic 14.12: esclusi (speciali WWE del main roster).
+- NWA Powerrr 12.12 (Fightful 23:40 UTC del 17.12): RINVIATO al giro successivo, articolo Fightful pubblicato da soli 12 minuti
+  (condizione dei 90 minuti non soddisfatta). Show andato in onda il 12.12: al prossimo giro va retrodatato (circa 13.12).
+- WWE Live Auckland 17.12, WWE EVOLVE 16.12, AEW Dynamite 16.12, DUSK Pro x Pandemonium Pro 5.12, CMLL Martes 15.12, WWE NXT 15.12,
+  MLW Fusion 10.12, GCW Deck The Halls 12.12, WWE Live Brisbane 15.12, CMLL Lunes Clásico 14.12: già presenti sul sito o già trattati.
+- WWE Worlds Collide: Doomsday 16.12: escluso (speciale WWE del main roster).
+- ROH TV e TNA iMPACT del 17.12 non ancora su Fightful (in onda stanotte).
 
 ## Note
 - Clone locale di nuovo in detached HEAD ("push fallito" al primo comando): risolto con checkout -B main origin/main.
-- Nota per Giuseppe: per il tag team avversario degli MFT la fonte di Auckland scrive "Bakusai (Shinsuke Nakamura & Koyoki)" e "Talla Tonga";
-  l'articolo di Brisbane (387580) riporta "Bakusia", "Kyoki" e "Tonga Loa". Da verificare a mano quale grafia sia corretta.
