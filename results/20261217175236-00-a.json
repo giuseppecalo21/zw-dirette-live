@@ -1,0 +1,99 @@
+{
+  "file": "20261217175236-00-a.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-17T17:52:45+00:00",
+  "response": [
+    {
+      "id": 387688,
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite 16.12.2026"
+      }
+    },
+    {
+      "id": 387682,
+      "title": {
+        "raw": "RISULTATI: WWE EVOLVE 16.12.2026"
+      }
+    },
+    {
+      "id": 387642,
+      "title": {
+        "raw": "RISULTATI: CMLL Martes de Arena México 15.12.2026"
+      }
+    },
+    {
+      "id": 387591,
+      "title": {
+        "raw": "RISULTATI: WWE NXT 15.12.2026"
+      }
+    },
+    {
+      "id": 387580,
+      "title": {
+        "raw": "RISULTATI: WWE Live Event Brisbane 15.12.2026"
+      }
+    },
+    {
+      "id": 387560,
+      "title": {
+        "raw": "RISULTATI: CMLL Lunes Clásico 14.12.2026"
+      }
+    },
+    {
+      "id": 387492,
+      "title": {
+        "raw": "RISULTATI: WWE Raw 14.12.2026"
+      }
+    },
+    {
+      "id": 387452,
+      "title": {
+        "raw": "RISULTATI: CMLL Domingo Familiar 13.12.2026"
+      }
+    },
+    {
+      "id": 387583,
+      "title": {
+        "raw": "RISULTATI: GCW Deck The Halls With Light Tubes 2026"
+      }
+    },
+    {
+      "id": 387381,
+      "title": {
+        "raw": "RISULTATI: NJPW World Tag League 13.12.2026"
+      }
+    },
+    {
+      "id": 387488,
+      "title": {
+        "raw": "RISULTATI: SIW Iron Fist Parte 3"
+      }
+    },
+    {
+      "id": 387369,
+      "title": {
+        "raw": "RISULTATI: CMLL Sábado de Coliseo 12.12.2026"
+      }
+    },
+    {
+      "id": 387333,
+      "title": {
+        "raw": "RISULTATI: AEW Collision Winter Is Coming 12.12.2026"
+      }
+    },
+    {
+      "id": 387331,
+      "title": {
+        "raw": "RISULTATI: WWE NXT TLC 2026"
+      }
+    },
+    {
+      "id": 387403,
+      "title": {
+        "raw": "RISULTATI: EVE 158: A Night On The Naughty List 2026"
+      }
+    }
+  ]
+}
