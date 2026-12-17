@@ -7,23 +7,23 @@
 <script data-cfasync="false">window.ramp = window.ramp || {};window.ramp.que = window.ramp.que || [];</script>
 
 	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
-	<title>WWE EVOLVE Results (12/16) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
-	<meta name="description" content="WWE aired the latest episode of WWE EVOLVE on December 16 from the WWE Performance Center in Orlando, FL." />
-	<link rel="canonical" href="https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" />
+	<title>DUSK Pro x Pandemonium Pro See You in Vancouver Results And Stream (12/5) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
+	<meta name="description" content="DUSK Pro x Pandemonium Pro held its See You in Vancouver event on December 5" />
+	<link rel="canonical" href="https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" />
 	<meta property="og:locale" content="en_US" />
 	<meta property="og:type" content="article" />
-	<meta property="og:title" content="WWE EVOLVE Results (12/16) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="og:description" content="WWE aired the latest episode of WWE EVOLVE on December 16 from the WWE Performance Center in Orlando, FL." />
-	<meta property="og:url" content="https://www.fightful.com/wrestling/wwe-evolve-results-12-16?xv=20261217024150" />
+	<meta property="og:title" content="DUSK Pro x Pandemonium Pro See You in Vancouver Results And Stream (12/5) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
+	<meta property="og:description" content="DUSK Pro x Pandemonium Pro held its See You in Vancouver event on December 5" />
+	<meta property="og:url" content="https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5?xv=20261216233518" />
 	<meta property="og:site_name" content="Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="article:published_time" content="2026-12-17T02:41:50+00:00" />
-	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1.jpg?v=20261217024150" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1.jpg?v=20261217024150" />
-	<meta property="og:image:width" content="774" />
-	<meta property="og:image:height" content="434" />
+	<meta property="article:published_time" content="2026-12-16T23:35:18+00:00" />
+	<meta property="og:image" content="https://www.fightful.com/social-thumb/youtube/74f_teU-EYk.jpg" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16183522/maxresdefault-97.jpg" />
+	<meta property="og:image:width" content="1280" />
+	<meta property="og:image:height" content="720" />
 	<meta property="og:image:type" content="image/jpeg" />
 	<meta name="author" content="Jeremy Lambert" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1.jpg?v=20261217024150" />
+	<meta name="twitter:image" content="https://www.fightful.com/social-thumb/youtube/74f_teU-EYk.jpg" />
 	<meta name="twitter:creator" content="@Fightful" />
 	<meta name="twitter:site" content="@Fightful" />
 	<meta name="twitter:label1" content="Written by" />
@@ -35,31 +35,30 @@
 	    "@graph": [
 	        {
 	            "@type": "NewsArticle",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/#article",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/#article",
 	            "isPartOf": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/"
 	            },
 	            "author": {
 	                "name": "Jeremy Lambert",
 	                "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/3bccc860a190a35948665f9f5abe4a90"
 	            },
-	            "headline": "WWE EVOLVE Results (12\/16)",
-	            "datePublished": "2026-12-17T02:41:50+00:00",
+	            "headline": "DUSK Pro x Pandemonium Pro See You in Vancouver Results And Stream (12\/5)",
+	            "datePublished": "2026-12-16T23:35:18+00:00",
 	            "mainEntityOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/"
 	            },
-	            "wordCount": 132,
+	            "wordCount": 206,
 	            "publisher": {
 	                "@id": "https:\/\/www.fightful.com\/#organization"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2025\/03\/04212900\/wwe_evolve_1.jpg",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/16183522\/maxresdefault-97.jpg",
 	            "keywords": [
-	                "WWE EVOLVE",
-	                "WWE EVOLVE Results",
-	                "WWE Results"
+	                "DUSK Pro Results",
+	                "Pandemonium Pro Results"
 	            ],
 	            "articleSection": [
 	                "Wrestling"
@@ -68,30 +67,30 @@
 	        },
 	        {
 	            "@type": "WebPage",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/",
-	            "url": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/",
-	            "name": "WWE EVOLVE Results (12\/16) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/",
+	            "url": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/",
+	            "name": "DUSK Pro x Pandemonium Pro See You in Vancouver Results And Stream (12\/5) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
 	            "isPartOf": {
 	                "@id": "https:\/\/www.fightful.com\/#website"
 	            },
 	            "primaryImageOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/#primaryimage"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2025\/03\/04212900\/wwe_evolve_1.jpg",
-	            "datePublished": "2026-12-17T02:41:50+00:00",
-	            "description": "WWE aired the latest episode of WWE EVOLVE on December 16 from the WWE Performance Center in Orlando, FL.",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/16183522\/maxresdefault-97.jpg",
+	            "datePublished": "2026-12-16T23:35:18+00:00",
+	            "description": "DUSK Pro x Pandemonium Pro held its See You in Vancouver event on December 5",
 	            "breadcrumb": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/#breadcrumb"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/#breadcrumb"
 	            },
 	            "inLanguage": "en-US",
 	            "potentialAction": [
 	                {
 	                    "@type": "ReadAction",
 	                    "target": [
-	                        "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/"
+	                        "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/"
 	                    ]
 	                }
 	            ]
@@ -99,16 +98,15 @@
 	        {
 	            "@type": "ImageObject",
 	            "inLanguage": "en-US",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/#primaryimage",
-	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2025\/03\/04212900\/wwe_evolve_1.jpg",
-	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2025\/03\/04212900\/wwe_evolve_1.jpg",
-	            "width": 774,
-	            "height": 434,
-	            "caption": "wwe evolve succession III"
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/#primaryimage",
+	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/16183522\/maxresdefault-97.jpg",
+	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/16183522\/maxresdefault-97.jpg",
+	            "width": 1280,
+	            "height": 720
 	        },
 	        {
 	            "@type": "BreadcrumbList",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/wwe-evolve-results-12-16\/#breadcrumb",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5\/#breadcrumb",
 	            "itemListElement": [
 	                {
 	                    "@type": "ListItem",
@@ -119,7 +117,7 @@
 	                {
 	                    "@type": "ListItem",
 	                    "position": 2,
-	                    "name": "WWE EVOLVE Results (12\/16)"
+	                    "name": "DUSK Pro x Pandemonium Pro See You in Vancouver Results And Stream (12\/5)"
 	                }
 	            ]
 	        },
@@ -226,8 +224,8 @@
 				--tie-buttons-color: #0070bb;--tie-buttons-text: #ffffff;--tie-buttons-hover-color: #003e89;--tie-buttons-hover-text: #FFFFFF;
 			}
 		</style>
-	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fwwe-evolve-results-12-16%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fwwe-evolve-results-12-16%2F&#038;format=xml" />
+	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fdusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fdusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5%2F&#038;format=xml" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" /><style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
@@ -288,7 +286,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797486765&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797486854&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -333,9 +331,9 @@ gtag("set", "developer_id.dZTNiMT", true);
 gtag("config", "GT-MQP9FZ6");
 //# sourceURL=google_gtagjs-js-after
 </script>
-<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/344422" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fightful.com/xmlrpc.php?rsd" />
+<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/344386" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fightful.com/xmlrpc.php?rsd" />
 
-<link rel='shortlink' href='https://www.fightful.com/?p=344422' />
+<link rel='shortlink' href='https://www.fightful.com/?p=344386' />
     <style id="fightful-bluesky-share-icon">
         .share-links .share-btn-icon.tie-icon-bluesky {
             background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjUzMCIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogPHBhdGggZD0ibTEzNS43MiA0NC4wM2M2Ni40OTYgNDkuOTIxIDEzOC4wMiAxNTEuMTQgMTY0LjI4IDIwNS40NiAyNi4yNjItNTQuMzE2IDk3Ljc4Mi0xNTUuNTQgMTY0LjI4LTIwNS40NiA0Ny45OC0zNi4wMjEgMTI1LjcyLTYzLjg5MiAxMjUuNzIgMjQuNzk1IDAgMTcuNzEyLTEwLjE1NSAxNDguNzktMTYuMTExIDE3MC4wNy0yMC43MDMgNzMuOTg0LTk2LjE0NCA5Mi44NTQtMTYzLjI1IDgxLjQzMyAxMTcuMyAxOS45NjQgMTQ3LjE0IDg2LjA5MiA4Mi42OTcgMTUyLjIyLTEyMi4zOSAxMjUuNTktMTc1LjkxLTMxLjUxMS0xODkuNjMtNzEuNzY2LTIuNTE0LTcuMzc5Ny0zLjY5MDQtMTAuODMyLTMuNzA3Ny03Ljg5NjQtMC4wMTc0LTIuOTM1Ny0xLjE5MzcgMC41MTY2OS0zLjcwNzcgNy44OTY0LTEzLjcxNCA0MC4yNTUtNjcuMjMzIDE5Ny4zNi0xODkuNjMgNzEuNzY2LTY0LjQ0NC02Ni4xMjgtMzQuNjA1LTEzMi4yNiA4Mi42OTctMTUyLjIyLTY3LjEwOCAxMS40MjEtMTQyLjU1LTcuNDQ5MS0xNjMuMjUtODEuNDMzLTUuOTU2Mi0yMS4yODItMTYuMTExLTE1Mi4zNi0xNi4xMTEtMTcwLjA3IDAtODguNjg3IDc3Ljc0Mi02MC44MTYgMTI1LjcyLTI0Ljc5NXoiIGZpbGw9IiMxMTg1ZmUiLz4KPC9zdmc+Cg==');
@@ -349,7 +347,15 @@ gtag("config", "GT-MQP9FZ6");
             content: '';
         }
     </style>
-    <!--advanced-views:styles--><meta name="cdp-version" content="1.5.8" /><meta name="generator" content="Site Kit by Google 1.194.0" /><style>@font-face {
+    <style>
+        /* Hide all thumbnail/featured image elements when YouTube is present */
+        .single-featured-image,
+        .post-featured-image,
+        .entry-featured-image,
+        .acf-thumbnail {
+            display: none !important;
+        }
+        </style><!--advanced-views:styles--><meta name="cdp-version" content="1.5.8" /><meta name="generator" content="Site Kit by Google 1.194.0" /><style>@font-face {
             font-family: 'Libre Franklin Extra Bold';
             src: url('https://www.fightful.com/wp-content/plugins/patreon-connect/assets/fonts/librefranklin-extrabold-webfont.woff2') format('woff2'),
                  url('https://www.fightful.com/wp-content/plugins/patreon-connect/assets/fonts/librefranklin-extrabold-webfont.woff') format('woff');
@@ -365,7 +371,7 @@ gtag("config", "GT-MQP9FZ6");
 <meta name="msapplication-TileImage" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/05/27195652/favicon.png" />
 </head>
 
-<body id="tie-body" class="wp-singular post-template-default single single-post postid-344422 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
+<body id="tie-body" class="wp-singular post-template-default single single-post postid-344386 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
 
 <div id="pw-stickytop-mobile"></div>
 
@@ -493,7 +499,7 @@ gtag("config", "GT-MQP9FZ6");
 <li id="menu-item-216386" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-216386"><a title="Podcasts" href="/podcasts-shows/">Podcasts</a></li>
 <li id="menu-item-181594" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181594"><a title="Gaming" href="/gaming/">Gaming</a></li>
 <li id="menu-item-181537" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181537"><a title="SHOP" href="https://shop.fightful.com">SHOP</a></li>
-<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC93d2UtZXZvbHZlLXJlc3VsdHMtMTItMTZcLyJ9&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fwwe-evolve-results-12-16%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
+<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9kdXNrLXByby14LXBhbmRlbW9uaXVtLXByby1zZWUteW91LWluLXZhbmNvdXZlci1yZXN1bHRzLWFuZC1zdHJlYW0tMTItNVwvIn0%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fdusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
 </ul></div>					</div><!-- .main-menu /-->
 
 					<ul class="components"></ul><!-- Components -->
@@ -521,9 +527,9 @@ gtag("config", "GT-MQP9FZ6");
 
 		<span class="post-cat-wrap"><a class="post-cat tie-cat-3" href="https://www.fightful.com/./wrestling/">Wrestling</a></span>
 		<h1 class="post-title entry-title">
-			WWE EVOLVE Results (12/16)		</h1>
+			DUSK Pro x Pandemonium Pro See You in Vancouver Results And Stream (12/5)		</h1>
 
-		<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 16, 2026, 9:41 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
+		<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 16, 2026, 6:35 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
 
 	
 	
@@ -534,55 +540,59 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=WWE%20EVOLVE%20Results%20%2812%2F16%29&#038;url=https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29&#038;url=https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=WWE%20EVOLVE%20Results%20%2812%2F16%29%20https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29%20https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
 
-		<div  class="featured-area"><div class="featured-area-inner"><img width="774" height="434" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1.jpg" class="attachment- size- wp-post-image" alt="wwe evolve succession III" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1.jpg 774w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1-300x168.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1-768x431.jpg 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1-390x220.jpg 390w" sizes="(max-width: 774px) 100vw, 774px" /></div></div>		
+		<div  class="featured-area"><div class="featured-area-inner"><div class="post-video"><iframe width="560" height="315" src="https://www.youtube.com/embed/74f_teU-EYk" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div></div>		
 		
 		<div class="entry-content entry clearfix">
 
-									<p>WWE aired the latest episode of WWE EVOLVE on December 16 from the WWE Performance Center in Orlando, FL. The event aired on <a href="http://tubi.tv">Tubi</a>.</p>
+									<p>DUSK Pro x Pandemonium Pro held its See You in Vancouver event on December 5 from Performance Works in Vancouver, British Columbia, Canada. The event aired on <a href="https://www.youtube.com/watch?v=74f_teU-EYk">YouTube</a>.</p>
 <p>Full results are below.</p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
 	
 </div></div></div>
-<p>WWE EVOLVE Results (12/16)</p>
+<p>DUSK Pro x Pandemonium Pro See You in Vancouver Results (12/5)</p>
 <ul>
-<li>Cutler James vs Sam Holloway ends when the referee stops the bout due to an injury to James.</li>
-<li>Serena Thorn is the new name for Monica Monroe.</li>
-<li>Niko Vance tells Aaron Rourke and Laynie Luck that the roster is not pulling its weight.</li>
-<li>EVOLVE Women’s Championship Number One Contender’s Match: Kenzie vs Andi Summers ended in a no contest as Nikkita Lyons and Sloane Jacobs attacked them both</li>
-<li>EVOLVE Championship &#8211; Extreme Rules: Harlem Lewis (c) def. Harley Riggins to retain the title.</li>
+<li>Lucha Rules Match: Casey Ferreira, Parm Singh Mann &amp; Travis Williams def. Aiden Rex, CHEN &amp; Ho Ho Lun</li>
+<li>Knockout Or Submission Only Match: Dante Santos def. Rashad Tyson</li>
+<li>Chi Chi &amp; Naomi King def. Miko Alana &amp; Sweet Caroline</li>
+<li>Pandemonium.TV Championship Four Way Match: Steven Bradley def. Spencer Scott (c), Miles Deville and Zeb Saint One to win the title.</li>
+<li>Joey Tran def. Artemis Spencer via KO</li>
+<li>Dusk Pro Heavyweight Championship Match: Darian Bengston def. Dave Rishi (c) to win the title.</li>
+<li>GHC Women’s Championship Match: MIRAI (c) def. Nicole Matthews to retain the title.</li>
+<li>Dusk Pro Sun And Moon Tag Team Championship Match: The Moral Panic (Ren Yoshino &amp; Tommy Chan) (c) def. ReLoaded (Jacky Lee &amp; Shareef Morrow) to retain the titles.</li>
+<li>Pandemonium Pro Championship Match: Amira (c) def. VENY to retain the title.</li>
 </ul>
 <p>You can find results from around the wrestling world at <a href="https://www.fightful.com/wrestling/results">Fightful&#8217;s results section</a>.</p>
 
 			<div class="stream-item stream-item-below-post-content"><div class="stream-item-size" style=""><div class="article-ad">
 	
-</div></div></div><div class="post-bottom-meta post-bottom-tags post-tags-classic"><div class="post-bottom-meta-title"><span class="tie-icon-tags" aria-hidden="true"></span> Tags</div><span class="tagcloud"><a href="https://www.fightful.com/tag/wwe-evolve/" rel="tag">WWE EVOLVE</a> <a href="https://www.fightful.com/tag/wwe-evolve-results/" rel="tag">WWE EVOLVE Results</a> <a href="https://www.fightful.com/tag/wwe-results/" rel="tag">WWE Results</a></span></div>
+</div></div></div><div class="post-bottom-meta post-bottom-tags post-tags-classic"><div class="post-bottom-meta-title"><span class="tie-icon-tags" aria-hidden="true"></span> Tags</div><span class="tagcloud"><a href="https://www.fightful.com/tag/dusk-pro-results/" rel="tag">DUSK Pro Results</a> <a href="https://www.fightful.com/tag/pandemonium-pro-results/" rel="tag">Pandemonium Pro Results</a></span></div>
 		</div><!-- .entry-content /-->
 		<div class="cmb-audio">
 					</div>
 						<div id="post-extra-info">
 			<div class="theiaStickySidebar">
-				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 16, 2026, 9:41 pm</span></div><!-- .post-meta -->
+				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-318"><span class="meta-author"><a href="https://www.fightful.com/authors/jeremylambert/" class="author-name tie-icon" title="Jeremy Lambert">Jeremy Lambert</a></span></span></span>December 16, 2026, 6:35 pm</span></div><!-- .post-meta -->
 
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=WWE%20EVOLVE%20Results%20%2812%2F16%29&#038;url=https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29&#038;url=https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=WWE%20EVOLVE%20Results%20%2812%2F16%29%20https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29%20https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -600,13 +610,13 @@ gtag("config", "GT-MQP9FZ6");
 							<span> Share</span>
 						</div>
 						
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=WWE%20EVOLVE%20Results%20%2812%2F16%29&#038;url=https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29&#038;url=https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=WWE%20EVOLVE%20Results%20%2812%2F16%29%20https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29%20https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -619,33 +629,33 @@ gtag("config", "GT-MQP9FZ6");
 
 		<div class="prev-next-post-nav container-wrapper media-overlay">
 			<div class="tie-col-xs-6 prev-post">
-				<a href="https://www.fightful.com/wrestling/wwe-impact-njpw-roh-injury-report-expected-returns-more/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/02/17140514/Resources-390x220.png" class="post-thumb lazy" rel="prev">
+				<a href="https://www.fightful.com/wrestling/megan-bayne-set-for-2027-jersey-j-cup-raf-coming-to-times-square-more-fight-size/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16173359/HZoN02mWUAAWPvQ-e1797460449457-390x220.jpg" class="post-thumb lazy" rel="prev">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">WWE, AEW, TNA, NJPW Wrestler Injury Report List: Expected Returns, Inactives | Fightful</span>
+							<span class="screen-reader-text">Megan Bayne Set For 2027 Jersey J-Cup, RAF Coming To Times Square, More | Fight Size</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/wwe-impact-njpw-roh-injury-report-expected-returns-more/" rel="prev">
-					<h3 class="post-title">WWE, AEW, TNA, NJPW Wrestler Injury Report List: Expected Returns, Inactives | Fightful</h3>
+				<a href="https://www.fightful.com/wrestling/megan-bayne-set-for-2027-jersey-j-cup-raf-coming-to-times-square-more-fight-size/" rel="prev">
+					<h3 class="post-title">Megan Bayne Set For 2027 Jersey J-Cup, RAF Coming To Times Square, More | Fight Size</h3>
 				</a>
 			</div>
 
 			
 			<div class="tie-col-xs-6 next-post">
-				<a href="https://www.fightful.com/wrestling/monica-monroe-now-going-by-serena-thorn-in-wwe/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/27163256/images-23-390x220.jpg" class="post-thumb lazy" rel="next">
+				<a href="https://www.fightful.com/wrestling/mystery-wrestling-announces-second-show-in-los-angeles-during-aew-revolution-week/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/03210303/Screenshot-2026-12-03-at-8.56.36-PM-390x220.png" class="post-thumb lazy" rel="next">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">Monica Monroe Now Going By Serena Thorn In WWE</span>
+							<span class="screen-reader-text">Mystery Wrestling Announces Second Show In Los Angeles During AEW Revolution Week</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/monica-monroe-now-going-by-serena-thorn-in-wwe/" rel="next">
-					<h3 class="post-title">Monica Monroe Now Going By Serena Thorn In WWE</h3>
+				<a href="https://www.fightful.com/wrestling/mystery-wrestling-announces-second-show-in-los-angeles-during-aew-revolution-week/" rel="next">
+					<h3 class="post-title">Mystery Wrestling Announces Second Show In Los Angeles During AEW Revolution Week</h3>
 				</a>
 			</div>
 
@@ -664,7 +674,7 @@ gtag("config", "GT-MQP9FZ6");
 						<div class="related-item tie-standard">
 
 							
-			<a aria-label="TNT Championship Bout, AEW National Title Match, More Added To AEW Worlds End" href="https://www.fightful.com/wrestling/tnt-championship-bout-aew-national-title-match-more-added-to-aew-worlds-end/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16234813/HZtseqfXEAED3_v-390x220.jpg" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="AEW Worlds End" decoding="async" /></a>
+			<a aria-label="TNT Championship Bout, AEW National Title Match, More Added To AEW Worlds End" href="https://www.fightful.com/wrestling/tnt-championship-bout-aew-national-title-match-more-added-to-aew-worlds-end/" class="post-thumb"><img width="390" height="220" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16234813/HZtseqfXEAED3_v-390x220.jpg" class="attachment-jannah-image-large size-jannah-image-large wp-post-image" alt="AEW Worlds End" decoding="async" fetchpriority="high" /></a>
 							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/tnt-championship-bout-aew-national-title-match-more-added-to-aew-worlds-end/">TNT Championship Bout, AEW National Title Match, More Added To AEW Worlds End</a></h3>
 
 							<!-- Debug: post_date value = '', type = NULL --><div class="post-meta clearfix">December 16, 2026, 11:49 pm</span></div><!-- .post-meta -->
@@ -684,7 +694,7 @@ gtag("config", "GT-MQP9FZ6");
 						<div class="related-item tie-standard">
 
 							
-			<a aria-label="Orange Cassidy To Face Adam Page In Continental Classic Semifinals At AEW Worlds End" href="https://www.fightful.com/wrestling/orange-cassidy-to-face-adam-page-in-continental-classic-semifinals-at-aew-worlds-end/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-390x220.png" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="Adam Page Orange Cassidy AEW Worlds End" decoding="async" data-srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-390x220.png 390w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-300x169.png 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-1024x576.png 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-768x432.png 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-1536x864.png 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78.png 1920w" data-sizes="auto, (max-width: 390px) 100vw, 390px" /></a>
+			<a aria-label="Orange Cassidy To Face Adam Page In Continental Classic Semifinals At AEW Worlds End" href="https://www.fightful.com/wrestling/orange-cassidy-to-face-adam-page-in-continental-classic-semifinals-at-aew-worlds-end/" class="post-thumb"><img width="390" height="220" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20390%20220%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-390x220.png" class="attachment-jannah-image-large size-jannah-image-large wp-post-image lazy" alt="Adam Page Orange Cassidy AEW Worlds End" decoding="async" data-srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-390x220.png 390w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-300x169.png 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-1024x576.png 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-768x432.png 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78-1536x864.png 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16233911/image-78.png 1920w" data-sizes="(max-width: 390px) 100vw, 390px" /></a>
 							<h3 class="post-title"><a href="https://www.fightful.com/wrestling/orange-cassidy-to-face-adam-page-in-continental-classic-semifinals-at-aew-worlds-end/">Orange Cassidy To Face Adam Page In Continental Classic Semifinals At AEW Worlds End</a></h3>
 
 							<!-- Debug: post_date value = '', type = NULL --><div class="post-meta clearfix">December 16, 2026, 11:40 pm</span></div><!-- .post-meta -->
@@ -799,22 +809,22 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-mobile" class="share-buttons share-buttons-mobile">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=WWE%20EVOLVE%20Results%20%2812%2F16%29&#038;url=https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29&#038;url=https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://api.whatsapp.com/send?text=WWE%20EVOLVE%20Results%20%2812%2F16%29%20https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
+				<a href="https://api.whatsapp.com/send?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29%20https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-whatsapp"></span> <span class="screen-reader-text">WhatsApp</span>
 				</a>
-				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/wwe-evolve-results-12-16/&text=WWE%20EVOLVE%20Results%20%2812%2F16%29" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
+				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/&text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
 					<span class="share-btn-icon tie-icon-paper-plane"></span> <span class="screen-reader-text">Telegram</span>
 				</a>
-				<a href="viber://forward?text=WWE%20EVOLVE%20Results%20%2812%2F16%29%20https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
+				<a href="viber://forward?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29%20https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-phone"></span> <span class="screen-reader-text">Viber</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=WWE%20EVOLVE%20Results%20%2812%2F16%29%20https://www.fightful.com/wrestling/wwe-evolve-results-12-16/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=DUSK%20Pro%20x%20Pandemonium%20Pro%20See%20You%20in%20Vancouver%20Results%20And%20Stream%20%2812%2F5%29%20https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -912,7 +922,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/wwe-evolve-results-12-16/?zwts=20261217055245"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5/?zwts=20261217055414"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -921,7 +931,7 @@ gtag("config", "GT-MQP9FZ6");
             .ptrn-button{display:block !important;;margin-top:20px !important;margin-bottom:20px !important;}
             .ptrn-button img {width: 272px; height:42px;}
             .patreon-msg {-webkit-border-radius: 6px;-moz-border-radius: 6px;-ms-border-radius: 6px;-o-border-radius: 6px;border-radius: 6px;padding:8px;margin-bottom:20px!important;display:block;border:1px solid #E6461A;background-color:#484848;color:#ffffff;}
-        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fwwe-evolve-results-12-16" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
+        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fdusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
 			
 			<button type="submit" class="button fullwidth login-submit">Log In</button>
 
@@ -936,7 +946,7 @@ gtag("config", "GT-MQP9FZ6");
 		</div><!-- .tie-popup-container /-->
 	</div><!-- .tie-popup /-->
 	<script id="patreon-wordpress-js-js" src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/js/app.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
-<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612170552"></script>
+<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612170554"></script>
 <script id="tie-scripts-js-extra">
 var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.php","is_side_aside_light":"","is_taqyeem_active":"","is_sticky_video":"1","mobile_menu_top":"","mobile_menu_active":"area_1","mobile_menu_parent":"","lightbox_all":"true","lightbox_gallery":"true","lightbox_skin":"dark","lightbox_thumb":"horizontal","lightbox_arrows":"true","is_singular":"1","autoload_posts":"","reading_indicator":"true","lazyload":"","select_share":"true","select_share_twitter":"true","select_share_facebook":"true","select_share_linkedin":"","select_share_email":"","facebook_app_id":"5303202981","twitter_username":"","responsive_tables":"true","ad_blocker_detector":"","sticky_behavior":"default","sticky_desktop":"true","sticky_mobile":"true","sticky_mobile_behavior":"default","ajax_loader":"\u003Cdiv class=\"loader-overlay\"\u003E\n\t\t\t\t\u003Cdiv class=\"spinner\"\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce1\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce2\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce3\"\u003E \u003C/div\u003E\n\t\t\t\t\u003C/div\u003E\n\t\t\t\u003C/div\u003E","type_to_search":"","lang_no_results":"Nothing Found","sticky_share_mobile":"true","sticky_share_post":"","sticky_share_post_menu":""};
 //# sourceURL=tie-scripts-js-extra
@@ -950,7 +960,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="fightful-views-js-after">
 (function(){
-  var pid = 344422; if(!pid) return;
+  var pid = 344386; if(!pid) return;
   var key = 'pv_'+pid;
 
   function hasMark(){
@@ -1006,5 +1016,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-17 00:52:46 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-17 00:54:14 by W3 Total Cache
 -->
