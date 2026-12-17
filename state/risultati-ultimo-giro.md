@@ -8,7 +8,9 @@ Ora: 17/12/2026 06:50-07:05 (ora italiana). Canale: Make (scenario 9888949), ese
 - DUSK Pro x Pandemonium Pro See You in Vancouver 5.12 (Fightful 16/12 23:35 UTC): PUBBLICATO retrodatato al 06/12 21:00, ID 387685,
   https://zonawrestling.net/risultati-dusk-pro-pandemonium-pro-see-you-in-vancouver-2026/ (immagine 387686, cat. 2+52, autore 1, nessun tag:
   ricerca tag impossibile). Esecuzione Make bd349a4ab52d43a1894c6f18c2fae18e.
-- AEW Dynamite 16.12 (Fightful pubblicato 17/12 00:46 UTC, modificato 04:56 UTC): RINVIATO, ultima modifica a meno di 90 minuti. Da fare al prossimo giro.
+- AEW Dynamite 16.12 (Fightful pubblicato 17/12 00:46 UTC, modificato 04:56 UTC): rinviato nel giro automatico, poi PUBBLICATO alle 07:52 su richiesta
+  di Giuseppe, ID 387688, https://zonawrestling.net/risultati-aew-dynamite-16-12-2026/ (cat. 2+10805, 8 tag, autore 1, immagine Fightful).
+  Esecuzione Make abf27def632a4aaa9deffccf62562f95.
 - WWE Worlds Collide: Doomsday 16.12 (Cody Rhodes, Kevin Owens): ESCLUSO, speciale WWE con il main roster (nel dubbio si salta).
 - WWE John Cena Classic 14.12: ESCLUSO, speciale WWE del main roster.
 - CMLL Martes 15.12, WWE NXT 15.12, MLW Fusion 10.12, GCW Deck The Halls 12.12, WWE Live Brisbane 15.12, CMLL Lunes Clásico 14.12,
