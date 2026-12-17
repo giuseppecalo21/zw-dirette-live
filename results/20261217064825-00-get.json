@@ -1,0 +1,59 @@
+{
+  "file": "20261217064825-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-17T06:48:35+00:00",
+  "response": {
+    "id": 318,
+    "name": "Redazione di Zona Wrestling",
+    "url": "",
+    "description": "",
+    "link": "https://zonawrestling.net/author/redazione-di-zona-wrestling/",
+    "slug": "redazione-di-zona-wrestling",
+    "avatar_urls": {
+      "24": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-24x24.jpg",
+      "48": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-48x48.jpg",
+      "96": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-96x96.jpg"
+    },
+    "meta": [],
+    "simple_local_avatar": {
+      "media_id": 164726,
+      "full": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling.jpg",
+      "blog_id": 1,
+      "192": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-192x192.jpg",
+      "96": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-96x96.jpg",
+      "240": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-240x240.jpg",
+      "480": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-480x480.jpg",
+      "24": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-24x24.jpg",
+      "48": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-48x48.jpg",
+      "128": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-128x128.jpg",
+      "64": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-64x64.jpg",
+      "52": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-52x52.jpg",
+      "26": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-26x26.jpg",
+      "36": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-36x36.jpg",
+      "18": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-18x18.jpg",
+      "32": "https://zonawrestling.net/wp-content/uploads/2018/12/09/logo-zona-wrestling-32x32.jpg"
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/users/318",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zonawrestling.net/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  }
+}
