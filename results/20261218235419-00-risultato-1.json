@@ -1,0 +1,20 @@
+{
+  "file": "20261218235419-00-risultato-1.json",
+  "action": "create_post_image",
+  "http_status": 0,
+  "ok": false,
+  "processed_at": "2026-12-18T23:55:08+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 387812,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/12/19/risultati-f1rst-wrestling-super-secret-show-2026.webp"
+    },
+    "post": {
+      "error": "creazione articolo HTTP 0",
+      "response": {
+        "error": "The read operation timed out"
+      }
+    }
+  }
+}
