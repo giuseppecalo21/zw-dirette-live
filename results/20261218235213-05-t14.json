@@ -1,0 +1,44 @@
+{
+  "file": "20261218235213-05-t14.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-18T23:52:40+00:00",
+  "response": [
+    {
+      "date": "2026-12-18T19:14:38",
+      "link": "https://zonawrestling.net/aew-jon-moxley-match-a-sorpresa-contro-marina-shafir-in-uno-show-indipendente/",
+      "title": {
+        "rendered": "AEW: Jon Moxley, match a sorpresa contro Marina Shafir in uno show indipendente"
+      }
+    },
+    {
+      "date": "2026-12-17T07:52:44",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-16-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Dynamite 16.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-14T01:34:25",
+      "link": "https://zonawrestling.net/collision-12-12-2026-winter-is-coming/",
+      "title": {
+        "rendered": "Collision 12.12.2026 Winter is Coming"
+      }
+    },
+    {
+      "date": "2026-12-10T11:22:57",
+      "link": "https://zonawrestling.net/aew-the-cut-e-mercedes-mone-conquistano-la-vittoria-sui-death-riders-in-una-battaglia-senza-esclusione-di-colpi/",
+      "title": {
+        "rendered": "AEW: The Cut e Mercedes Moné conquistano la vittoria sui Death Riders in una battaglia senza esclusione di colpi"
+      }
+    },
+    {
+      "date": "2026-12-10T06:58:04",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-winter-is-coming-09-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Dynamite Winter Is Coming 09.12.2026"
+      }
+    }
+  ]
+}

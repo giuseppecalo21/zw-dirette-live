@@ -1,0 +1,14 @@
+{
+  "file": "20261218235213-13-t9.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-18T23:52:46+00:00",
+  "response": [
+    {
+      "id": 10826,
+      "count": 17,
+      "name": "Stokely Hathaway"
+    }
+  ]
+}

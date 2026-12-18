@@ -1,0 +1,44 @@
+{
+  "file": "20261218235213-03-t12.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-18T23:52:35+00:00",
+  "response": [
+    {
+      "date": "2026-12-14T01:34:25",
+      "link": "https://zonawrestling.net/collision-12-12-2026-winter-is-coming/",
+      "title": {
+        "rendered": "Collision 12.12.2026 Winter is Coming"
+      }
+    },
+    {
+      "date": "2026-12-13T06:58:45",
+      "link": "https://zonawrestling.net/risultati-aew-collision-winter-is-coming-12-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Collision Winter Is Coming 12.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-27T07:57:10",
+      "link": "https://zonawrestling.net/dynamite-25-11-2026-il-diavolo-sale-sulla-scala/",
+      "title": {
+        "rendered": "Dynamite 25.11.2026 Il diavolo sale sulla scala"
+      }
+    },
+    {
+      "date": "2026-11-19T23:56:00",
+      "link": "https://zonawrestling.net/dynamite-18-11-2026-sorprese-continentali/",
+      "title": {
+        "rendered": "Dynamite 18.11.2026 Sorprese Continentali"
+      }
+    },
+    {
+      "date": "2026-11-19T11:01:15",
+      "link": "https://zonawrestling.net/aew-i-kasper-brothers-pronti-per-un-grande-match-a-otto-uomini-a-winter-is-coming/",
+      "title": {
+        "rendered": "AEW: I Kasper Brothers pronti per un grande match a otto uomini a Winter Is Coming"
+      }
+    }
+  ]
+}
