@@ -1,0 +1,44 @@
+{
+  "file": "20261218055445-03-s1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-18T05:55:02+00:00",
+  "response": [
+    {
+      "date": "2026-12-17T13:45:21",
+      "link": "https://zonawrestling.net/tna-vincent-dutch-ed-elayna-black-rinnovano-con-la-compagnia/",
+      "title": {
+        "rendered": "TNA: Vincent, Dutch ed Elayna Black rinnovano con la compagnia"
+      }
+    },
+    {
+      "date": "2026-12-11T14:01:33",
+      "link": "https://zonawrestling.net/risultati-tna-impact-10-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 10.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-09T12:03:43",
+      "link": "https://zonawrestling.net/paul-london-boccia-il-wrestling-attuale-nel-mirino-la-wwe-e-la-divisione-femminile-sono-tutte-cloni-di-onlyfans/",
+      "title": {
+        "rendered": "Paul London boccia il wrestling attuale, nel mirino la WWE e la divisione femminile: &#8220;Sono tutte cloni di OnlyFans&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-04T12:57:49",
+      "link": "https://zonawrestling.net/risultati-tna-impact-03-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 03.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-04T10:21:19",
+      "link": "https://zonawrestling.net/tna-heather-volta-le-spalle-a-m-by-elegance-lelegance-brand-e-finito/",
+      "title": {
+        "rendered": "TNA: Heather volta le spalle a M by Elegance, l&#8217;Elegance Brand è finito"
+      }
+    }
+  ]
+}

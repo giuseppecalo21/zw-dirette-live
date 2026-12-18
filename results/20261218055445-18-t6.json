@@ -1,0 +1,19 @@
+{
+  "file": "20261218055445-18-t6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-18T05:55:23+00:00",
+  "response": [
+    {
+      "id": 16510,
+      "count": 2,
+      "name": "Hindi Hartwell"
+    },
+    {
+      "id": 11496,
+      "count": 77,
+      "name": "Indi Hartwell"
+    }
+  ]
+}

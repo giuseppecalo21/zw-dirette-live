@@ -1,0 +1,44 @@
+{
+  "file": "20261218055445-06-s4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-18T05:55:11+00:00",
+  "response": [
+    {
+      "date": "2026-12-16T10:32:24",
+      "link": "https://zonawrestling.net/tna-shaul-guerrero-torna-nel-wrestling-annunciato-il-suo-ruolo-a-el-paso/",
+      "title": {
+        "rendered": "TNA: Shaul Guerrero torna nel wrestling, annunciato il suo ruolo a El Paso"
+      }
+    },
+    {
+      "date": "2026-12-04T12:57:49",
+      "link": "https://zonawrestling.net/risultati-tna-impact-03-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 03.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-23T21:04:22",
+      "link": "https://zonawrestling.net/tna-interesse-di-altre-compagnie-per-xia-brookside/",
+      "title": {
+        "rendered": "TNA: Interesse di altre compagnie per Xia Brookside"
+      }
+    },
+    {
+      "date": "2026-11-20T15:34:18",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026-2/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    },
+    {
+      "date": "2026-11-20T15:33:33",
+      "link": "https://zonawrestling.net/risultati-tna-impact-19-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 19.11.2026"
+      }
+    }
+  ]
+}
