@@ -1,0 +1,12 @@
+{
+  "file": "20261219022636-00-b10.json",
+  "action": "add_update",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-19T02:26:51+00:00",
+  "response": {
+    "created": true,
+    "id": 443,
+    "url": "https://zonawrestling.net/diretta-live-wwe-smackdown-del-18-12-2026/#update-443"
+  }
+}
