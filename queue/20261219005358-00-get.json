@@ -1,1 +1,0 @@
-{"action": "get", "path": "wp/v2/posts?search=SmackDown%2018.12.2026&status=publish,draft,future&_fields=id,title,status,link,date"}
