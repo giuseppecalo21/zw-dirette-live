@@ -1,0 +1,14 @@
+{
+  "file": "20261219033210-00-set-status.json",
+  "action": "set_status",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-19T03:32:23+00:00",
+  "response": {
+    "post_id": 387814,
+    "enabled": "1",
+    "status": "ended",
+    "end_hours": 3,
+    "source_url": ""
+  }
+}
