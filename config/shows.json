@@ -117,6 +117,24 @@
         "tipo": "wrestleview"
       },
       "_nota": "Diretta dentro l'articolo risultati 387241 (programmato da Claude per le 12:00 del 12.12, con 387242 'Commenta Wrestlepalooza 2026 Live!'): non creare articoli. Oltre alla diretta va aggiornata la lista dei risultati nell'articolo."
+    },
+    "worldsend": {
+      "nome": "AEW Worlds End 2026",
+      "titolo_articolo": "DIRETTA LIVE: AEW Worlds End 2026",
+      "federazione": "AEW",
+      "categoria_fed": 10805,
+      "logo_media_id": 381797,
+      "giorno_us": "sabato 19.12.2026 (PPV)",
+      "inizio_italia": "01:00",
+      "durata_ore": 5,
+      "evento_speciale": true,
+      "parole": [
+        "worlds end"
+      ],
+      "fonte": {
+        "tipo": "wrestleview"
+      },
+      "_nota": "Main show alle 02:00 italiane (o 01:00 secondo alcune fonti); pre-show Zero Hour prima."
     }
   }
 }
