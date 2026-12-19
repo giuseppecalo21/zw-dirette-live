@@ -1,0 +1,29 @@
+{
+  "file": "20261219055343-05-f.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-19T05:54:02+00:00",
+  "response": [
+    {
+      "id": 5757,
+      "count": 251,
+      "name": "WWE Smackdown"
+    },
+    {
+      "id": 1750,
+      "count": 1,
+      "name": "WWE Smackdown Fallout"
+    },
+    {
+      "id": 12014,
+      "count": 3,
+      "name": "WWE SmackDown Tag Team Championship"
+    },
+    {
+      "id": 13179,
+      "count": 5,
+      "name": "WWE Smackdown Women’s Title"
+    }
+  ]
+}

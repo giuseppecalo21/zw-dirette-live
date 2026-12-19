@@ -1,0 +1,29 @@
+{
+  "file": "20261219055343-04-e.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-19T05:54:01+00:00",
+  "response": [
+    {
+      "id": 16038,
+      "count": 1,
+      "name": "+CODY RHODES"
+    },
+    {
+      "id": 297,
+      "count": 1836,
+      "name": "Cody Rhodes"
+    },
+    {
+      "id": 14354,
+      "count": 2,
+      "name": "cody rhodes vs seth rollins"
+    },
+    {
+      "id": 5745,
+      "count": 1,
+      "name": "WWE Twitter Stardust Cody Rhodes"
+    }
+  ]
+}
