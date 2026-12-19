@@ -1,0 +1,51 @@
+{
+  "file": "20261219055225-11-l.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-19T05:52:54+00:00",
+  "response": [
+    {
+      "date": "2026-12-18T12:28:46",
+      "link": "https://zonawrestling.net/la-aew-domina-gli-sports-illustrated-awards/",
+      "title": {
+        "rendered": "La AEW domina gli Sports Illustrated Awards"
+      }
+    },
+    {
+      "date": "2026-12-16T15:39:21",
+      "link": "https://zonawrestling.net/cody-rhodes-voglio-il-quarto-regno-devo-essere-io-il-campione/",
+      "title": {
+        "rendered": "Cody Rhodes: &#8220;Voglio il quarto regno, devo essere io il campione&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-15T08:00:00",
+      "link": "https://zonawrestling.net/wwe-wrestlepalooza-2026-review/",
+      "title": {
+        "rendered": "WWE: Wrestlepalooza 2026 &#8211; Review"
+      }
+    },
+    {
+      "date": "2026-12-14T09:36:47",
+      "link": "https://zonawrestling.net/shiloh-hill-affrontare-kevin-owens-john-cena-classic-passaggio-testimone/",
+      "title": {
+        "rendered": "Shiloh Hill: &#8220;Affrontare Kevin Owens al John Cena Classic è come un passaggio di testimone&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-12T17:43:58",
+      "link": "https://zonawrestling.net/sami-zayn-commenta-il-suo-match-contro-kevin-owens-e-risponde-alle-aspre-critiche-intorno-alla-sua-vittoria/",
+      "title": {
+        "rendered": "WWE: Sami Zayn commenta il suo match contro Kevin Owens e risponde alle aspre critiche intorno alla sua vittoria"
+      }
+    },
+    {
+      "date": "2026-12-12T15:23:00",
+      "link": "https://zonawrestling.net/smackdown-11-12-2026-il-volto-dietro-la-maschera/",
+      "title": {
+        "rendered": "SmackDown 11.12.2026 Il volto dietro la maschera"
+      }
+    }
+  ]
+}
