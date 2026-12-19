@@ -1,0 +1,10 @@
+{
+  "file": "20261219012813-00-fetch-feed.json",
+  "action": "fetch",
+  "http_status": 0,
+  "ok": false,
+  "processed_at": "2026-12-19T01:29:05+00:00",
+  "response": {
+    "error": "<urlopen error timed out>"
+  }
+}
