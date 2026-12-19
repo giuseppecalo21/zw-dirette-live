@@ -1,0 +1,44 @@
+{
+  "file": "20261219115219-05-t6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-19T11:52:41+00:00",
+  "response": [
+    {
+      "date": "2026-12-14T01:34:25",
+      "link": "https://zonawrestling.net/collision-12-12-2026-winter-is-coming/",
+      "title": {
+        "rendered": "Collision 12.12.2026 Winter is Coming"
+      }
+    },
+    {
+      "date": "2026-12-10T01:40:45",
+      "link": "https://zonawrestling.net/dynamite-09-12-2026-linverno-arriva-a-monterrey/",
+      "title": {
+        "rendered": "Dynamite 09.12.2026 L&#8217;inverno arriva a Monterrey"
+      }
+    },
+    {
+      "date": "2026-11-24T08:00:00",
+      "link": "https://zonawrestling.net/pimpinela-escarlata-il-simbolo-di-una-categoria/",
+      "title": {
+        "rendered": "Pimpinela Escarlata, il simbolo di una categoria"
+      }
+    },
+    {
+      "date": "2026-11-19T23:56:00",
+      "link": "https://zonawrestling.net/dynamite-18-11-2026-sorprese-continentali/",
+      "title": {
+        "rendered": "Dynamite 18.11.2026 Sorprese Continentali"
+      }
+    },
+    {
+      "date": "2026-11-06T15:44:51",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-7-8-novembre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Crown Jewel, Collision sulla Jericho Cruise, Saturday Night SuperFight e tanto altro"
+      }
+    }
+  ]
+}
