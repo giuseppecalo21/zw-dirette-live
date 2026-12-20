@@ -1,0 +1,37 @@
+{
+  "file": "20261219235924-03-q4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-19T23:59:47+00:00",
+  "response": [
+    {
+      "date": "2026-12-13T18:54:06",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-13-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 13.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-10T18:55:17",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-10-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 10.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-09T18:56:44",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-09-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 09.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-06T18:54:35",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-06-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 06.12.2026"
+      }
+    }
+  ]
+}
