@@ -1,0 +1,39 @@
+{
+  "file": "20261220175814-00-v.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T17:58:41+00:00",
+  "response": [
+    {
+      "id": 387948,
+      "date": "2026-12-20T18:57:25",
+      "status": "draft",
+      "link": "https://zonawrestling.net/?p=387948",
+      "title": {
+        "raw": "RISULTATI: NOAH Lethal Odyssey 20.12.2026"
+      },
+      "author": 1,
+      "featured_media": 387949,
+      "categories": [
+        15876,
+        2
+      ]
+    },
+    {
+      "id": 387945,
+      "date": "2026-12-20T18:56:55",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-njpw-road-to-tokyo-dome-20-12-2026/",
+      "title": {
+        "raw": "RISULTATI: NJPW Road to Tokyo Dome 20.12.2026"
+      },
+      "author": 1,
+      "featured_media": 387946,
+      "categories": [
+        10273,
+        2
+      ]
+    }
+  ]
+}
