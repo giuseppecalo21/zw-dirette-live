@@ -1,17 +1,19 @@
 # Risultati automatici – ultimo giro
 
-Ora: 20/12/2026 00:50-01:05 (ora italiana). Canale: GitHub (create_post_image).
+Ora: 20/12/2026 06:50-07:05 (ora italiana). Canale: GitHub (nessuna pubblicazione in questo giro).
 
-## Candidati (elenco Fightful con anti-cache, data in testa: Saturday, December 19 2026)
-- NJPW Road to Tokyo Dome 19.12.2026 (Fightful 19.12 19:16 UTC): PUBBLICATO, ID 387888
-  https://zonawrestling.net/risultati-njpw-road-to-tokyo-dome-19-12-2026/ (immagine ok, autore 1, categorie 2 + 10273)
-- Wrestling Open (Beyond Wrestling) 17.12.2026 (Fightful 19.12 20:37 UTC): PUBBLICATO, ID 387890, retrodatato al 18.12 21:00
-  https://zonawrestling.net/risultati-wrestling-open-beyond-wrestling-17-12-2026/ (immagine ok, autore 1, categorie 2 + 52)
-- AEW Worlds End 19.12.2026: IN CORSO (diretta live attiva), si riprova al giro delle 6:40.
-- CMLL Viernes 18.12, WWE SmackDown 18.12, F1RST 17.12, ROH TV 17.12, TNA iMPACT 17.12, NWA Powerrr 12.12, WWE Live Auckland 17.12,
-  WWE EVOLVE 16.12, AEW Dynamite 16.12: già presenti sul sito.
-- DUSK Pro x Pandemonium Pro 5.12: già trattato nei giri precedenti.
+## Candidati (elenco Fightful con anti-cache)
+- AEW Worlds End 19.12.2026 (Fightful pubblicato 19.12 17:30 UTC, modificato 20.12 04:57 UTC): NON PUBBLICATO.
+  Il main event (MJF vs. Kyle Fletcher, Ladder Match per l'AEW World Championship) è ancora senza esito e il testo
+  contiene ancora "Refresh the site for the latest updates as the show happens"; ultima modifica meno di 90 minuti fa.
+  Si riprova al giro delle 12:40.
+- AAA Guerra de Titanes Week One 19.12.2026 (Fightful 20.12 04:54 UTC): NON ANCORA. Risultati completi, ma l'articolo
+  ha poco più di un'ora (servono 90 minuti) e l'orario d'inizio non è indicato (servono 4 ore dalla pubblicazione,
+  cioè dopo le 09:54 italiane). Si riprova al giro delle 12:40.
+- NJPW Road to Tokyo Dome 19.12, Wrestling Open 17.12, CMLL Viernes 18.12, WWE SmackDown 18.12, F1RST 17.12,
+  ROH TV 17.12, TNA iMPACT 17.12, WWE Live Auckland 17.12, WWE EVOLVE 16.12, AEW Dynamite 16.12: già presenti sul sito.
+- NWA Powerrr 12.12: fuori dalle 48 ore (già trattato).
 - WWE Worlds Collide: Doomsday 16.12: escluso (speciale WWE del main roster).
 
-Nota tecnica: clone di nuovo in HEAD staccato (push falliti); ripristinato main. Un run di Actions (23:53 UTC) è fallito
-nel salvataggio degli esiti per un conflitto con i commit della diretta di Worlds End: la lettura è stata rilanciata.
+Nota tecnica: il clone era di nuovo in HEAD staccato ("push fallito" di zw.py); ripristinato main. Un run di Actions
+(05:51 UTC) è fallito, la lettura è stata rilanciata con esito regolare.
