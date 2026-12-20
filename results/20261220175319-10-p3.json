@@ -1,0 +1,30 @@
+{
+  "file": "20261220175319-10-p3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T17:53:53+00:00",
+  "response": [
+    {
+      "date": "2026-12-19T16:02:00",
+      "link": "https://zonawrestling.net/risultati-njpw-road-to-tokyo-dome-19-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW Road to Tokyo Dome 19.12.2026"
+      }
+    },
+    {
+      "date": "2024-09-23T09:40:00",
+      "link": "https://zonawrestling.net/risultati-ajpw-royal-road-tournament-2024-22-09-2024-finale-torneo/",
+      "title": {
+        "rendered": "RISULTATI: AJPW &#8220;Royal Road Tournament 2024&#8221; 22.09.2024 (Finale Torneo)"
+      }
+    },
+    {
+      "date": "2024-09-16T07:50:00",
+      "link": "https://zonawrestling.net/risultati-ajpw-royal-road-tournament-2024-14-15-09-2024/",
+      "title": {
+        "rendered": "RISULTATI: AJPW &#8220;Royal Road Tournament 2024&#8221; 14-15.09.2024"
+      }
+    }
+  ]
+}

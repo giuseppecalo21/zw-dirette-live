@@ -1,0 +1,19 @@
+{
+  "file": "20261220175319-03-t3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T17:53:38+00:00",
+  "response": [
+    {
+      "id": 4068,
+      "count": 2,
+      "name": "NOAH TMDK"
+    },
+    {
+      "id": 1716,
+      "count": 50,
+      "name": "TMDK"
+    }
+  ]
+}
