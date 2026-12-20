@@ -1,0 +1,10 @@
+{
+  "file": "20261220025706-00-b9.json",
+  "action": "add_update",
+  "http_status": 0,
+  "ok": false,
+  "processed_at": "2026-12-20T02:58:02+00:00",
+  "response": {
+    "error": "The read operation timed out"
+  }
+}
