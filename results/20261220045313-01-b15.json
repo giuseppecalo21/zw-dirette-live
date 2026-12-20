@@ -1,0 +1,12 @@
+{
+  "file": "20261220045313-01-b15.json",
+  "action": "add_update",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-20T04:53:37+00:00",
+  "response": {
+    "created": true,
+    "id": 462,
+    "url": "https://zonawrestling.net/diretta-live-aew-worlds-end-2026/#update-462"
+  }
+}
