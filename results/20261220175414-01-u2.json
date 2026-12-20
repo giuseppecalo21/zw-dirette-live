@@ -1,0 +1,14 @@
+{
+  "file": "20261220175414-01-u2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T17:54:29+00:00",
+  "response": [
+    {
+      "id": 2746,
+      "count": 106,
+      "name": "TETSUYA NAITO"
+    }
+  ]
+}
