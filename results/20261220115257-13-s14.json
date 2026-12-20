@@ -1,0 +1,19 @@
+{
+  "file": "20261220115257-13-s14.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T11:53:41+00:00",
+  "response": [
+    {
+      "id": 4979,
+      "count": 87,
+      "name": "THE YOUNG BUCKS"
+    },
+    {
+      "id": 381,
+      "count": 432,
+      "name": "YOUNG BUCKS"
+    }
+  ]
+}

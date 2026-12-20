@@ -1,0 +1,19 @@
+{
+  "file": "20261220115257-14-s15.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T11:53:42+00:00",
+  "response": [
+    {
+      "id": 19033,
+      "count": 0,
+      "name": "Brawling Birds"
+    },
+    {
+      "id": 18267,
+      "count": 2,
+      "name": "The Brawling Birds"
+    }
+  ]
+}

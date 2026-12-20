@@ -1,0 +1,19 @@
+{
+  "file": "20261220115257-16-s17.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T11:53:44+00:00",
+  "response": [
+    {
+      "id": 14639,
+      "count": 41,
+      "name": "Lucha Libre AAA"
+    },
+    {
+      "id": 13354,
+      "count": 2,
+      "name": "Lucha Libre AAA Worldwide"
+    }
+  ]
+}

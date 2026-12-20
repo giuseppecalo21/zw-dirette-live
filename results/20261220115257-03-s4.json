@@ -1,0 +1,44 @@
+{
+  "file": "20261220115257-03-s4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T11:53:23+00:00",
+  "response": [
+    {
+      "date": "2026-12-19T08:00:00",
+      "link": "https://zonawrestling.net/aew-worlds-end-2026-preview/",
+      "title": {
+        "rendered": "AEW Worlds End 2026 &#8211; Preview"
+      }
+    },
+    {
+      "date": "2026-12-17T07:52:44",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-16-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Dynamite 16.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-14T01:34:25",
+      "link": "https://zonawrestling.net/collision-12-12-2026-winter-is-coming/",
+      "title": {
+        "rendered": "Collision 12.12.2026 Winter is Coming"
+      }
+    },
+    {
+      "date": "2026-12-13T06:58:45",
+      "link": "https://zonawrestling.net/risultati-aew-collision-winter-is-coming-12-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Collision Winter Is Coming 12.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-10T06:58:04",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-winter-is-coming-09-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Dynamite Winter Is Coming 09.12.2026"
+      }
+    }
+  ]
+}

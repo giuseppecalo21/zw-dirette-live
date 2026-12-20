@@ -1,0 +1,44 @@
+{
+  "file": "20261220115257-01-s2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T11:53:17+00:00",
+  "response": [
+    {
+      "date": "2026-12-20T10:42:16",
+      "link": "https://zonawrestling.net/aew-tony-khan-aggiorna-sulle-condizioni-di-swerve-strickland-e-kyle-fletcher/",
+      "title": {
+        "rendered": "AEW: Tony Khan aggiorna sulle condizioni di Swerve Strickland e Kyle Fletcher"
+      }
+    },
+    {
+      "date": "2026-12-20T08:27:23",
+      "link": "https://zonawrestling.net/aew-mjf-batte-kyle-fletcher-nel-ladder-match-ed-e-campione-del-mondo-per-la-quarta-volta/",
+      "title": {
+        "rendered": "AEW: MJF batte Kyle Fletcher nel Ladder Match ed è campione del mondo per la quarta volta"
+      }
+    },
+    {
+      "date": "2026-12-20T00:08:06",
+      "link": "https://zonawrestling.net/mjf-mi-disgusta-che-la-gente-se-la-prenda-con-oba-femi/",
+      "title": {
+        "rendered": "MJF: &#8220;Mi disgusta che la gente se la prenda con Oba Femi&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-19T17:00:00",
+      "link": "https://zonawrestling.net/game-of-thrones-vecchio-e-nuovo-re-della-aew/",
+      "title": {
+        "rendered": "Game of Thrones: Vecchio e nuovo Re della AEW"
+      }
+    },
+    {
+      "date": "2026-12-19T08:00:00",
+      "link": "https://zonawrestling.net/aew-worlds-end-2026-preview/",
+      "title": {
+        "rendered": "AEW Worlds End 2026 &#8211; Preview"
+      }
+    }
+  ]
+}

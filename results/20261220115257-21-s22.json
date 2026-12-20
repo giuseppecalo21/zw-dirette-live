@@ -1,0 +1,19 @@
+{
+  "file": "20261220115257-21-s22.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T11:53:48+00:00",
+  "response": [
+    {
+      "id": 18451,
+      "count": 4,
+      "name": "Dorian Roldán"
+    },
+    {
+      "id": 17637,
+      "count": 7,
+      "name": "Dorian Roldan"
+    }
+  ]
+}

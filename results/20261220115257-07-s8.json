@@ -1,0 +1,44 @@
+{
+  "file": "20261220115257-07-s8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-20T11:53:36+00:00",
+  "response": [
+    {
+      "date": "2026-12-20T09:29:15",
+      "link": "https://zonawrestling.net/aaa-apparizione-a-sorprese-di-rusev-durante-guerra-de-titanes/",
+      "title": {
+        "rendered": "AAA: Apparizione a sorpresa di Rusev durante &#8220;Guerra de Titanes&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-17T08:55:00",
+      "link": "https://zonawrestling.net/wwe-cody-rhodes-batte-el-grande-americano-worlds-collide-dominik-mysterio/",
+      "title": {
+        "rendered": "WWE: Cody Rhodes batte El Grande Americano a Worlds Collide, ma a decidere è Dominik Mysterio"
+      }
+    },
+    {
+      "date": "2026-12-17T08:06:01",
+      "link": "https://zonawrestling.net/video-wwe-worlds-collide-doomsday-16-12-2026/",
+      "title": {
+        "rendered": "VIDEO: WWE Worlds Collide: Doomsday del 16.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-15T09:58:57",
+      "link": "https://zonawrestling.net/wwe-aaa-rey-fenix-ed-el-carnicero-infortunati-durante-le-registrazioni-aaa/",
+      "title": {
+        "rendered": "WWE/AAA: Rey Fenix ed El Carnicero infortunati durante le registrazioni AAA"
+      }
+    },
+    {
+      "date": "2026-03-15T10:40:33",
+      "link": "https://zonawrestling.net/aaa-reunion-dei-lucha-brothers-a-rey-de-reyes/",
+      "title": {
+        "rendered": "AAA: Reunion dei Lucha Brothers a Rey de Reyes"
+      }
+    }
+  ]
+}
