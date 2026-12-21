@@ -1,0 +1,19 @@
+{
+  "file": "20261221055310-06-q07.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T05:53:35+00:00",
+  "response": [
+    {
+      "id": 4015,
+      "count": 19,
+      "name": "WILD BOAR"
+    },
+    {
+      "id": 7615,
+      "count": 1,
+      "name": "WILD BOAR. MARK ANDREWS"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "file": "20261221055310-27-q28.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T05:54:12+00:00",
+  "response": [
+    {
+      "date": "2024-04-14T21:40:00",
+      "link": "https://zonawrestling.net/risultati-wxw-we-love-wrestling-live-in-fulda-13-04-2024/",
+      "title": {
+        "rendered": "RISULTATI: wXw We Love Wrestling Live In Fulda 13.04.2024"
+      }
+    },
+    {
+      "date": "2024-03-24T22:50:00",
+      "link": "https://zonawrestling.net/risultati-wxw-we-love-wrestling-59-16-carat-gold-revenge-23-03-2024/",
+      "title": {
+        "rendered": "RISULTATI: wXw We Love Wrestling #59 &#8211; 16 Carat Gold Revenge 23.03.2024"
+      }
+    },
+    {
+      "date": "2023-03-13T12:40:00",
+      "link": "https://zonawrestling.net/risultati-wxw-16-carat-gold-2023-12-03-2023-day-3/",
+      "title": {
+        "rendered": "RISULTATI: wXw &#8220;16 Carat Gold 2023&#8221; 12.03.2023 (Day 3)"
+      }
+    },
+    {
+      "date": "2023-03-11T23:00:00",
+      "link": "https://zonawrestling.net/risultati-wxw-16-carat-gold-2023-11-03-2023-day-2/",
+      "title": {
+        "rendered": "RISULTATI: wXw &#8220;16 Carat Gold 2023&#8221; 11.03.2023 (Day 2)"
+      }
+    },
+    {
+      "date": "2023-03-10T23:00:00",
+      "link": "https://zonawrestling.net/risultati-wxw-16-carat-gold-2023-10-03-2023-day-1/",
+      "title": {
+        "rendered": "RISULTATI: wXw &#8220;16 Carat Gold 2023&#8221; 10.03.2023 (Day 1)"
+      }
+    },
+    {
+      "date": "2023-02-15T18:40:00",
+      "link": "https://zonawrestling.net/risultati-wxw-road-to-16-carat-gold-15-02-2023/",
+      "title": {
+        "rendered": "RISULTATI: wXw Road To 16 Carat Gold 15.02.2023"
+      }
+    }
+  ]
+}

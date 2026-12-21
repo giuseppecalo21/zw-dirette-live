@@ -1,0 +1,49 @@
+{
+  "file": "20261221055310-00-q01.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T05:53:29+00:00",
+  "response": [
+    {
+      "id": 533,
+      "count": 236,
+      "name": "wXw"
+    },
+    {
+      "id": 12077,
+      "count": 1,
+      "name": "wXw Shogun"
+    },
+    {
+      "id": 18209,
+      "count": 1,
+      "name": "wXw Unified World Championship"
+    },
+    {
+      "id": 16141,
+      "count": 1,
+      "name": "WXW USA"
+    },
+    {
+      "id": 7550,
+      "count": 1,
+      "name": "wXw. JOHN KLINGER"
+    },
+    {
+      "id": 7292,
+      "count": 1,
+      "name": "wXw. KIM RAY"
+    },
+    {
+      "id": 12818,
+      "count": 69,
+      "name": "wXwNOW"
+    },
+    {
+      "id": 1669,
+      "count": 2,
+      "name": "ZONA WRESTLING wXw"
+    }
+  ]
+}
