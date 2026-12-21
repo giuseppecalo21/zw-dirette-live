@@ -1,0 +1,14 @@
+{
+  "file": "20261221175225-07-ttsuji.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T17:52:45+00:00",
+  "response": [
+    {
+      "id": 14238,
+      "count": 41,
+      "name": "YOTA TSUJI"
+    }
+  ]
+}

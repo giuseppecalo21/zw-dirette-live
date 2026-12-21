@@ -1,0 +1,64 @@
+{
+  "file": "20261221175225-00-a1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T17:52:40+00:00",
+  "response": [
+    {
+      "id": 10650,
+      "count": 10447,
+      "name": "AEW"
+    },
+    {
+      "id": 3533,
+      "count": 38,
+      "name": "HIROOKI GOTO"
+    },
+    {
+      "id": 13939,
+      "count": 54,
+      "name": "HOUSE OF TORTURE"
+    },
+    {
+      "id": 8587,
+      "count": 83,
+      "name": "Jeff Cobb"
+    },
+    {
+      "id": 11054,
+      "count": 677,
+      "name": "MJF"
+    },
+    {
+      "id": 123,
+      "count": 2215,
+      "name": "NJPW"
+    },
+    {
+      "id": 2685,
+      "count": 84,
+      "name": "SHINGO TAKAGI"
+    },
+    {
+      "id": 1716,
+      "count": 51,
+      "name": "TMDK"
+    },
+    {
+      "id": 18207,
+      "count": 4,
+      "name": "Unbound Company"
+    },
+    {
+      "id": 14238,
+      "count": 41,
+      "name": "YOTA TSUJI"
+    },
+    {
+      "id": 719,
+      "count": 185,
+      "name": "ZACK SABRE JR."
+    }
+  ]
+}

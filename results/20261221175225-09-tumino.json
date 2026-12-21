@@ -1,0 +1,24 @@
+{
+  "file": "20261221175225-09-tumino.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T17:52:47+00:00",
+  "response": [
+    {
+      "id": 15211,
+      "count": 4,
+      "name": "Fuminori Abe"
+    },
+    {
+      "id": 13201,
+      "count": 1,
+      "name": "LUMINOUS"
+    },
+    {
+      "id": 14661,
+      "count": 12,
+      "name": "Shota Umino"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "20261221175225-02-tmascara-dorada.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T17:52:42+00:00",
+  "response": [
+    {
+      "id": 953,
+      "count": 72,
+      "name": "MASCARA DORADA"
+    }
+  ]
+}
