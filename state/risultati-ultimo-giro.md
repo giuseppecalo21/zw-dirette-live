@@ -1,22 +1,22 @@
 # Risultati automatici – ultimo giro
 
-Ora: 21/12/2026 06:50-07:02 (ora italiana). Canale: Make (scenario 9888949), letture tramite GitHub. Tre articoli pubblicati, nessun errore.
+Ora: 21/12/2026 12:50-13:00 (ora italiana). Nessun articolo da pubblicare: su Fightful non c'è nulla di nuovo rispetto al giro delle 06:50.
+Canale Make non usato. Letture tramite GitHub.
 
-## Pubblicati (stato publish, autore 1, immagine e categorie 2+52 verificati)
-- wXw 26th Anniversary (19.12, Oberhausen): ID 387972, retrodatato al 20/12 alle 20:00
-  https://zonawrestling.net/risultati-wxw-26th-anniversary-2026/
-- ATTACK! Under The Mistletour, prima serata (19.12, Cardiff): ID 387975, retrodatato al 20/12 alle 21:00
-  https://zonawrestling.net/risultati-attack-under-the-mistletour-2026-prima-serata/
-- Greektown Wrestling 11th Anniversary (19.12, Toronto): ID 387978, data di pubblicazione effettiva
-  https://zonawrestling.net/risultati-greektown-wrestling-11th-anniversary-2026/
-
-## Saltati perché già presenti
-- NOAH 20.12, NJPW Road to Tokyo Dome 19.12 e 20.12, AAA Guerra de Titanes 19.12, AEW Worlds End 19.12,
-  CMLL Viernes 18.12, WWE SmackDown 18.12, Wrestling Open 17.12.
+## Saltati perché già presenti sul sito
+- Greektown 19.12, wXw 19.12, ATTACK! 19.12, NOAH 20.12, NJPW Road to Tokyo Dome 19.12 e 20.12,
+  AAA Guerra de Titanes 19.12, AEW Worlds End 19.12, CMLL Viernes 18.12, WWE SmackDown 18.12.
 
 ## Fuori dalle 48 ore
-- F1RST 17.12, ROH TV 17.12, TNA iMPACT 17.12 (già online), NWA Powerrr 12.12.
+- Già online: Wrestling Open 17.12, F1RST 17.12, ROH TV 17.12, TNA iMPACT 17.12, NWA Powerrr 12.12.
+- NON presenti sul sito: WWE Main Event 17.12.2026 e 09.12.2026 (ultimo pubblicato: 02.12). Non compaiono
+  nell'elenco attuale di Fightful. Non pubblicati perché oltre il limite delle 48 ore: decide Giuseppe se recuperarli.
+  - 17.12, da WWE.com: Naraku batte Joe Hendry; Big Cass batte Saquon Shugars; Tama Tonga batte Axiom; Los Americanos battono la LWO.
+    https://www.wwe.com/article/wwe-main-event-preview-dec-17-2026
+  - 09.12, da WWE.com: Cruz Montana batte Tavion Heights; Giulia vs. Candice LeRae (vincitrice non indicata);
+    Shinsuke Nakamura batte Erik; Lola Vice batte Andi Summers.
+    https://www.wwe.com/article/shows/wwemainevent/2026-12-09
 
 ## Note
-- Greektown: Fightful indica 12 dicembre nel testo ma 12/19 nel titolo. La data corretta è il 19 (PWPonderings e pagina dei biglietti).
-- Clone locale in detached HEAD: risolto con checkout di main.
+- Clone locale in detached HEAD (primo invio "push fallito"): risolto con checkout di main.
+- AEW Collision: nessun risultato trovato per il weekend 19-20.12 (ricerca web, non conferma ufficiale).
