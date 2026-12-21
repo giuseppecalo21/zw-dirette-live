@@ -1,0 +1,129 @@
+{
+  "file": "20261221235109-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T23:51:22+00:00",
+  "response": [
+    {
+      "id": 388013,
+      "date": "2026-12-21T18:54:22",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW Road to Tokyo Dome 21.12.2026"
+      }
+    },
+    {
+      "id": 387978,
+      "date": "2026-12-21T06:58:47",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Greektown Wrestling 11th Anniversary 2026"
+      }
+    },
+    {
+      "id": 387975,
+      "date": "2026-12-20T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ATTACK! Under The Mistletour 2026, prima serata"
+      }
+    },
+    {
+      "id": 387972,
+      "date": "2026-12-20T20:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: wXw 26th Anniversary 2026"
+      }
+    },
+    {
+      "id": 387948,
+      "date": "2026-12-20T18:59:06",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NOAH Lethal Odyssey 20.12.2026"
+      }
+    },
+    {
+      "id": 387945,
+      "date": "2026-12-20T18:56:55",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW Road to Tokyo Dome 20.12.2026"
+      }
+    },
+    {
+      "id": 387936,
+      "date": "2026-12-20T12:58:36",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AAA Guerra de Titanes 2026, prima serata"
+      }
+    },
+    {
+      "id": 387929,
+      "date": "2026-12-20T12:13:48",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ICW Pandemonium XXIV 19.12.2026"
+      }
+    },
+    {
+      "id": 387933,
+      "date": "2026-12-20T05:57:27",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Worlds End 2026"
+      }
+    },
+    {
+      "id": 387888,
+      "date": "2026-12-19T16:02:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW Road to Tokyo Dome 19.12.2026"
+      }
+    },
+    {
+      "id": 387868,
+      "date": "2026-12-19T12:54:21",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Viernes Espectacular 18.12.2026"
+      }
+    },
+    {
+      "id": 387817,
+      "date": "2026-12-19T06:56:50",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE SmackDown 18.12.2026"
+      }
+    },
+    {
+      "id": 387813,
+      "date": "2026-12-19T00:54:38",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: F1RST Wrestling Super Secret Show 2026"
+      }
+    },
+    {
+      "id": 387890,
+      "date": "2026-12-18T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open (Beyond Wrestling) 17.12.2026"
+      }
+    },
+    {
+      "id": 387759,
+      "date": "2026-12-18T07:00:01",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ROH TV 17.12.2026"
+      }
+    }
+  ]
+}
