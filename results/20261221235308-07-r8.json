@@ -1,0 +1,54 @@
+{
+  "file": "20261221235308-07-r8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T23:53:34+00:00",
+  "response": [
+    {
+      "id": 8966,
+      "count": 1,
+      "name": "ACADEMY ATTACK"
+    },
+    {
+      "id": 4079,
+      "count": 8,
+      "name": "ATTACK PRO"
+    },
+    {
+      "id": 16914,
+      "count": 1,
+      "name": "ATTACK WRESTLING"
+    },
+    {
+      "id": 3692,
+      "count": 7,
+      "name": "ATTACK!"
+    },
+    {
+      "id": 876,
+      "count": 14,
+      "name": "ATTACK! PRO WRESTLING"
+    },
+    {
+      "id": 3223,
+      "count": 1,
+      "name": "ATTACK! PROWRESTLING"
+    },
+    {
+      "id": 13034,
+      "count": 1,
+      "name": "CastleAttack"
+    },
+    {
+      "id": 7499,
+      "count": 2,
+      "name": "invasion attack"
+    },
+    {
+      "id": 5942,
+      "count": 1,
+      "name": "roman reigns attacked"
+    }
+  ]
+}
