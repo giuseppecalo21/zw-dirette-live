@@ -7,23 +7,24 @@
 <script data-cfasync="false">window.ramp = window.ramp || {};window.ramp.que = window.ramp.que || [];</script>
 
 	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
-	<title>CMLL Domingo Familiar Results (12/20/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
-	<meta name="description" content="Full results for CMLL Domingo Familiar on December 20, 2026, at Arena México in Mexico City, Distrito Federal, Mexico." />
-	<link rel="canonical" href="https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" />
+	<title>CMLL Sábado De Coliseo Results (12/19/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
+	<meta name="description" content="Full results for the December 19, 2026, CMLL Sábado De Coliseo episode from Arena Coliseo in Mexico City, Distrito Federal, Mexico." />
+	<link rel="canonical" href="https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" />
 	<meta property="og:locale" content="en_US" />
 	<meta property="og:type" content="article" />
-	<meta property="og:title" content="CMLL Domingo Familiar Results (12/20/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="og:description" content="Full results for CMLL Domingo Familiar on December 20, 2026, at Arena México in Mexico City, Distrito Federal, Mexico." />
-	<meta property="og:url" content="https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more?xv=20261221212237" />
+	<meta property="og:title" content="CMLL Sábado De Coliseo Results (12/19/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
+	<meta property="og:description" content="Full results for the December 19, 2026, CMLL Sábado De Coliseo episode from Arena Coliseo in Mexico City, Distrito Federal, Mexico." />
+	<meta property="og:url" content="https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more?xv=20261221211632" />
 	<meta property="og:site_name" content="Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="article:published_time" content="2026-12-21T21:30:00+00:00" />
-	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490.png?v=20261221212237" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490-1024x576.png" />
+	<meta property="article:published_time" content="2026-12-21T21:15:00+00:00" />
+	<meta property="article:modified_time" content="2026-12-21T21:16:32+00:00" />
+	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488.png?v=20261221211632" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488-1024x576.png" />
 	<meta property="og:image:width" content="1024" />
 	<meta property="og:image:height" content="576" />
 	<meta property="og:image:type" content="image/png" />
 	<meta name="author" content="Luis Pulido" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490.png?v=20261221212237" />
+	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488.png?v=20261221211632" />
 	<meta name="twitter:creator" content="@Fightful" />
 	<meta name="twitter:site" content="@Fightful" />
 	<meta name="twitter:label1" content="Written by" />
@@ -35,27 +36,28 @@
 	    "@graph": [
 	        {
 	            "@type": "NewsArticle",
-	            "@id": "https:\/\/www.fightful.com\/?p=345132#article",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/#article",
 	            "isPartOf": {
-	                "@id": "https:\/\/www.fightful.com\/?p=345132"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/"
 	            },
 	            "author": {
 	                "name": "Luis Pulido",
 	                "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/b8c3d25189e2b973e55d8335df83801d"
 	            },
-	            "headline": "CMLL Domingo Familiar Results (12\/20\/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More",
-	            "datePublished": "2026-12-21T21:30:00+00:00",
+	            "headline": "CMLL Sábado De Coliseo Results (12\/19\/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More",
+	            "datePublished": "2026-12-21T21:15:00+00:00",
+	            "dateModified": "2026-12-21T21:16:32+00:00",
 	            "mainEntityOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/?p=345132"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/"
 	            },
-	            "wordCount": 171,
+	            "wordCount": 173,
 	            "publisher": {
 	                "@id": "https:\/\/www.fightful.com\/#organization"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/?p=345132#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/21162123\/image-490.png",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/21160329\/image-488.png",
 	            "articleSection": [
 	                "Wrestling"
 	            ],
@@ -63,30 +65,31 @@
 	        },
 	        {
 	            "@type": "WebPage",
-	            "@id": "https:\/\/www.fightful.com\/?p=345132",
-	            "url": "https:\/\/www.fightful.com\/?p=345132",
-	            "name": "CMLL Domingo Familiar Results (12\/20\/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/",
+	            "url": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/",
+	            "name": "CMLL Sábado De Coliseo Results (12\/19\/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
 	            "isPartOf": {
 	                "@id": "https:\/\/www.fightful.com\/#website"
 	            },
 	            "primaryImageOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/?p=345132#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/#primaryimage"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/?p=345132#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/21162123\/image-490.png",
-	            "datePublished": "2026-12-21T21:30:00+00:00",
-	            "description": "Full results for CMLL Domingo Familiar on December 20, 2026, at Arena México in Mexico City, Distrito Federal, Mexico.",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/21160329\/image-488.png",
+	            "datePublished": "2026-12-21T21:15:00+00:00",
+	            "dateModified": "2026-12-21T21:16:32+00:00",
+	            "description": "Full results for the December 19, 2026, CMLL Sábado De Coliseo episode from Arena Coliseo in Mexico City, Distrito Federal, Mexico.",
 	            "breadcrumb": {
-	                "@id": "https:\/\/www.fightful.com\/?p=345132#breadcrumb"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/#breadcrumb"
 	            },
 	            "inLanguage": "en-US",
 	            "potentialAction": [
 	                {
 	                    "@type": "ReadAction",
 	                    "target": [
-	                        "https:\/\/www.fightful.com\/?p=345132"
+	                        "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/"
 	                    ]
 	                }
 	            ]
@@ -94,16 +97,16 @@
 	        {
 	            "@type": "ImageObject",
 	            "inLanguage": "en-US",
-	            "@id": "https:\/\/www.fightful.com\/?p=345132#primaryimage",
-	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/21162123\/image-490.png",
-	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/21162123\/image-490.png",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/#primaryimage",
+	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/21160329\/image-488.png",
+	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/21160329\/image-488.png",
 	            "width": 1920,
 	            "height": 1080,
-	            "caption": "CMLL Domingo Familiar Results"
+	            "caption": "CMLL Sábado De Coliseo Results"
 	        },
 	        {
 	            "@type": "BreadcrumbList",
-	            "@id": "https:\/\/www.fightful.com\/?p=345132#breadcrumb",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more\/#breadcrumb",
 	            "itemListElement": [
 	                {
 	                    "@type": "ListItem",
@@ -114,7 +117,7 @@
 	                {
 	                    "@type": "ListItem",
 	                    "position": 2,
-	                    "name": "CMLL Domingo Familiar Results (12\/20\/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More"
+	                    "name": "CMLL Sábado De Coliseo Results (12\/19\/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More"
 	                }
 	            ]
 	        },
@@ -221,8 +224,8 @@
 				--tie-buttons-color: #0070bb;--tie-buttons-text: #ffffff;--tie-buttons-hover-color: #003e89;--tie-buttons-hover-text: #FFFFFF;
 			}
 		</style>
-	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more%2F&#038;format=xml" />
+	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more%2F&#038;format=xml" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" /><style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
@@ -283,7 +286,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797897116&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797897139&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -328,7 +331,7 @@ gtag("set", "developer_id.dZTNiMT", true);
 gtag("config", "GT-MQP9FZ6");
 //# sourceURL=google_gtagjs-js-after
 </script>
-<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/345132" /><link rel='shortlink' href='https://www.fightful.com/?p=345132' />
+<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/345129" /><link rel='shortlink' href='https://www.fightful.com/?p=345129' />
     <style id="fightful-bluesky-share-icon">
         .share-links .share-btn-icon.tie-icon-bluesky {
             background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjUzMCIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogPHBhdGggZD0ibTEzNS43MiA0NC4wM2M2Ni40OTYgNDkuOTIxIDEzOC4wMiAxNTEuMTQgMTY0LjI4IDIwNS40NiAyNi4yNjItNTQuMzE2IDk3Ljc4Mi0xNTUuNTQgMTY0LjI4LTIwNS40NiA0Ny45OC0zNi4wMjEgMTI1LjcyLTYzLjg5MiAxMjUuNzIgMjQuNzk1IDAgMTcuNzEyLTEwLjE1NSAxNDguNzktMTYuMTExIDE3MC4wNy0yMC43MDMgNzMuOTg0LTk2LjE0NCA5Mi44NTQtMTYzLjI1IDgxLjQzMyAxMTcuMyAxOS45NjQgMTQ3LjE0IDg2LjA5MiA4Mi42OTcgMTUyLjIyLTEyMi4zOSAxMjUuNTktMTc1LjkxLTMxLjUxMS0xODkuNjMtNzEuNzY2LTIuNTE0LTcuMzc5Ny0zLjY5MDQtMTAuODMyLTMuNzA3Ny03Ljg5NjQtMC4wMTc0LTIuOTM1Ny0xLjE5MzcgMC41MTY2OS0zLjcwNzcgNy44OTY0LTEzLjcxNCA0MC4yNTUtNjcuMjMzIDE5Ny4zNi0xODkuNjMgNzEuNzY2LTY0LjQ0NC02Ni4xMjgtMzQuNjA1LTEzMi4yNiA4Mi42OTctMTUyLjIyLTY3LjEwOCAxMS40MjEtMTQyLjU1LTcuNDQ5MS0xNjMuMjUtODEuNDMzLTUuOTU2Mi0yMS4yODItMTYuMTExLTE1Mi4zNi0xNi4xMTEtMTcwLjA3IDAtODguNjg3IDc3Ljc0Mi02MC44MTYgMTI1LjcyLTI0Ljc5NXoiIGZpbGw9IiMxMTg1ZmUiLz4KPC9zdmc+Cg==');
@@ -358,7 +361,7 @@ gtag("config", "GT-MQP9FZ6");
 <meta name="msapplication-TileImage" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/05/27195652/favicon.png" />
 </head>
 
-<body id="tie-body" class="wp-singular post-template-default single single-post postid-345132 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
+<body id="tie-body" class="wp-singular post-template-default single single-post postid-345129 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
 
 <div id="pw-stickytop-mobile"></div>
 
@@ -486,7 +489,7 @@ gtag("config", "GT-MQP9FZ6");
 <li id="menu-item-216386" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-216386"><a title="Podcasts" href="/podcasts-shows/">Podcasts</a></li>
 <li id="menu-item-181594" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181594"><a title="Gaming" href="/gaming/">Gaming</a></li>
 <li id="menu-item-181537" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181537"><a title="SHOP" href="https://shop.fightful.com">SHOP</a></li>
-<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9jbWxsLWRvbWluZ28tZmFtaWxpYXItcmVzdWx0cy0xMi0yMC0yMDI2LW1hc2NhcmEtZG9yYWRhLXRpdGFuLXZzLXZvbGFkb3ItanItYmFyYmFyby1jYXZlcm5hcmlvLW1vcmVcLyJ9&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
+<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9jbWxsLXNhYmFkby1kZS1jb2xpc2VvLXJlc3VsdHMtMTItMTktMjAyNi10ZW1wbGFyaW8tZXNmaW5nZS12cy1nYWxlb24tZmFudGFzbWEtbW9yZVwvIn0%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
 </ul></div>					</div><!-- .main-menu /-->
 
 					<ul class="components"></ul><!-- Components -->
@@ -514,10 +517,10 @@ gtag("config", "GT-MQP9FZ6");
 
 		<span class="post-cat-wrap"><a class="post-cat tie-cat-3" href="https://www.fightful.com/./wrestling/">Wrestling</a></span>
 		<h1 class="post-title entry-title">
-			CMLL Domingo Familiar Results (12/20/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More		</h1>
+			CMLL Sábado De Coliseo Results (12/19/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More		</h1>
 
-					<h2 class="entry-sub-title">CMLL Domingo Familiar Results (12/20/2026): Máscara Dorada & Titán vs. Volador Jr. & Bárbaro Cavernario, More</h2>
-			<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>December 21, 2026, 4:30 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
+					<h2 class="entry-sub-title">CMLL Sábado De Coliseo Results (12/19/2026): Templario & Esfinge vs. Galeón Fantasma, More</h2>
+			<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>December 21, 2026, 4:15 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
 
 	
 	
@@ -528,36 +531,36 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More%20https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More%20https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
 
-		<div  class="featured-area"><div class="featured-area-inner"><img width="1920" height="1080" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490.png" class="attachment- size- wp-post-image" alt="CMLL Domingo Familiar Results" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490.png 1920w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490-300x169.png 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490-1024x576.png 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490-768x432.png 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490-1536x864.png 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490-390x220.png 390w" sizes="(max-width: 1920px) 100vw, 1920px" /></div></div>		
+		<div  class="featured-area"><div class="featured-area-inner"><img width="1920" height="1080" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488.png" class="attachment- size- wp-post-image" alt="CMLL Sábado De Coliseo Results" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488.png 1920w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488-300x169.png 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488-1024x576.png 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488-768x432.png 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488-1536x864.png 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488-390x220.png 390w" sizes="(max-width: 1920px) 100vw, 1920px" /></div></div>		
 		
 		<div class="entry-content entry clearfix">
 
-									<p>Full results for CMLL Domingo Familiar on December 20, 2026, at Arena México in Mexico City, Distrito Federal, Mexico.<br />
-<span id="more-345132"></span></p>
-<p><span style="font-weight: 400">Consejo Mundial de Lucha Libre held the event &#8220;Domingo Familiar&#8221; on December 20, 2026, at Arena Mexico in Mexico City, Distrito Federal, Mexico. </span></p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
+									<p><span style="font-weight: 400">Full results for the </span><span style="font-weight: 400">December 19, 2026</span><span style="font-weight: 400">, CMLL Sábado De Coliseo episode from Arena Coliseo in Mexico City, Distrito Federal, Mexico.</span><span id="more-345129"></span></p>
+<p><span style="font-weight: 400">Consejo Mundial de Lucha Libre held the event &#8220;Sábado De Coliseo&#8221; on </span><span style="font-weight: 400">December 19, 2026</span><span style="font-weight: 400">, at Arena Coliseo in Mexico City, Distrito Federal, Mexico.</span></p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
 	
 </div></div></div>
-<p><span style="font-weight: 400">Fans can see the results &amp; highlights for the show listed below.</span></p>
-<p><span style="font-weight: 400">CMLL Domingo Familiar (12/20/2026).</span></p>
+<p><span style="font-weight: 400">Fans can find the show&#8217;s results &amp; highlights below.</span></p>
+<p><span style="font-weight: 400">CMLL Sábado De Coliseo (12/19/2026).</span></p>
 <ul>
-<li><strong>Pioneros (Pequeño Pierroth, Pequeño Olímpico &amp; Pequeño Violencia) def. Pequeño Sky Team (Galaxy, Kaligua &amp; Pequeño Magia).</strong></li>
-<li><strong>Lighting Match: Alexius &amp; Coyote def. Infarto &amp; Dark Magic.</strong></li>
-<li><strong>2/3 Falls Match: Magia Blanca, Blue Shark &amp; Audaz def. Crixus, Estudiante Jr. &amp; Shoma Kato.</strong></li>
-<li><strong>Lighting Match: Persephone def. Skadi.</strong></li>
-<li><strong>2/3 Falls Match: Hermanos Chávez (Ángel de Oro &amp; Niebla Roja) def. Templario &amp; Esfinge.</strong></li>
-<li><strong>2/3 Falls Match: Máscara Dorada &amp; Titán def. Volador Jr. &amp; Bárbaro Cavernario.</strong></li>
+<li><strong>Lightning Match: Karma I def. Makará.</strong></li>
+<li><strong>Lightning Tag Match: AtrapaSueños (Rey Cometa &amp; Espíritu Negro) def. Gemas del Ring (Oro Jr. &amp; Diamond).</strong></li>
+<li><strong>2/3 Falls Match: Forajidos (Vaquero Jr. &amp; Coyote) def. Siniestros (Cerebro Negro Jr. &amp; Disturbio).</strong></li>
+<li><strong>Lightning Match: Tessa Blanchard def. Keyra.</strong></li>
+<li><strong>2/3 Falls Match: Guerreros Laguneros (Último Guerrero &amp; Gran Guerrero) def. Atlantis &amp; Star Black.</strong></li>
+<li><strong>2/3 Falls Match: Templario &amp; Esfinge def. Galeón Fantasma (Zandokan Jr. &amp; Difunto).</strong></li>
 </ul>
+<blockquote><p>https://twitter.com/CMLL_OFICIAL/status/2134492711516549572?a=CisI9_20rEM0i0LNGHE&amp;s=20</p></blockquote>
 <p><span style="font-weight: 400">For more results from CMLL &amp; across the wrestling world, check out Fightful’s <a href="https://fightful.com/wrestling/results">results section</a>.</span></p>
 
 			<div class="stream-item stream-item-below-post-content"><div class="stream-item-size" style=""><div class="article-ad">
@@ -568,18 +571,18 @@ gtag("config", "GT-MQP9FZ6");
 					</div>
 						<div id="post-extra-info">
 			<div class="theiaStickySidebar">
-				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>December 21, 2026, 4:30 pm</span></div><!-- .post-meta -->
+				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>December 21, 2026, 4:15 pm</span></div><!-- .post-meta -->
 
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More%20https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More%20https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -597,13 +600,13 @@ gtag("config", "GT-MQP9FZ6");
 							<span> Share</span>
 						</div>
 						
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More%20https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More%20https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -616,33 +619,33 @@ gtag("config", "GT-MQP9FZ6");
 
 		<div class="prev-next-post-nav container-wrapper media-overlay">
 			<div class="tie-col-xs-6 prev-post">
-				<a href="https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488-390x220.png" class="post-thumb lazy" rel="prev">
+				<a href="https://www.fightful.com/wrestling/attack-under-the-mistletour-night-two-results-12-20/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21155347/Screenshot-2026-12-21-at-3.53.37-PM-390x220.png" class="post-thumb lazy" rel="prev">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">CMLL Sábado De Coliseo Results (12/19/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More</span>
+							<span class="screen-reader-text">ATTACK! Under The Mistletour Night Two Results (12/20)</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="prev">
-					<h3 class="post-title">CMLL Sábado De Coliseo Results (12/19/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More</h3>
+				<a href="https://www.fightful.com/wrestling/attack-under-the-mistletour-night-two-results-12-20/" rel="prev">
+					<h3 class="post-title">ATTACK! Under The Mistletour Night Two Results (12/20)</h3>
 				</a>
 			</div>
 
 			
 			<div class="tie-col-xs-6 next-post">
-				<a href="https://www.fightful.com/wrestling/charlotte-flair-doesnt-know-if-shell-be-a-heel-again-wants-to-lead-a-heel-group/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/21093107/Screenshot-239-e1779370278872-390x220.png" class="post-thumb lazy" rel="next">
+				<a href="https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490-390x220.png" class="post-thumb lazy" rel="next">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">Charlotte Flair Doesn&#039;t Know If She&#039;ll Be A Heel Again, Wants To Lead A Heel Group</span>
+							<span class="screen-reader-text">CMLL Domingo Familiar Results (12/20/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/charlotte-flair-doesnt-know-if-shell-be-a-heel-again-wants-to-lead-a-heel-group/" rel="next">
-					<h3 class="post-title">Charlotte Flair Doesn&#039;t Know If She&#039;ll Be A Heel Again, Wants To Lead A Heel Group</h3>
+				<a href="https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="next">
+					<h3 class="post-title">CMLL Domingo Familiar Results (12/20/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More</h3>
 				</a>
 			</div>
 
@@ -796,22 +799,22 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-mobile" class="share-buttons share-buttons-mobile">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More&#038;url=https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://api.whatsapp.com/send?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More%20https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
+				<a href="https://api.whatsapp.com/send?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More%20https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-whatsapp"></span> <span class="screen-reader-text">WhatsApp</span>
 				</a>
-				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/&text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
+				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/&text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
 					<span class="share-btn-icon tie-icon-paper-plane"></span> <span class="screen-reader-text">Telegram</span>
 				</a>
-				<a href="viber://forward?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More%20https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
+				<a href="viber://forward?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More%20https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-phone"></span> <span class="screen-reader-text">Viber</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=CMLL%20Domingo%20Familiar%20Results%20%2812%2F20%2F2026%29%3A%20M%C3%A1scara%20Dorada%20%26%20Tit%C3%A1n%20vs.%20Volador%20Jr.%20%26%20B%C3%A1rbaro%20Cavernario%2C%20More%20https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=CMLL%20S%C3%A1bado%20De%20Coliseo%20Results%20%2812%2F19%2F2026%29%3A%20Templario%20%26%20Esfinge%20vs.%20Gale%C3%B3n%20Fantasma%2C%20More%20https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -909,7 +912,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/?zwts=20261221235156"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/?zwts=20261221235219"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -918,7 +921,7 @@ gtag("config", "GT-MQP9FZ6");
             .ptrn-button{display:block !important;;margin-top:20px !important;margin-bottom:20px !important;}
             .ptrn-button img {width: 272px; height:42px;}
             .patreon-msg {-webkit-border-radius: 6px;-moz-border-radius: 6px;-ms-border-radius: 6px;-o-border-radius: 6px;border-radius: 6px;padding:8px;margin-bottom:20px!important;display:block;border:1px solid #E6461A;background-color:#484848;color:#ffffff;}
-        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
+        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fcmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
 			
 			<button type="submit" class="button fullwidth login-submit">Log In</button>
 
@@ -933,7 +936,7 @@ gtag("config", "GT-MQP9FZ6");
 		</div><!-- .tie-popup-container /-->
 	</div><!-- .tie-popup /-->
 	<script id="patreon-wordpress-js-js" src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/js/app.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
-<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612211151"></script>
+<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612211152"></script>
 <script id="tie-scripts-js-extra">
 var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.php","is_side_aside_light":"","is_taqyeem_active":"","is_sticky_video":"1","mobile_menu_top":"","mobile_menu_active":"area_1","mobile_menu_parent":"","lightbox_all":"true","lightbox_gallery":"true","lightbox_skin":"dark","lightbox_thumb":"horizontal","lightbox_arrows":"true","is_singular":"1","autoload_posts":"","reading_indicator":"true","lazyload":"","select_share":"true","select_share_twitter":"true","select_share_facebook":"true","select_share_linkedin":"","select_share_email":"","facebook_app_id":"5303202981","twitter_username":"","responsive_tables":"true","ad_blocker_detector":"","sticky_behavior":"default","sticky_desktop":"true","sticky_mobile":"true","sticky_mobile_behavior":"default","ajax_loader":"\u003Cdiv class=\"loader-overlay\"\u003E\n\t\t\t\t\u003Cdiv class=\"spinner\"\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce1\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce2\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce3\"\u003E \u003C/div\u003E\n\t\t\t\t\u003C/div\u003E\n\t\t\t\u003C/div\u003E","type_to_search":"","lang_no_results":"Nothing Found","sticky_share_mobile":"true","sticky_share_post":"","sticky_share_post_menu":""};
 //# sourceURL=tie-scripts-js-extra
@@ -947,7 +950,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="fightful-views-js-after">
 (function(){
-  var pid = 345132; if(!pid) return;
+  var pid = 345129; if(!pid) return;
   var key = 'pv_'+pid;
 
   function hasMark(){
@@ -1003,5 +1006,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-21 18:51:57 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-21 18:52:20 by W3 Total Cache
 -->
