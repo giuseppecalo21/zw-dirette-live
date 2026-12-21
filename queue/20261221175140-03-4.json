@@ -1,0 +1,1 @@
+{"action": "get", "path": "wp/v2/posts?categories=10273&per_page=25&_fields=title,link,date"}
