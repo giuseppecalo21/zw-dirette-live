@@ -1,0 +1,30 @@
+{
+  "file": "20261221115205-01-b.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T11:52:18+00:00",
+  "response": [
+    {
+      "id": 387756,
+      "date": "2026-12-18T06:58:48",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 17.12.2026"
+      }
+    },
+    {
+      "id": 387682,
+      "date": "2026-12-17T06:56:42",
+      "title": {
+        "rendered": "RISULTATI: WWE EVOLVE 16.12.2026"
+      }
+    },
+    {
+      "id": 387188,
+      "date": "2026-12-11T14:01:33",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 10.12.2026"
+      }
+    }
+  ]
+}

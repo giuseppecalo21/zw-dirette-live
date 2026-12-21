@@ -1,0 +1,30 @@
+{
+  "file": "20261221115205-00-a.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T11:52:17+00:00",
+  "response": [
+    {
+      "id": 387948,
+      "date": "2026-12-20T18:59:06",
+      "title": {
+        "rendered": "RISULTATI: NOAH Lethal Odyssey 20.12.2026"
+      }
+    },
+    {
+      "id": 387945,
+      "date": "2026-12-20T18:56:55",
+      "title": {
+        "rendered": "RISULTATI: NJPW Road to Tokyo Dome 20.12.2026"
+      }
+    },
+    {
+      "id": 387936,
+      "date": "2026-12-20T12:58:36",
+      "title": {
+        "rendered": "RISULTATI: AAA Guerra de Titanes 2026, prima serata"
+      }
+    }
+  ]
+}
