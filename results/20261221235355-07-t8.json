@@ -1,0 +1,14 @@
+{
+  "file": "20261221235355-07-t8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T23:54:13+00:00",
+  "response": [
+    {
+      "id": 17416,
+      "count": 1,
+      "name": "Leon Cage"
+    }
+  ]
+}

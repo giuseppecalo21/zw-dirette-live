@@ -1,0 +1,20 @@
+{
+  "file": "20261221235355-00-t1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T23:54:08+00:00",
+  "response": [
+    {
+      "content": {
+        "raw": "<!-- wp:paragraph -->\n<p>Domenica 13 dicembre 2026 il <strong>CMLL</strong> ha messo in scena il <strong>Domingo Familiar</strong> all'<strong>Arena México</strong> di Città del Messico. Nel main event <strong>Templario</strong> ha difeso con successo il titolo mondiale dei pesi medi del CMLL contro <strong>Difunto</strong>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Tutti i risultati del CMLL Domingo Familiar del 13 dicembre</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Eléctrico</strong> e <strong>Blue Shark</strong> battono <strong>Inquisidor</strong> e <strong>Sangre Imperial</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Vaquero Jr.</strong> batte <strong>Dark Magic</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Match due cadute su tre: <strong>Kira</strong> e <strong>Hécate</strong> battono <strong>Reyna Isis</strong> e <strong>Valkyria</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Match due cadute su tre: le <strong>Bestias del Diablo</strong> (<strong>Akuma</strong>, <strong>Gemelo Diablo</strong> e <strong>Gemelo Diablo II</strong>) battono la <strong>Fuerza Tapatía</strong> (<strong>Star Black</strong>, <strong>Fugaz</strong> e <strong>El Gallo Jr.</strong>)</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Match due cadute su tre: il <strong>Galeón Fantasma</strong> (<strong>Zandokan Jr.</strong> e <strong>Barboza</strong>) batte <strong>Gran Guerrero</strong> e <strong>Crixus</strong></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Titolo mondiale dei pesi medi del CMLL: <strong>Templario</strong> (c) batte <strong>Difunto</strong> e mantiene il titolo</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Templario resta campione dei pesi medi</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>La sfida titolata chiude la serata con la vittoria di <strong>Templario</strong>, che conserva la cintura dei pesi medi. I due si erano trovati di fronte anche la domenica precedente, al <a href=\"https://zonawrestling.net/risultati-cmll-domingo-familiar-06-12-2026/\">Domingo Familiar del 6 dicembre</a>, quando <strong>Difunto</strong> e <strong>Hechicero</strong> avevano battuto <strong>Templario</strong> e <strong>Místico</strong> in due cadute su tre.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Negli altri match su due cadute il <strong>Galeón Fantasma</strong> di <strong>Zandokan Jr.</strong> e <strong>Barboza</strong> ha superato <strong>Gran Guerrero</strong> e <strong>Crixus</strong>, le <strong>Bestias del Diablo</strong> hanno avuto la meglio sulla <strong>Fuerza Tapatía</strong> e <strong>Kira</strong> e <strong>Hécate</strong> hanno sconfitto <strong>Reyna Isis</strong> e <strong>Valkyria</strong>.</p>\n<!-- /wp:paragraph -->\n\n"
+      },
+      "tags": [
+        1875,
+        112,
+        18043,
+        13528
+      ]
+    }
+  ]
+}
