@@ -1,0 +1,114 @@
+{
+  "file": "20261221175140-02-3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T17:51:59+00:00",
+  "response": [
+    {
+      "date": "2026-12-21T12:48:20",
+      "link": "https://zonawrestling.net/njpw-mjf-attacca-ryohei-oiwa-e-annuncia-la-difesa-del-titolo-mondiale-aew-a-wrestle-kingdom-21/",
+      "title": {
+        "rendered": "NJPW: MJF attacca Ryohei Oiwa e annuncia la difesa del titolo mondiale AEW a Wrestle Kingdom 21"
+      }
+    },
+    {
+      "date": "2026-12-20T08:27:23",
+      "link": "https://zonawrestling.net/aew-mjf-batte-kyle-fletcher-nel-ladder-match-ed-e-campione-del-mondo-per-la-quarta-volta/",
+      "title": {
+        "rendered": "AEW: MJF batte Kyle Fletcher nel Ladder Match ed è campione del mondo per la quarta volta"
+      }
+    },
+    {
+      "date": "2026-12-16T08:34:36",
+      "link": "https://zonawrestling.net/mjf-antonio-inoki-era-un-perdente-goffo-e-allampanato-non-capisco-lentusiasmo/",
+      "title": {
+        "rendered": "MJF: &#8220;Antonio Inoki era un perdente goffo e allampanato, non capisco l&#8217;entusiasmo&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-16T08:00:00",
+      "link": "https://zonawrestling.net/kenny-omega-torna-a-casa-ma-di-chi-e-casa-il-tokyo-dome/",
+      "title": {
+        "rendered": "Kenny Omega torna a casa. Ma di chi è casa il Tokyo Dome?"
+      }
+    },
+    {
+      "date": "2026-12-14T07:49:35",
+      "link": "https://zonawrestling.net/wwe-njpw-john-cena-hiroshi-tanahashi-primo-incontro-tokyo-comic-con/",
+      "title": {
+        "rendered": "WWE/NJPW: John Cena e Hiroshi Tanahashi si incontrano per la prima volta al Tokyo Comic Con"
+      }
+    },
+    {
+      "date": "2026-12-13T20:02:07",
+      "link": "https://zonawrestling.net/aew-ospreay-probabilmente-fuori-da-wrestle-kingdom-21/",
+      "title": {
+        "rendered": "AEW: Ospreay probabilmente fuori da Wrestle Kingdom 21"
+      }
+    },
+    {
+      "date": "2026-12-13T18:54:06",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-13-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 13.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-13T11:37:19",
+      "link": "https://zonawrestling.net/njpw-aaron-wolf-e-boltin-oleg-vincono-la-world-tag-league-2026/",
+      "title": {
+        "rendered": "NJPW: Aaron Wolf e Boltin Oleg vincono la World Tag League 2026"
+      }
+    },
+    {
+      "date": "2026-11-20T15:36:12",
+      "link": "https://zonawrestling.net/risultati-njpw-bound-for-unbound-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW Bound For Unbound 2026"
+      }
+    },
+    {
+      "date": "2026-11-04T17:43:29",
+      "link": "https://zonawrestling.net/njpw-jon-moxley-contro-shingo-takagi-sara-un-unbound-deathmatch-ufficializzati-sette-incontri-per-wrestle-kingdom-21/",
+      "title": {
+        "rendered": "NJPW: Jon Moxley contro Shingo Takagi sarà un Unbound Deathmatch, ufficializzati sette incontri per Wrestle Kingdom 21"
+      }
+    },
+    {
+      "date": "2026-11-03T12:29:16",
+      "link": "https://zonawrestling.net/risultati-njpw-power-struggle-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW Power Struggle 2026"
+      }
+    },
+    {
+      "date": "2026-10-26T15:49:52",
+      "link": "https://zonawrestling.net/aew-ilja-dragunov-elogia-gunther-nessuno-ha-contribuito-alla-mia-crescita-quanto-lui/",
+      "title": {
+        "rendered": "AEW: Ilja Dragunov elogia Gunther: “Nessuno ha contribuito alla mia crescita quanto lui”"
+      }
+    },
+    {
+      "date": "2026-10-12T14:47:43",
+      "link": "https://zonawrestling.net/njpw-kenny-omega-attacca-yota-tsuji-e-chiede-titolato-ma-vuole-guadagnarselo/",
+      "title": {
+        "rendered": "NJPW: Kenny Omega attacca Yota Tsuji e chiede titolato, ma vuole guadagnarselo"
+      }
+    },
+    {
+      "date": "2026-08-21T17:00:00",
+      "link": "https://zonawrestling.net/nadeshiko-chronicles-29-giulia/",
+      "title": {
+        "rendered": "Nadeshiko Chronicles #29 – Giulia"
+      }
+    },
+    {
+      "date": "2026-08-20T17:00:00",
+      "link": "https://zonawrestling.net/nadeshiko-chronicles-28-hana-kimura/",
+      "title": {
+        "rendered": "Nadeshiko Chronicles #28 – Hana Kimura"
+      }
+    }
+  ]
+}

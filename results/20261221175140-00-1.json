@@ -1,0 +1,189 @@
+{
+  "file": "20261221175140-00-1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-21T17:51:53+00:00",
+  "response": [
+    {
+      "id": 387978,
+      "date": "2026-12-21T06:58:47",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-greektown-wrestling-11th-anniversary-2026/",
+      "title": {
+        "raw": "RISULTATI: Greektown Wrestling 11th Anniversary 2026"
+      }
+    },
+    {
+      "id": 387975,
+      "date": "2026-12-20T21:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-attack-under-the-mistletour-2026-prima-serata/",
+      "title": {
+        "raw": "RISULTATI: ATTACK! Under The Mistletour 2026, prima serata"
+      }
+    },
+    {
+      "id": 387972,
+      "date": "2026-12-20T20:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wxw-26th-anniversary-2026/",
+      "title": {
+        "raw": "RISULTATI: wXw 26th Anniversary 2026"
+      }
+    },
+    {
+      "id": 387948,
+      "date": "2026-12-20T18:59:06",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-noah-lethal-odyssey-20-12-2026/",
+      "title": {
+        "raw": "RISULTATI: NOAH Lethal Odyssey 20.12.2026"
+      }
+    },
+    {
+      "id": 387945,
+      "date": "2026-12-20T18:56:55",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-njpw-road-to-tokyo-dome-20-12-2026/",
+      "title": {
+        "raw": "RISULTATI: NJPW Road to Tokyo Dome 20.12.2026"
+      }
+    },
+    {
+      "id": 387936,
+      "date": "2026-12-20T12:58:36",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aaa-guerra-de-titanes-2026-prima-serata/",
+      "title": {
+        "raw": "RISULTATI: AAA Guerra de Titanes 2026, prima serata"
+      }
+    },
+    {
+      "id": 387929,
+      "date": "2026-12-20T12:13:48",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-icw-pandemonium-xxiv-19-12-2026/",
+      "title": {
+        "raw": "RISULTATI: ICW Pandemonium XXIV 19.12.2026"
+      }
+    },
+    {
+      "id": 387933,
+      "date": "2026-12-20T05:57:27",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aew-worlds-end-2026/",
+      "title": {
+        "raw": "RISULTATI: AEW Worlds End 2026"
+      }
+    },
+    {
+      "id": 387888,
+      "date": "2026-12-19T16:02:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-njpw-road-to-tokyo-dome-19-12-2026/",
+      "title": {
+        "raw": "RISULTATI: NJPW Road to Tokyo Dome 19.12.2026"
+      }
+    },
+    {
+      "id": 387868,
+      "date": "2026-12-19T12:54:21",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-cmll-viernes-espectacular-18-12-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Viernes Espectacular 18.12.2026"
+      }
+    },
+    {
+      "id": 387817,
+      "date": "2026-12-19T06:56:50",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-18-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE SmackDown 18.12.2026"
+      }
+    },
+    {
+      "id": 387813,
+      "date": "2026-12-19T00:54:38",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-f1rst-wrestling-super-secret-show-2026/",
+      "title": {
+        "raw": "RISULTATI: F1RST Wrestling Super Secret Show 2026"
+      }
+    },
+    {
+      "id": 387890,
+      "date": "2026-12-18T21:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wrestling-open-beyond-wrestling-17-12-2026/",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open (Beyond Wrestling) 17.12.2026"
+      }
+    },
+    {
+      "id": 387759,
+      "date": "2026-12-18T07:00:01",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-roh-tv-17-12-2026/",
+      "title": {
+        "raw": "RISULTATI: ROH TV 17.12.2026"
+      }
+    },
+    {
+      "id": 387756,
+      "date": "2026-12-18T06:58:48",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-tna-impact-17-12-2026/",
+      "title": {
+        "raw": "RISULTATI: TNA iMPACT 17.12.2026"
+      }
+    },
+    {
+      "id": 387725,
+      "date": "2026-12-17T18:55:14",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-auckland-17-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE Live Event Auckland 17.12.2026"
+      }
+    },
+    {
+      "id": 387688,
+      "date": "2026-12-17T07:52:44",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-16-12-2026/",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite 16.12.2026"
+      }
+    },
+    {
+      "id": 387682,
+      "date": "2026-12-17T06:56:42",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-evolve-16-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE EVOLVE 16.12.2026"
+      }
+    },
+    {
+      "id": 387642,
+      "date": "2026-12-16T12:54:40",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-15-12-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Martes de Arena México 15.12.2026"
+      }
+    },
+    {
+      "id": 387591,
+      "date": "2026-12-16T06:58:58",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-15-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE NXT 15.12.2026"
+      }
+    }
+  ]
+}
