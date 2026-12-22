@@ -1,0 +1,44 @@
+{
+  "file": "20261222055447-06-s7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-22T05:55:18+00:00",
+  "response": [
+    {
+      "date": "2026-12-22T03:26:30",
+      "link": "https://zonawrestling.net/raw-21-12-2026-happy-holidays/",
+      "title": {
+        "rendered": "Raw 21.12.2026 Happy Holidays"
+      }
+    },
+    {
+      "date": "2026-12-21T22:07:21",
+      "link": "https://zonawrestling.net/wwe-liv-morgan-contro-bayley-al-garden-ma-il-match-per-il-titolo-non-sara-televisivo/",
+      "title": {
+        "rendered": "WWE: Liv Morgan contro Bayley al Garden, ma il match per il titolo non sarà televisivo"
+      }
+    },
+    {
+      "date": "2026-12-17T21:45:05",
+      "link": "https://zonawrestling.net/wwe-salta-il-ritorno-di-logan-paul-al-madison-square-garden/",
+      "title": {
+        "rendered": "WWE: Salta il ritorno di Logan Paul al Madison Square Garden"
+      }
+    },
+    {
+      "date": "2026-12-17T18:55:14",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-auckland-17-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event Auckland 17.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-16T22:35:45",
+      "link": "https://zonawrestling.net/wwe-resa-dei-conti-tra-seth-rollins-e-royce-keys-in-uno-steel-cage-match-al-garden-ma-non-sara-in-tv/",
+      "title": {
+        "rendered": "WWE: Resa dei conti tra Seth Rollins e Royce Keys in uno Steel Cage Match, ma non sarà in TV"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "20261222055447-00-s1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-22T05:55:02+00:00",
+  "response": [
+    {
+      "date": "2026-12-22T03:26:30",
+      "link": "https://zonawrestling.net/raw-21-12-2026-happy-holidays/",
+      "title": {
+        "rendered": "Raw 21.12.2026 Happy Holidays"
+      }
+    },
+    {
+      "date": "2026-12-21T19:11:42",
+      "link": "https://zonawrestling.net/charlotte-flair-becky-lynch-e-diventata-tutto-quello-che-mi-accusava-di-essere/",
+      "title": {
+        "rendered": "Charlotte Flair: &#8220;Becky Lynch è diventata tutto quello che mi accusava di essere&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-21T15:36:29",
+      "link": "https://zonawrestling.net/wwe-raw-annunciati-becky-lynch-contro-roxanne-perez-e-aggiornamenti-sulle-condizioni-di-iyo-sky/",
+      "title": {
+        "rendered": "WWE: Raw, annunciati Becky Lynch contro Roxanne Perez e aggiornamenti sulle condizioni di IYO SKY"
+      }
+    },
+    {
+      "date": "2026-12-21T14:44:20",
+      "link": "https://zonawrestling.net/wwe-a-raw-adam-pearce-annuncera-il-futuro-del-titolo-intercontinentale-femminile-di-iyo-sky/",
+      "title": {
+        "rendered": "WWE: A Raw Adam Pearce annuncerà il futuro del titolo Intercontinentale femminile di IYO SKY"
+      }
+    },
+    {
+      "date": "2026-12-17T08:00:00",
+      "link": "https://zonawrestling.net/bayley-rilancio-o-sfidante-di-transizione/",
+      "title": {
+        "rendered": "Bayley, rilancio o sfidante di transizione?"
+      }
+    }
+  ]
+}
