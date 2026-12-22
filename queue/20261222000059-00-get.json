@@ -1,0 +1,1 @@
+{"action": "get", "path": "wp/v2/posts?search=Coliseo&status=publish,draft,future&context=edit&per_page=3&_fields=id,status,link,featured_media,date,title.raw"}
