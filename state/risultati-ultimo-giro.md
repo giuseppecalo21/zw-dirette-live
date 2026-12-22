@@ -1,18 +1,16 @@
 # Risultati automatici – ultimo giro
 
-Ora: 22/12/2026 12:50-12:57 (ora italiana). Canale: GitHub (create_post_image). Letture tramite GitHub.
+Ora: 22/12/2026 18:50 (ora italiana). Nessuna pubblicazione, quindi nessun canale usato. Letture tramite GitHub.
 
-## Pubblicati
-- CMLL Lunes Clásico 21.12.2026 (Fightful 22/12 06:35 UTC, modificato 06:41 UTC) – ID 388102, immagine 388101,
-  categorie 2 + 16187, autore 1, pubblicato: https://zonawrestling.net/risultati-cmll-lunes-clasico-21-12-2026/
-  Nota: l'invio ha restituito un timeout sulla creazione dell'articolo, ma la verifica sul sito mostra l'articolo
-  creato una sola volta, pubblicato e con immagine. Nessun rilancio.
+## Candidati (ultime 48 ore)
+L'elenco Fightful (con anti-cache, data in testa 22/12/2026) è identico a quello del giro delle 12:50:
+CMLL Lunes Clásico 21.12, WWE Raw 21.12, CMLL Domingo Familiar 20.12, CMLL Sábado de Coliseo 19.12,
+ATTACK! Mistletour 19 e 20.12, NJPW Road to Tokyo Dome 19-21.12, Greektown 19.12, wXw 19.12, NOAH 20.12,
+AAA Guerra de Titanes 19.12, AEW Worlds End 19.12, Wrestling Open 17.12 (oltre le 48 ore).
 
-## Saltati perché già presenti sul sito
-- WWE Raw 21.12, CMLL Domingo Familiar 20.12, CMLL Sábado de Coliseo 19.12, ATTACK! Mistletour 19 e 20.12,
-  NJPW Road to Tokyo Dome 19-21.12, Greektown 19.12, wXw 19.12, NOAH 20.12, AAA Guerra de Titanes 19.12,
-  AEW Worlds End 19.12, Wrestling Open 17.12 (oltre le 48 ore).
+## Esito
+- Tutti saltati perché già pubblicati su zonawrestling.net (verificato nei giri precedenti; CMLL Lunes Clásico 21.12 = ID 388102).
+- Nessun nuovo articolo su Fightful dopo le 12:50.
 
 ## Errori
-- Nessuno bloccante. Il clone locale era di nuovo in HEAD staccato (primo invio "push fallito"); risolto con checkout di main.
-- Per errore di procedura ho pubblicato con il canale GitHub invece che con lo scenario Make previsto dopo il 22/11: esito identico, nessun doppione.
+- Nessuno.
