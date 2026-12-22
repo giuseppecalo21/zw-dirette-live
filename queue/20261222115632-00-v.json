@@ -1,0 +1,1 @@
+{"action": "get", "path": "wp/v2/posts?search=Lunes+Cl%C3%A1sico+21.12&status=publish,draft,pending,future&context=edit&per_page=5&_fields=id,status,author,link,featured_media,categories,date,title.raw,tags"}
