@@ -1,0 +1,19 @@
+{
+  "file": "20261222055651-01-t2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-22T05:57:06+00:00",
+  "response": [
+    {
+      "id": 470,
+      "count": 1048,
+      "name": "Becky Lynch"
+    },
+    {
+      "id": 15990,
+      "count": 1,
+      "name": "BECKY LYNCH+"
+    }
+  ]
+}
