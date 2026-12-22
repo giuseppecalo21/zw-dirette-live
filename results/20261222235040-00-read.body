@@ -256,7 +256,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797961858&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1797983455&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -987,7 +987,7 @@ gtag("config", "GT-MQP9FZ6");
         </div>                
                 <div class="ad-sidebar-portrait"></div>
 
-                <div class="widget-title the-global-title"><div class="the-subtitle"><h3>RESULTS</h3></div></div><div class="results sidebar-list"><ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-21-2026-sky-team-vs-infernales-galeon-fantasma-xelhua-more/">CMLL Lunes Clásico Results (12/21/2026): Sky Team vs. Infernales, Galeón Fantasma, Xelhua, More</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more/">WWE Raw Results (12/21/2026): Roxanne Perez vs. Becky Lynch, Bloodline Appears, Iyo Sky Update, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/">CMLL Domingo Familiar Results (12/20/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/">CMLL Sábado De Coliseo Results (12/19/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/attack-under-the-mistletour-night-two-results-12-20/">ATTACK! Under The Mistletour Night Two Results (12/20)</a> <span class="date">December 21, 2026 </span></li></ul></div>            </div><!-- /sidebar-container -->
+                <div class="widget-title the-global-title"><div class="the-subtitle"><h3>RESULTS</h3></div></div><div class="results sidebar-list"><ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19/">GCW Highest In The Room 5 Results (12/19)</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-21-2026-sky-team-vs-infernales-galeon-fantasma-xelhua-more/">CMLL Lunes Clásico Results (12/21/2026): Sky Team vs. Infernales, Galeón Fantasma, Xelhua, More</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more/">WWE Raw Results (12/21/2026): Roxanne Perez vs. Becky Lynch, Bloodline Appears, Iyo Sky Update, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/">CMLL Domingo Familiar Results (12/20/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/">CMLL Sábado De Coliseo Results (12/19/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More</a> <span class="date">December 21, 2026 </span></li></ul></div>            </div><!-- /sidebar-container -->
 
                         <div class="latest-posts-container">
                 <div class="latest-posts-list-container">
@@ -996,6 +996,27 @@ gtag("config", "GT-MQP9FZ6");
                     </div>
 
                     <div class="latest-posts-list">
+
+                        
+                            <div class="latest-post-item">
+                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19/">
+                                        <div class="image-container">
+                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/22132002/HZrLrMIWcAA26vG.jpg-768x432.webp"
+                                                alt="GCW Highest In The Room 5 Results (12/19)">
+                                        </div>
+                                    </a>
+                                
+                                <div class="featured-text">
+                                    <div class="title"><a
+                                            href="https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19/">GCW Highest In The Room 5 Results (12/19)</a>
+                                    </div>
+                                    <div class="post-excerpt">Game Changer Wrestling held its GCW Highest In The Room 5 event...</div>
+                                    <div class="post-meta">
+                                        <span class="post-date">December 22, 2026 1:20 pm</span>
+                                                                                    | <span class="post-author">By Jeremy Lambert</span>
+                                                                            </div>
+                                </div>
+                            </div><!-- /latest-post-item -->
 
                         
                             <div class="latest-post-item">
@@ -1292,36 +1313,15 @@ gtag("config", "GT-MQP9FZ6");
                             </div><!-- /latest-post-item -->
 
                         
-                            <div class="latest-post-item">
-                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more/">
-                                        <div class="image-container">
-                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/18193821/938418197_1761569305685947_9192783598709963485_n.png.jpeg"
-                                                alt="AEW Worlds End Results (12/19/2026): Kyle Fletcher vs MJF in a Ladder Match, C2 Finals, Mercedes Moné vs. Starlight Kid, More">
-                                        </div>
-                                    </a>
-                                
-                                <div class="featured-text">
-                                    <div class="title"><a
-                                            href="https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more/">AEW Worlds End Results (12/19/2026): Kyle Fletcher vs MJF in a Ladder Match, C2 Finals, Mercedes Moné vs. Starlight Kid, More</a>
-                                    </div>
-                                    <div class="post-excerpt">Full results for the December 19, 2026, edition of AEW Worlds End...</div>
-                                    <div class="post-meta">
-                                        <span class="post-date">December 19, 2026 12:30 pm</span>
-                                                                                    | <span class="post-author">By Luis Pulido</span>
-                                                                            </div>
-                                </div>
-                            </div><!-- /latest-post-item -->
-
-                        
                     </div><!-- /latest-posts-list -->
 
                     <div class="pagination">
                         <span aria-current="page" class="page-numbers current">1</span>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202612221850&#038;zwts=20261222175057">2</a>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=3&#038;nocache=202612221850&#038;zwts=20261222175057">3</a>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;zwts=20261222235055">2</a>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=3&#038;zwts=20261222235055">3</a>
 <span class="page-numbers dots">&hellip;</span>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=948&#038;nocache=202612221850&#038;zwts=20261222175057">948</a>
-<a class="next page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202612221850&#038;zwts=20261222175057">>></a>                    </div>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=948&#038;zwts=20261222235055">948</a>
+<a class="next page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;zwts=20261222235055">>></a>                    </div>
 
                 </div><!-- /list-container -->
             </div><!-- /posts-container -->
@@ -1349,7 +1349,7 @@ gtag("config", "GT-MQP9FZ6");
 	<div class="the-subtitle"><h3>LATEST WRESTLING PODCAST</h3></div>
 </div>
 <div class="sidebar-single">
-	<div class="latest-wrestling-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/946-is-the-new-temu-bloodline-in-the-weeds-12-22-26/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/vqgM4-yW7HA/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
+	<div class="latest-wrestling-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/kendal-grey-defends-against-thea-hail-on-wwe-nxt-12-22-2026-full-show-review-results/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/HGqHLbvVRUE/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
 </div><div class="clearfix"></div></div><!-- .widget /--><div id="block-115" class="container-wrapper widget widget_block"><div class="widget-title the-global-title">
 	<div class="the-subtitle"><h3>LATEST THE HUMP</h3></div>
 </div>
@@ -1364,7 +1364,7 @@ gtag("config", "GT-MQP9FZ6");
 <div class="the-subtitle"><h3>RESULTS</h3></div>
 </div>
 <div class="sidebar-list">
-<ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-21-2026-sky-team-vs-infernales-galeon-fantasma-xelhua-more/">CMLL Lunes Clásico Results (12/21/2026): Sky Team vs. Infernales, Galeón Fantasma, Xelhua, More</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more/">WWE Raw Results (12/21/2026): Roxanne Perez vs. Becky Lynch, Bloodline Appears, Iyo Sky Update, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/">CMLL Domingo Familiar Results (12/20/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/">CMLL Sábado De Coliseo Results (12/19/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/attack-under-the-mistletour-night-two-results-12-20/">ATTACK! Under The Mistletour Night Two Results (12/20)</a> <span class="date">December 21, 2026 </span></li></ul>
+<ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19/">GCW Highest In The Room 5 Results (12/19)</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-21-2026-sky-team-vs-infernales-galeon-fantasma-xelhua-more/">CMLL Lunes Clásico Results (12/21/2026): Sky Team vs. Infernales, Galeón Fantasma, Xelhua, More</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more/">WWE Raw Results (12/21/2026): Roxanne Perez vs. Becky Lynch, Bloodline Appears, Iyo Sky Update, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more/">CMLL Domingo Familiar Results (12/20/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More</a> <span class="date">December 21, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/">CMLL Sábado De Coliseo Results (12/19/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More</a> <span class="date">December 21, 2026 </span></li></ul>
 </div>
 <div class="clearfix"></div></div><!-- .widget /-->						</div><!-- .theiaStickySidebar /-->
 					</aside><!-- .sidebar /-->
@@ -1491,7 +1491,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/results/?nocache=202612221850&amp;zwts=20261222175057"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/results/?zwts=20261222235055"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -1515,7 +1515,7 @@ gtag("config", "GT-MQP9FZ6");
 		</div><!-- .tie-popup-container /-->
 	</div><!-- .tie-popup /-->
 	<style type="text/css" data-ctf-style="3">.ctf-feed-3 .ctf-tweet-actions a{font-size:12px!important;}.ctf-feed-3 .ctf-quoted-tweet{font-size:20px!important;}.ctf-feed-3 .ctf-twitterlink{font-size:9px!important;}.ctf-feed-3.ctf-regular-style .ctf-item, .ctf-feed-3 .ctf-header{border-bottom:1px solid #DDD!important;}</style><script id="patreon-wordpress-js-js" src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/js/app.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
-<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612220550"></script>
+<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612221150"></script>
 <script id="tie-scripts-js-extra">
 var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.php","is_side_aside_light":"","is_taqyeem_active":"","is_sticky_video":"","mobile_menu_top":"","mobile_menu_active":"area_1","mobile_menu_parent":"","lightbox_all":"true","lightbox_gallery":"true","lightbox_skin":"dark","lightbox_thumb":"horizontal","lightbox_arrows":"true","is_singular":"1","autoload_posts":"","reading_indicator":"true","lazyload":"","select_share":"true","select_share_twitter":"true","select_share_facebook":"true","select_share_linkedin":"","select_share_email":"","facebook_app_id":"5303202981","twitter_username":"","responsive_tables":"true","ad_blocker_detector":"","sticky_behavior":"default","sticky_desktop":"true","sticky_mobile":"true","sticky_mobile_behavior":"default","ajax_loader":"\u003Cdiv class=\"loader-overlay\"\u003E\n\t\t\t\t\u003Cdiv class=\"spinner\"\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce1\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce2\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce3\"\u003E \u003C/div\u003E\n\t\t\t\t\u003C/div\u003E\n\t\t\t\u003C/div\u003E","type_to_search":"","lang_no_results":"Nothing Found","sticky_share_mobile":"true","sticky_share_post":"","sticky_share_post_menu":""};
 //# sourceURL=tie-scripts-js-extra
@@ -1566,5 +1566,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-22 12:50:59 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-22 18:50:56 by W3 Total Cache
 -->
