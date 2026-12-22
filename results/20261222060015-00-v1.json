@@ -1,0 +1,24 @@
+{
+  "file": "20261222060015-00-v1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-22T06:00:29+00:00",
+  "response": [
+    {
+      "id": 388058,
+      "date": "2026-12-22T06:59:33",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-raw-21-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE Raw 21.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388059,
+      "categories": [
+        2,
+        53
+      ]
+    }
+  ]
+}
