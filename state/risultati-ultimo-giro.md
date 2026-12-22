@@ -1,16 +1,17 @@
 # Risultati automatici – ultimo giro
 
-Ora: 22/12/2026 18:50 (ora italiana). Nessuna pubblicazione, quindi nessun canale usato. Letture tramite GitHub.
+Ora: 23/12/2026 00:50 (ora italiana). Canale di pubblicazione: Make (scenario 9888949). Letture tramite GitHub.
 
 ## Candidati (ultime 48 ore)
-L'elenco Fightful (con anti-cache, data in testa 22/12/2026) è identico a quello del giro delle 12:50:
-CMLL Lunes Clásico 21.12, WWE Raw 21.12, CMLL Domingo Familiar 20.12, CMLL Sábado de Coliseo 19.12,
-ATTACK! Mistletour 19 e 20.12, NJPW Road to Tokyo Dome 19-21.12, Greektown 19.12, wXw 19.12, NOAH 20.12,
-AAA Guerra de Titanes 19.12, AEW Worlds End 19.12, Wrestling Open 17.12 (oltre le 48 ore).
+Elenco Fightful (con anti-cache, data in testa 22/12/2026): nuovo rispetto al giro delle 18:50 solo
+GCW Highest In The Room 5 (show del 19.12, pubblicato da Fightful il 22.12 alle 18:20 UTC).
+Gli altri (CMLL Lunes Clásico 21.12, WWE Raw 21.12, CMLL Domingo Familiar 20.12, CMLL Sábado de Coliseo 19.12,
+ATTACK! Mistletour 19 e 20.12, NJPW Road to Tokyo Dome 19-21.12, Greektown, wXw, NOAH, AAA Guerra de Titanes)
+sono già pubblicati su zonawrestling.net.
 
 ## Esito
-- Tutti saltati perché già pubblicati su zonawrestling.net (verificato nei giri precedenti; CMLL Lunes Clásico 21.12 = ID 388102).
-- Nessun nuovo articolo su Fightful dopo le 12:50.
+- GCW Highest In The Room 5: PUBBLICATO, ID 388127, https://zonawrestling.net/risultati-gcw-highest-in-the-room-5-2026/
+  (autore 1, immagine 388128, categorie Risultati + GCW; retrodatato al 20/12/2026 22:00 perché uscito su Fightful 3 giorni dopo lo show).
 
 ## Errori
 - Nessuno.
