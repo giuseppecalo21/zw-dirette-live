@@ -1,0 +1,19 @@
+{
+  "file": "20261222115234-03-t-averno.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-22T11:52:54+00:00",
+  "response": [
+    {
+      "id": 224,
+      "count": 37,
+      "name": "AVERNO"
+    },
+    {
+      "id": 1879,
+      "count": 1,
+      "name": "HIJOS DE L'AVERNO"
+    }
+  ]
+}
