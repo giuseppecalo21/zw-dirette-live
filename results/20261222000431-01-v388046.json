@@ -1,0 +1,22 @@
+{
+  "file": "20261222000431-01-v388046.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-22T00:04:46+00:00",
+  "response": {
+    "id": 388046,
+    "date": "2026-12-22T01:02:49",
+    "status": "publish",
+    "link": "https://zonawrestling.net/risultati-cmll-domingo-familiar-20-12-2026/",
+    "title": {
+      "raw": "RISULTATI: CMLL Domingo Familiar 20.12.2026"
+    },
+    "author": 1,
+    "featured_media": 388045,
+    "categories": [
+      16187,
+      2
+    ]
+  }
+}

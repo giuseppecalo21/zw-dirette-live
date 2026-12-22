@@ -1,0 +1,22 @@
+{
+  "file": "20261222000431-02-v388048.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-22T00:04:47+00:00",
+  "response": {
+    "id": 388048,
+    "date": "2026-12-22T01:03:55",
+    "status": "publish",
+    "link": "https://zonawrestling.net/risultati-attack-under-the-mistletour-2026-seconda-serata/",
+    "title": {
+      "raw": "RISULTATI: ATTACK! Under The Mistletour 2026, seconda serata"
+    },
+    "author": 1,
+    "featured_media": 388047,
+    "categories": [
+      52,
+      2
+    ]
+  }
+}

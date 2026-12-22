@@ -1,0 +1,22 @@
+{
+  "file": "20261222000431-00-v388044.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-22T00:04:46+00:00",
+  "response": {
+    "id": 388044,
+    "date": "2026-12-21T02:00:00",
+    "status": "publish",
+    "link": "https://zonawrestling.net/risultati-cmll-sabado-de-coliseo-19-12-2026/",
+    "title": {
+      "raw": "RISULTATI: CMLL Sábado de Coliseo 19.12.2026"
+    },
+    "author": 1,
+    "featured_media": 388043,
+    "categories": [
+      16187,
+      2
+    ]
+  }
+}
