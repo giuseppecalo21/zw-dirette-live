@@ -1,0 +1,20 @@
+{
+  "file": "20261222115413-00-risultato-1.json",
+  "action": "create_post_image",
+  "http_status": 0,
+  "ok": false,
+  "processed_at": "2026-12-22T11:55:23+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 388101,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/12/22/risultati-cmll-lunes-clasico-21-12-2026.png"
+    },
+    "post": {
+      "error": "creazione articolo HTTP 0",
+      "response": {
+        "error": "The read operation timed out"
+      }
+    }
+  }
+}
