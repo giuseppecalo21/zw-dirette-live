@@ -1,0 +1,29 @@
+{
+  "file": "20261223175246-07-q8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T17:53:10+00:00",
+  "response": [
+    {
+      "id": 17978,
+      "count": 8,
+      "name": "#NWAPowerrr"
+    },
+    {
+      "id": 13715,
+      "count": 9,
+      "name": "NWA Empowerrr"
+    },
+    {
+      "id": 11428,
+      "count": 313,
+      "name": "NWA Powerrr"
+    },
+    {
+      "id": 11429,
+      "count": 17,
+      "name": "Powerrr"
+    }
+  ]
+}
