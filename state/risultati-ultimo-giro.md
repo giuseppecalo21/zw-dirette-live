@@ -1,17 +1,19 @@
 # Risultati automatici – ultimo giro
 
-Ora: 23/12/2026 00:50 (ora italiana). Canale di pubblicazione: Make (scenario 9888949). Letture tramite GitHub.
+Ora: 23/12/2026 07:00 (ora italiana). Canale di pubblicazione: GitHub (create_post_image). Letture tramite GitHub.
+Nota: per data andava usato prima lo scenario Make; in questo giro è stato usato direttamente il canale GitHub (esito identico: autore 1, immagine, pubblicato).
 
 ## Candidati (ultime 48 ore)
-Elenco Fightful (con anti-cache, data in testa 22/12/2026): nuovo rispetto al giro delle 18:50 solo
-GCW Highest In The Room 5 (show del 19.12, pubblicato da Fightful il 22.12 alle 18:20 UTC).
-Gli altri (CMLL Lunes Clásico 21.12, WWE Raw 21.12, CMLL Domingo Familiar 20.12, CMLL Sábado de Coliseo 19.12,
-ATTACK! Mistletour 19 e 20.12, NJPW Road to Tokyo Dome 19-21.12, Greektown, wXw, NOAH, AAA Guerra de Titanes)
-sono già pubblicati su zonawrestling.net.
+Elenco Fightful (anti-cache, data in testa 23/12/2026). Nuovi rispetto al giro delle 00:50:
+- WWE NXT 22.12 (Fightful 23.12 00:15 UTC, ultima modifica 04:30 UTC)
+- MLW Fusion 17.12 (Fightful 23.12 01:00 UTC)
+- CMLL Martes de Arena México 22.12 (Fightful 23.12 04:45 UTC, ultima modifica 04:59 UTC)
+Gli altri dell'elenco sono già pubblicati su zonawrestling.net.
 
 ## Esito
-- GCW Highest In The Room 5: PUBBLICATO, ID 388127, https://zonawrestling.net/risultati-gcw-highest-in-the-room-5-2026/
-  (autore 1, immagine 388128, categorie Risultati + GCW; retrodatato al 20/12/2026 22:00 perché uscito su Fightful 3 giorni dopo lo show).
+- WWE NXT 22.12.2026: PUBBLICATO, ID 388146, https://zonawrestling.net/risultati-wwe-nxt-22-12-2026/ (autore 1, immagine 388145, Risultati + WWE). Dettagli integrati dalla diretta live del sito (388131).
+- MLW Fusion 17.12.2026: PUBBLICATO, ID 388144, https://zonawrestling.net/risultati-mlw-fusion-17-12-2026/ (autore 1, immagine 388143, Risultati + MLW; retrodatato al 18/12/2026 19:00 perché uscito su Fightful 5 giorni dopo la messa in onda). L'invio è andato in timeout ma l'articolo risultava creato: nessun rilancio.
+- CMLL Martes de Arena México 22.12.2026: RINVIATO al prossimo giro (ultima modifica Fightful meno di 90 minuti prima).
 
 ## Errori
-- Nessuno.
+- Nessuno (solo il timeout sopra, senza conseguenze).
