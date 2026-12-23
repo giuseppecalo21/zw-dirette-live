@@ -1,0 +1,31 @@
+{
+  "file": "20261223175636-00-v.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T17:56:50+00:00",
+  "response": [
+    {
+      "id": 388183,
+      "date": "2026-12-20T12:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-19-12-2026/",
+      "title": {
+        "raw": "RISULTATI: NWA Powerrr 19.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388184,
+      "categories": [
+        11907,
+        2
+      ],
+      "tags": [
+        11832,
+        14672,
+        264,
+        11428,
+        13261
+      ]
+    }
+  ]
+}
