@@ -1,14 +1,15 @@
 # Risultati automatici – ultimo giro
 
-Ora: 23/12/2026 18:57 (ora italiana). Canale di pubblicazione: Make (scenario 9888949). Letture tramite GitHub.
+Ora: 24/12/2026 00:55 (ora italiana). Canale di pubblicazione: nessuno usato (niente da pubblicare). Letture tramite GitHub.
 
 ## Candidati (ultime 48 ore)
-Elenco Fightful (anti-cache, data in testa 23/12/2026). Unico nuovo rispetto ai giri precedenti:
-- NWA Powerrr 19.12 (Fightful 23.12 16:09 UTC, pubblicato con 4 giorni di ritardo)
-Gli altri dell'elenco (CMLL Martes 22.12, NXT 22.12, MLW Fusion 17.12, Lunes Clásico 21.12, Raw 21.12, GCW, ATTACK!, NJPW, NOAH, Greektown, wXw, CMLL 19-20.12) sono già pubblicati su zonawrestling.net.
+Elenco Fightful (anti-cache, data in testa 23/12/2026): identico al giro delle 18:57.
+NWA Powerrr 19.12, CMLL Martes 22.12, MLW Fusion 17.12, NXT 22.12, GCW 19.12, Lunes Clásico 21.12, Raw 21.12,
+CMLL 19-20.12, ATTACK!, NJPW 21.12, Greektown, wXw, NOAH 20.12: tutti già pubblicati su zonawrestling.net.
+AEW Dynamite 23.12 non ancora presente su Fightful (show in corso).
 
 ## Esito
-- NWA Powerrr 19.12.2026: PUBBLICATO, ID 388183, https://zonawrestling.net/risultati-nwa-powerrr-19-12-2026/ (autore 1, immagine 388184, Risultati + NWA, 5 tag, retrodatato al 20/12/2026 12:00 come le puntate precedenti).
+- Nessun articolo pubblicato.
 
 ## Errori
-- Nessuno.
+- Il clone locale era in "detached HEAD": il primo `zw.py read` è fallito con "push fallito". Risolto con checkout di main.
