@@ -1,0 +1,37 @@
+{
+  "file": "20261223060051-00-risultato-1.json",
+  "action": "create_post_image",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-23T06:02:00+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 388145,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/12/23/risultati-wwe-nxt-22-12-2026.png"
+    },
+    "post": {
+      "id": 388146,
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-22-12-2026/",
+      "slug": "risultati-wwe-nxt-22-12-2026",
+      "date": "2026-12-23T07:01:36",
+      "featured_media": 388145,
+      "categories": [
+        2,
+        53
+      ],
+      "tags": [
+        297,
+        13791,
+        17466,
+        16787,
+        18428,
+        14835,
+        15448,
+        15923
+      ],
+      "title": "RISULTATI: WWE NXT 22.12.2026"
+    }
+  }
+}
