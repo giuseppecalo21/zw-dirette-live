@@ -1,0 +1,12 @@
+{
+  "file": "20261223013636-00-fetch-cageside-post.json",
+  "action": "fetch",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T01:36:49+00:00",
+  "response": {
+    "bytes": 392752,
+    "content_type": "text/html; charset=utf-8"
+  },
+  "body_file": "20261223013636-00-fetch-cageside-post.body"
+}
