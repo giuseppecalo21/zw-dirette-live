@@ -1,0 +1,44 @@
+{
+  "file": "20261223115259-03-p4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T11:53:18+00:00",
+  "response": [
+    {
+      "date": "2026-12-22T21:09:27",
+      "link": "https://zonawrestling.net/njpw-wrestle-kingdom-21-in-diretta-anche-su-myaew/",
+      "title": {
+        "rendered": "NJPW: Wrestle Kingdom 21 in diretta anche su MyAEW"
+      }
+    },
+    {
+      "date": "2026-12-20T05:57:27",
+      "link": "https://zonawrestling.net/risultati-aew-worlds-end-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Worlds End 2026"
+      }
+    },
+    {
+      "date": "2026-12-18T08:21:34",
+      "link": "https://zonawrestling.net/dynamite-16-12-2026-le-semifinali-sono-servite/",
+      "title": {
+        "rendered": "Dynamite/Collision 16.12.2026 Le semifinali sono servite"
+      }
+    },
+    {
+      "date": "2026-12-17T09:48:29",
+      "link": "https://zonawrestling.net/aew-torna-la-casino-battle-royale-a-worlds-end/",
+      "title": {
+        "rendered": "AEW: Torna la Casino Battle Royale a Worlds End"
+      }
+    },
+    {
+      "date": "2026-12-16T12:54:40",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-15-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Martes de Arena México 15.12.2026"
+      }
+    }
+  ]
+}

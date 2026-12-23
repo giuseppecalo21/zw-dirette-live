@@ -1,0 +1,14 @@
+{
+  "file": "20261223115259-08-t3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T11:53:26+00:00",
+  "response": [
+    {
+      "id": 13814,
+      "count": 29,
+      "name": "HECHICERO"
+    }
+  ]
+}
