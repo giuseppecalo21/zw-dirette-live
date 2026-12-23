@@ -1,0 +1,22 @@
+{
+  "file": "20261223175326-00-p1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T17:53:39+00:00",
+  "response": [
+    {
+      "id": 387762,
+      "content": {
+        "raw": "<!-- wp:paragraph -->\n<p>Nuova puntata di <strong>NWA Powerrr</strong>, andata in onda il 12 dicembre 2026 su <strong>Comet TV</strong>. <strong>Axton Ray</strong> e <strong>Damian Fenrir</strong> vincono il match a quattro coppie e diventano primi sfidanti all'NWA United States Tag Team Title; vittorie anche per i <strong>Wrestling Machines</strong>, <strong>Pretty Boy Smooth</strong> e <strong>Kylie Paige</strong>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Tutti i risultati di NWA Powerrr</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>I <strong>Wrestling Machines</strong> (<strong>Slade</strong> e <strong>Mike Mondo</strong>) battono i <strong>Live Danger</strong> (<strong>Danger Ross</strong> e <strong>LiveWire Charlie</strong>)</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><strong>Pretty Boy Smooth</strong> batte <strong>Da Pope</strong></li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li>Match a quattro coppie per diventare primi sfidanti all'NWA United States Tag Team Title: <strong>Axton Ray</strong> e <strong>Damian Fenrir</strong> battono gli <strong>Stone Hawk</strong> (<strong>Frank Stone</strong> e <strong>Myles Hawkins</strong>), la <strong>McCord Collection</strong> (<strong>Bonez</strong> e <strong>Frank</strong>) e i <strong>Jack N' Eddie</strong> (<strong>Jack Valors</strong> e <strong>Eddie Grayson</strong>)</li>\n<!-- /wp:list-item -->\n<!-- wp:list-item -->\n<li><strong>Kylie Paige</strong> batte <strong>Kenzie Paige</strong></li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Axton Ray e Damian Fenrir primi sfidanti al titolo di coppia</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><strong>Axton Ray</strong> e <strong>Damian Fenrir</strong> si prendono la prossima occasione all'NWA United States Tag Team Title superando <strong>Stone Hawk</strong>, <strong>McCord Collection</strong> e <strong>Jack N' Eddie</strong>. Nella <a href=\"https://zonawrestling.net/risultati-nwa-powerrr-05-12-2026/\">puntata del 5 dicembre</a> gli <strong>Hardway</strong> (<strong>Jack Vaughn</strong> e <strong>Dalton McKenzie</strong>) avevano conservato la cintura per squalifica contro <strong>Lockjaw Drake</strong> e <strong>Buster</strong>.</p>\n<!-- /wp:paragraph -->"
+      },
+      "categories": [
+        11907,
+        2
+      ],
+      "tags": [
+        264
+      ]
+    }
+  ]
+}
