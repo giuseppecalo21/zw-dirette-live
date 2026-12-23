@@ -1,0 +1,54 @@
+{
+  "file": "20261223022321-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T02:23:45+00:00",
+  "response": {
+    "status": "live",
+    "new_items": [
+      {
+        "id": 470,
+        "title": "NXT Championship: Grayson Waller (c) vs. Mason Rook",
+        "type": "match",
+        "winner": "Grayson Waller per schienamento (rolling thunder Stunner) – mantiene il titolo",
+        "label": "Match",
+        "source": "",
+        "ref": "nxt-2026-12-22-waller-rook",
+        "time_hm": "03:20",
+        "iso_date": "2026-12-23T02:20:59Z",
+        "iso_mod": "2026-12-23T02:20:59Z",
+        "mod": 1797992459,
+        "html_card": "\t\t<article id=\"update-470\" class=\"zw-live-card zw-type-match\" data-update-id=\"470\">\n\t\t\t<header class=\"zw-live-card-header\">\n\t\t\t\t<span class=\"zw-badge zw-badge-match\">Match</span>\n\t\t\t\t<time class=\"zw-live-time\" datetime=\"2026-12-23T02:20:59Z\">03:20</time>\n\t\t\t</header>\n\t\t\t\t\t\t\t<h3 class=\"zw-live-card-title\">NXT Championship: Grayson Waller (c) vs. Mason Rook</h3>\n\t\t\t\t\t\t<div class=\"zw-live-card-body\">\n\t\t\t\t<p>Dopo un video che riassume la rivalità, Mason Rook ottiene la rivincita che si era guadagnato con l'inganno. Waller piazza presto una Stunner, ma Rook usa la stazza: lo intercetta al volo con una gomitata, lo manda contro il paletto e fuori dal ring lo colpisce con una Bossman Slam. Il campione resiste a una Blue Thunder Driver, a una jackhammer e a una Doctor Bomb, salvandosi con la mano sulle corde.</p>\n<p>Rook prova anche una Spanish Fly dall'angolo, ma alla fine Waller trova lo spiraglio giusto: rolling thunder, Stunner e schienamento.</p>\n\t\t\t</div>\n\t\t\t\t\t\t\t<footer class=\"zw-live-card-winner\">\n\t\t\t\t\t<span class=\"zw-winner-label\">Esito</span>\n\t\t\t\t\t<span class=\"zw-winner-text\">Grayson Waller per schienamento (rolling thunder Stunner) – mantiene il titolo</span>\n\t\t\t\t</footer>\n\t\t\t\t\t\t\t\t</article>\n\t\t",
+        "raw_text": "Dopo un video che riassume la rivalità, Mason Rook ottiene la rivincita che si era guadagnato con l'inganno. Waller piazza presto una Stunner, ma Rook usa la stazza: lo intercetta al volo con una gomitata, lo manda contro il paletto e fuori dal ring lo colpisce con una Bossman Slam. Il campione resiste a una Blue Thunder Driver, a una jackhammer e a una Doctor Bomb, salvandosi con la mano sulle corde.Rook prova anche una Spanish Fly dall'angolo, ma alla fine Waller trova lo spiraglio giusto: rolling thunder, Stunner e schienamento."
+      },
+      {
+        "id": 469,
+        "title": "Saquon Shugars, il Grinch di NXT",
+        "type": "promo",
+        "winner": "",
+        "label": "Promo",
+        "source": "",
+        "ref": "nxt-2026-12-22-shugars-promo",
+        "time_hm": "03:03",
+        "iso_date": "2026-12-23T02:03:50Z",
+        "iso_mod": "2026-12-23T02:03:50Z",
+        "mod": 1797991430,
+        "html_card": "\t\t<article id=\"update-469\" class=\"zw-live-card zw-type-promo\" data-update-id=\"469\">\n\t\t\t<header class=\"zw-live-card-header\">\n\t\t\t\t<span class=\"zw-badge zw-badge-promo\">Promo</span>\n\t\t\t\t<time class=\"zw-live-time\" datetime=\"2026-12-23T02:03:50Z\">03:03</time>\n\t\t\t</header>\n\t\t\t\t\t\t\t<h3 class=\"zw-live-card-title\">Saquon Shugars, il Grinch di NXT</h3>\n\t\t\t\t\t\t<div class=\"zw-live-card-body\">\n\t\t\t\t<p>Va in onda un promo di Saquon Shugars, che ripercorre il suo anno: non riesce a sentirsi allegro per le feste, perché è l'unico vero Grinch di questa compagnia. E il Grinch si prepara a rubare il titolo di NXT: \"Quando me lo metterò sulla spalla, non lo rivedrete mai più\".</p>\n\t\t\t</div>\n\t\t\t\t\t\t\t\t</article>\n\t\t",
+        "raw_text": "Va in onda un promo di Saquon Shugars, che ripercorre il suo anno: non riesce a sentirsi allegro per le feste, perché è l'unico vero Grinch di questa compagnia. E il Grinch si prepara a rubare il titolo di NXT: \"Quando me lo metterò sulla spalla, non lo rivedrete mai più\"."
+      }
+    ],
+    "edited": [],
+    "ids": [
+      470,
+      469,
+      468,
+      467,
+      466,
+      465,
+      464
+    ],
+    "total": 7,
+    "server_time": 1797992625
+  }
+}
