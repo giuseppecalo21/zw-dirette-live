@@ -1,0 +1,20 @@
+{
+  "file": "20261223055739-00-risultato-2.json",
+  "action": "create_post_image",
+  "http_status": 0,
+  "ok": false,
+  "processed_at": "2026-12-23T05:58:35+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 388143,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2026/12/23/risultati-mlw-fusion-17-12-2026.webp"
+    },
+    "post": {
+      "error": "creazione articolo HTTP 0",
+      "response": {
+        "error": "The read operation timed out"
+      }
+    }
+  }
+}
