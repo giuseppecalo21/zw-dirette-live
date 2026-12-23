@@ -1,0 +1,44 @@
+{
+  "file": "20261223055423-01-p10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T05:54:41+00:00",
+  "response": [
+    {
+      "date": "2026-12-23T03:39:56",
+      "link": "https://zonawrestling.net/nxt-22-12-2026-ladro-di-un-samoano-consegna-quella-cintura-al-legittimo-proprietario/",
+      "title": {
+        "rendered": "NXT 22.12.2026 Ladro di un samoano, consegna quella cintura al legittimo proprietario"
+      }
+    },
+    {
+      "date": "2026-12-21T21:32:50",
+      "link": "https://zonawrestling.net/natalya-kelani-jordan-ha-vinto-perche-i-fan-lhanno-voluta/",
+      "title": {
+        "rendered": "Natalya: &#8220;Kelani Jordan ha vinto perché i fan l&#8217;hanno voluta&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-19T20:56:46",
+      "link": "https://zonawrestling.net/wwe-cody-rhodes-verso-il-primo-match-a-nxt-dal-2014-in-coppia-con-zilla-fatu/",
+      "title": {
+        "rendered": "WWE: Cody Rhodes verso il primo match a NXT dal 2014, in coppia con Zilla Fatu"
+      }
+    },
+    {
+      "date": "2026-12-17T16:57:10",
+      "link": "https://zonawrestling.net/jonathan-coachman-la-wwe-ha-truccato-il-voto-del-john-cena-classic/",
+      "title": {
+        "rendered": "Jonathan Coachman: &#8220;La WWE ha truccato il voto del John Cena Classic&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-17T10:35:59",
+      "link": "https://zonawrestling.net/foto-cody-rhodes-charlotte-flair-personaggi-marvel-worlds-collide/",
+      "title": {
+        "rendered": "FOTO: Cody, Charlotte e le altre star WWE nei panni dei personaggi Marvel a Worlds Collide"
+      }
+    }
+  ]
+}

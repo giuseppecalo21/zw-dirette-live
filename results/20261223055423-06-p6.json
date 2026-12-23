@@ -1,0 +1,44 @@
+{
+  "file": "20261223055423-06-p6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T05:54:56+00:00",
+  "response": [
+    {
+      "date": "2026-12-23T03:39:56",
+      "link": "https://zonawrestling.net/nxt-22-12-2026-ladro-di-un-samoano-consegna-quella-cintura-al-legittimo-proprietario/",
+      "title": {
+        "rendered": "NXT 22.12.2026 Ladro di un samoano, consegna quella cintura al legittimo proprietario"
+      }
+    },
+    {
+      "date": "2026-12-23T02:07:27",
+      "link": "https://zonawrestling.net/diretta-live-wwe-nxt-del-22-12-2026/",
+      "title": {
+        "rendered": "DIRETTA LIVE: WWE NXT del 22.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-19T20:56:46",
+      "link": "https://zonawrestling.net/wwe-cody-rhodes-verso-il-primo-match-a-nxt-dal-2014-in-coppia-con-zilla-fatu/",
+      "title": {
+        "rendered": "WWE: Cody Rhodes verso il primo match a NXT dal 2014, in coppia con Zilla Fatu"
+      }
+    },
+    {
+      "date": "2026-12-18T10:47:56",
+      "link": "https://zonawrestling.net/kendal-grey-racconta-shawn-michaels-cerco-sempre-i-suoi-consigli-e-incredibile-poter-imparare-da-lui/",
+      "title": {
+        "rendered": "Kendal Grey racconta Shawn Michaels: &#8220;Cerco sempre i suoi consigli, è incredibile poter imparare da lui&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-17T17:04:18",
+      "link": "https://zonawrestling.net/wwe-tutti-gli-spoiler-delle-puntate-di-nxt-del-22-e-29-dicembre/",
+      "title": {
+        "rendered": "WWE: Tutti gli spoiler delle puntate di NXT del 22 e 29 dicembre"
+      }
+    }
+  ]
+}

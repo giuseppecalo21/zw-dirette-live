@@ -1,0 +1,44 @@
+{
+  "file": "20261223055423-03-p3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T05:54:47+00:00",
+  "response": [
+    {
+      "date": "2026-12-20T01:01:02",
+      "link": "https://zonawrestling.net/video-mlw-fusion-del-19-12-2026/",
+      "title": {
+        "rendered": "VIDEO: MLW Fusion del 19.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-13T01:01:07",
+      "link": "https://zonawrestling.net/video-mlw-fusion-del-12-12-2026/",
+      "title": {
+        "rendered": "VIDEO: MLW Fusion del 12.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-11T19:00:00",
+      "link": "https://zonawrestling.net/risultati-mlw-fusion-10-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: MLW Fusion 10.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-06T19:00:00",
+      "link": "https://zonawrestling.net/risultati-mlw-fusion-05-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: MLW Fusion 05.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-06T00:01:02",
+      "link": "https://zonawrestling.net/video-mlw-fusion-del-05-12-2026/",
+      "title": {
+        "rendered": "VIDEO: MLW Fusion del 05.12.2026"
+      }
+    }
+  ]
+}

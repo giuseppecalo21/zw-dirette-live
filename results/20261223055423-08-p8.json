@@ -1,0 +1,44 @@
+{
+  "file": "20261223055423-08-p8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T05:55:02+00:00",
+  "response": [
+    {
+      "date": "2026-12-23T03:39:56",
+      "link": "https://zonawrestling.net/nxt-22-12-2026-ladro-di-un-samoano-consegna-quella-cintura-al-legittimo-proprietario/",
+      "title": {
+        "rendered": "NXT 22.12.2026 Ladro di un samoano, consegna quella cintura al legittimo proprietario"
+      }
+    },
+    {
+      "date": "2026-12-17T17:04:18",
+      "link": "https://zonawrestling.net/wwe-tutti-gli-spoiler-delle-puntate-di-nxt-del-22-e-29-dicembre/",
+      "title": {
+        "rendered": "WWE: Tutti gli spoiler delle puntate di NXT del 22 e 29 dicembre"
+      }
+    },
+    {
+      "date": "2026-12-17T08:06:01",
+      "link": "https://zonawrestling.net/video-wwe-worlds-collide-doomsday-16-12-2026/",
+      "title": {
+        "rendered": "VIDEO: WWE Worlds Collide: Doomsday del 16.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-16T19:48:42",
+      "link": "https://zonawrestling.net/nxt-15-12-2026-mason-rook-non-e-un-uomo-del-popolo/",
+      "title": {
+        "rendered": "NXT 15.12.2026 Mason Rook non è un uomo del popolo"
+      }
+    },
+    {
+      "date": "2026-12-16T10:39:22",
+      "link": "https://zonawrestling.net/wwe-stephanie-vaquer-critica-la-compagnia-dopo-il-john-cena-classic/",
+      "title": {
+        "rendered": "WWE: Stephanie Vaquer critica la compagnia dopo il John Cena Classic"
+      }
+    }
+  ]
+}

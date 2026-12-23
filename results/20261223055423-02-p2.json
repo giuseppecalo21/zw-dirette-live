@@ -1,0 +1,44 @@
+{
+  "file": "20261223055423-02-p2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-23T05:54:44+00:00",
+  "response": [
+    {
+      "date": "2026-12-18T10:34:08",
+      "link": "https://zonawrestling.net/tna-shayna-baszler-non-basta-indi-hartwell-mantiene-il-knockouts-championship/",
+      "title": {
+        "rendered": "TNA: Shayna Baszler non basta, Indi Hartwell mantiene il Knockouts Championship"
+      }
+    },
+    {
+      "date": "2026-12-16T10:32:24",
+      "link": "https://zonawrestling.net/tna-shaul-guerrero-torna-nel-wrestling-annunciato-il-suo-ruolo-a-el-paso/",
+      "title": {
+        "rendered": "TNA: Shaul Guerrero torna nel wrestling, annunciato il suo ruolo a El Paso"
+      }
+    },
+    {
+      "date": "2026-12-12T18:55:55",
+      "link": "https://zonawrestling.net/risultati-house-of-glory-revelations-2026/",
+      "title": {
+        "rendered": "RISULTATI: House of Glory Revelations 2026"
+      }
+    },
+    {
+      "date": "2026-12-11T19:00:00",
+      "link": "https://zonawrestling.net/risultati-mlw-fusion-10-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: MLW Fusion 10.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-11T14:01:33",
+      "link": "https://zonawrestling.net/risultati-tna-impact-10-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: TNA iMPACT 10.12.2026"
+      }
+    }
+  ]
+}
