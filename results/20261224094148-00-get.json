@@ -1,0 +1,22 @@
+{
+  "file": "20261224094148-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-24T09:42:01+00:00",
+  "response": {
+    "id": 387101,
+    "status": "publish",
+    "content": {
+      "raw": "<p>Benvenuti alla diretta testuale di AEW Dynamite Winter is Coming, in onda dall’Arena Monterrey di Monterrey, in Messico. Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>",
+      "rendered": "<p>Benvenuti alla diretta testuale di AEW Dynamite Winter is Coming, in onda dall’Arena Monterrey di Monterrey, in Messico. Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>\n",
+      "protected": false,
+      "block_version": 0
+    },
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "footnotes": ""
+    }
+  }
+}
