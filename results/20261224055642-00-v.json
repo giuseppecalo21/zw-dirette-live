@@ -1,0 +1,24 @@
+{
+  "file": "20261224055642-00-v.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-24T05:56:55+00:00",
+  "response": [
+    {
+      "id": 388198,
+      "date": "2026-12-24T06:55:38",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-holiday-bash-23-12-2026/",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite Holiday Bash 23.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388199,
+      "categories": [
+        10805,
+        2
+      ]
+    }
+  ]
+}
