@@ -1,0 +1,2274 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="profile" href="https://gmpg.org/xfn/11" />
+	<script data-no-optimize="1" data-cfasync="false">!function(){"use strict";const t={adt_ei:{identityApiKey:"plainText",source:"url",type:"plaintext",priority:1},adt_eih:{identityApiKey:"sha256",source:"urlh",type:"hashed",priority:2},sh_kit:{identityApiKey:"sha256",source:"urlhck",type:"hashed",priority:3}},e=Object.keys(t);function i(t){return function(t){const e=t.match(/((?=([a-z0-9._!#$%+^&*()[\]<>-]+))\2@[a-z0-9._-]+\.[a-z0-9._-]+)/gi);return e?e[0]:""}(function(t){return t.replace(/\s/g,"")}(t.toLowerCase()))}!async function(){const n=new URL(window.location.href),o=n.searchParams;let a=null;const r=Object.entries(t).sort(([,t],[,e])=>t.priority-e.priority).map(([t])=>t);for(const e of r){const n=o.get(e),r=t[e];if(!n||!r)continue;const c=decodeURIComponent(n),d="plaintext"===r.type&&i(c),s="hashed"===r.type&&c;if(d||s){a={value:c,config:r};break}}if(a){const{value:t,config:e}=a;window.adthrive=window.adthrive||{},window.adthrive.cmd=window.adthrive.cmd||[],window.adthrive.cmd.push(function(){window.adthrive.identityApi({source:e.source,[e.identityApiKey]:t},({success:i,data:n})=>{i?window.adthrive.log("info","Plugin","detectEmails",`Identity API called with ${e.type} email: ${t}`,n):window.adthrive.log("warning","Plugin","detectEmails",`Failed to call Identity API with ${e.type} email: ${t}`,n)})})}!function(t,e){const i=new URL(e);t.forEach(t=>i.searchParams.delete(t)),history.replaceState(null,"",i.toString())}(e,n)}()}();
+</script><meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+<script data-no-optimize="1" data-cfasync="false">
+(function(w, d) {
+	w.adthrive = w.adthrive || {};
+	w.adthrive.cmd = w.adthrive.cmd || [];
+	w.adthrive.plugin = 'adthrive-ads-3.15.0';
+	w.adthrive.host = 'ads.adthrive.com';
+	w.adthrive.integration = 'plugin';
+
+	var commitParam = (w.adthriveCLS && w.adthriveCLS.bucket !== 'prod' && w.adthriveCLS.branch) ? '&commit=' + w.adthriveCLS.branch : '';
+
+	var hosts = ["ads.adthrive.com","ads.rapt-c-0.net","ads.rapt-c-1.net"];
+	hosts.forEach(function(host) {
+		var s = d.createElement('script');
+		s.async = true;
+		s.referrerpolicy='no-referrer-when-downgrade';
+		s.src = 'https://' + host + '/sites/620ff9a0cc22ee70dadf9bb9/ads.min.js?referrer=' + w.encodeURIComponent(w.location.href) + commitParam + '&sv=1.0.0&cb=' + (Math.floor(Math.random() * 100) + 1) + '';
+		var n = d.getElementsByTagName('script')[0];
+		n.parentNode.insertBefore(s, n);
+	});
+})(window, document);
+</script>
+<link rel="dns-prefetch" href="https://ads.adthrive.com/"><link rel="preconnect" href="https://ads.adthrive.com/"><link rel="preconnect" href="https://ads.adthrive.com/" crossorigin><link rel="dns-prefetch" href="https://ads.rapt-c-0.net/"><link rel="preconnect" href="https://ads.rapt-c-0.net/"><link rel="preconnect" href="https://ads.rapt-c-0.net/" crossorigin><link rel="dns-prefetch" href="https://ads.rapt-c-1.net/"><link rel="preconnect" href="https://ads.rapt-c-1.net/"><link rel="preconnect" href="https://ads.rapt-c-1.net/" crossorigin>
+	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>AEW Dynamite Results – 12/23/26 (Holiday Bash) - WWE News, WWE Results, AEW News, AEW Results</title>
+	<link rel="canonical" href="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="AEW Dynamite Results – 12/23/26 (Holiday Bash) - WWE News, WWE Results, AEW News, AEW Results" />
+	<meta property="og:description" content="AEW Dynamite ResultsDecember 23, 2026Wintrust Arena in Chicago, IllinoisResults by: Roy Nemer of Wrestleview.com AEW Dynamite kicks off&hellip;" />
+	<meta property="og:url" content="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" />
+	<meta property="og:site_name" content="WWE News, WWE Results, AEW News, AEW Results" />
+	<meta property="article:published_time" content="2026-12-24T00:37:54+00:00" />
+	<meta property="article:modified_time" content="2026-12-24T02:37:53+00:00" />
+	<meta property="og:image" content="https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery.jpg" />
+	<meta property="og:image:width" content="1080" />
+	<meta property="og:image:height" content="934" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Roy Nemer" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Roy Nemer" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="10 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/#article","isPartOf":{"@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/"},"author":{"name":"Roy Nemer","@id":"https:\/\/www.wrestleview.com\/#\/schema\/person\/b65a1093e97870d913139f9b82b04406"},"headline":"AEW Dynamite Results – 12\/23\/26 (Holiday Bash)","datePublished":"2026-12-24T00:37:54+00:00","dateModified":"2026-12-24T02:37:53+00:00","mainEntityOfPage":{"@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/"},"wordCount":2054,"commentCount":0,"image":{"@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/#primaryimage"},"thumbnailUrl":"https:\/\/www.wrestleview.com\/wp-content\/uploads\/2026\/12\/Screenshot_20261223_193421_Gallery.jpg","articleSection":["AEW Dynamite Results","Top Story"],"inLanguage":"en-US","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/#respond"]}]},{"@type":"WebPage","@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/","url":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/","name":"AEW Dynamite Results – 12\/23\/26 (Holiday Bash) - WWE News, WWE Results, AEW News, AEW Results","isPartOf":{"@id":"https:\/\/www.wrestleview.com\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/#primaryimage"},"image":{"@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/#primaryimage"},"thumbnailUrl":"https:\/\/www.wrestleview.com\/wp-content\/uploads\/2026\/12\/Screenshot_20261223_193421_Gallery.jpg","datePublished":"2026-12-24T00:37:54+00:00","dateModified":"2026-12-24T02:37:53+00:00","author":{"@id":"https:\/\/www.wrestleview.com\/#\/schema\/person\/b65a1093e97870d913139f9b82b04406"},"breadcrumb":{"@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/#primaryimage","url":"https:\/\/www.wrestleview.com\/wp-content\/uploads\/2026\/12\/Screenshot_20261223_193421_Gallery.jpg","contentUrl":"https:\/\/www.wrestleview.com\/wp-content\/uploads\/2026\/12\/Screenshot_20261223_193421_Gallery.jpg","width":1080,"height":934},{"@type":"BreadcrumbList","@id":"https:\/\/www.wrestleview.com\/aew-dynamite-results\/400590-aew-dynamite-results-12-23-26-holiday-bash\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.wrestleview.com\/"},{"@type":"ListItem","position":2,"name":"AEW Dynamite Results – 12\/23\/26 (Holiday Bash)"}]},{"@type":"WebSite","@id":"https:\/\/www.wrestleview.com\/#website","url":"https:\/\/www.wrestleview.com\/","name":"WWE News and Results, RAW and Smackdown Results, Impact News, ROH News","description":"WWE News and Results, RAW and Smackdown Results and PPV results","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.wrestleview.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Person","@id":"https:\/\/www.wrestleview.com\/#\/schema\/person\/b65a1093e97870d913139f9b82b04406","name":"Roy Nemer","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/secure.gravatar.com\/avatar\/cf398ece6cf1d9d35d0d828fa00601514b7550320414f1853427279b9ad4ce99?s=96&d=mm&r=g","url":"https:\/\/secure.gravatar.com\/avatar\/cf398ece6cf1d9d35d0d828fa00601514b7550320414f1853427279b9ad4ce99?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/cf398ece6cf1d9d35d0d828fa00601514b7550320414f1853427279b9ad4ce99?s=96&d=mm&r=g","caption":"Roy Nemer"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//pagead2.googlesyndication.com' />
+<link rel="alternate" type="application/rss+xml" title="WWE News, WWE Results, AEW News, AEW Results &raquo; Feed" href="https://www.wrestleview.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="WWE News, WWE Results, AEW News, AEW Results &raquo; Comments Feed" href="https://www.wrestleview.com/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="WWE News, WWE Results, AEW News, AEW Results &raquo; AEW Dynamite Results – 12/23/26 (Holiday Bash) Comments Feed" href="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.wrestleview.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.wrestleview.com%2Faew-dynamite-results%2F400590-aew-dynamite-results-12-23-26-holiday-bash%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.wrestleview.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.wrestleview.com%2Faew-dynamite-results%2F400590-aew-dynamite-results-12-23-26-holiday-bash%2F&#038;format=xml" />
+			<link rel="preload" href="https://www.wrestleview.com/wp-content/plugins/canvas/assets/fonts/canvas-icons.woff2" as="font" type="font/woff2" crossorigin>
+			<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='canvas-css' href='https://www.wrestleview.com/wp-content/plugins/canvas/assets/css/canvas.css?ver=2.5.5' media='all' />
+<link rel='alternate stylesheet' id='powerkit-icons-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/assets/fonts/powerkit-icons.woff?ver=3.1.1' as='font' type='font/wof' crossorigin />
+<link rel='stylesheet' id='powerkit-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/assets/css/powerkit.css?ver=3.1.1' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<link rel='stylesheet' id='canvas-block-posts-sidebar-css' href='https://www.wrestleview.com/wp-content/plugins/canvas/components/posts/block-posts-sidebar/block-posts-sidebar.css?ver=1784105109' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #FFFFFF;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--blue: #59BACC;--wp--preset--color--green: #58AD69;--wp--preset--color--orange: #FFBC49;--wp--preset--color--red: #e32c26;--wp--preset--color--gray-50: #f8f9fa;--wp--preset--color--gray-100: #f8f9fb;--wp--preset--color--gray-200: #e9ecef;--wp--preset--color--secondary: #818181;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-blue-color{color: var(--wp--preset--color--blue) !important;}.has-green-color{color: var(--wp--preset--color--green) !important;}.has-orange-color{color: var(--wp--preset--color--orange) !important;}.has-red-color{color: var(--wp--preset--color--red) !important;}.has-gray-50-color{color: var(--wp--preset--color--gray-50) !important;}.has-gray-100-color{color: var(--wp--preset--color--gray-100) !important;}.has-gray-200-color{color: var(--wp--preset--color--gray-200) !important;}.has-secondary-color{color: var(--wp--preset--color--secondary) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-blue-background-color{background-color: var(--wp--preset--color--blue) !important;}.has-green-background-color{background-color: var(--wp--preset--color--green) !important;}.has-orange-background-color{background-color: var(--wp--preset--color--orange) !important;}.has-red-background-color{background-color: var(--wp--preset--color--red) !important;}.has-gray-50-background-color{background-color: var(--wp--preset--color--gray-50) !important;}.has-gray-100-background-color{background-color: var(--wp--preset--color--gray-100) !important;}.has-gray-200-background-color{background-color: var(--wp--preset--color--gray-200) !important;}.has-secondary-background-color{background-color: var(--wp--preset--color--secondary) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-blue-border-color{border-color: var(--wp--preset--color--blue) !important;}.has-green-border-color{border-color: var(--wp--preset--color--green) !important;}.has-orange-border-color{border-color: var(--wp--preset--color--orange) !important;}.has-red-border-color{border-color: var(--wp--preset--color--red) !important;}.has-gray-50-border-color{border-color: var(--wp--preset--color--gray-50) !important;}.has-gray-100-border-color{border-color: var(--wp--preset--color--gray-100) !important;}.has-gray-200-border-color{border-color: var(--wp--preset--color--gray-200) !important;}.has-secondary-border-color{border-color: var(--wp--preset--color--secondary) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='canvas-block-heading-style-css' href='https://www.wrestleview.com/wp-content/plugins/canvas/components/content-formatting/block-heading/block.css?ver=1784105109' media='all' />
+<link rel='stylesheet' id='canvas-block-list-style-css' href='https://www.wrestleview.com/wp-content/plugins/canvas/components/content-formatting/block-list/block.css?ver=1784105109' media='all' />
+<link rel='stylesheet' id='canvas-block-paragraph-style-css' href='https://www.wrestleview.com/wp-content/plugins/canvas/components/content-formatting/block-paragraph/block.css?ver=1784105109' media='all' />
+<link rel='stylesheet' id='canvas-block-separator-style-css' href='https://www.wrestleview.com/wp-content/plugins/canvas/components/content-formatting/block-separator/block.css?ver=1784105109' media='all' />
+<link rel='stylesheet' id='canvas-block-group-style-css' href='https://www.wrestleview.com/wp-content/plugins/canvas/components/basic-elements/block-group/block.css?ver=1784105109' media='all' />
+<link rel='stylesheet' id='canvas-block-cover-style-css' href='https://www.wrestleview.com/wp-content/plugins/canvas/components/basic-elements/block-cover/block.css?ver=1784105109' media='all' />
+<link rel='stylesheet' id='powerkit-author-box-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/author-box/public/css/public-powerkit-author-box.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-basic-elements-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/basic-elements/public/css/public-powerkit-basic-elements.css?ver=3.1.1' media='screen' />
+<link rel='stylesheet' id='powerkit-coming-soon-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/coming-soon/public/css/public-powerkit-coming-soon.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-content-formatting-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/content-formatting/public/css/public-powerkit-content-formatting.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-сontributors-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/contributors/public/css/public-powerkit-contributors.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-facebook-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/facebook/public/css/public-powerkit-facebook.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-featured-categories-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/featured-categories/public/css/public-powerkit-featured-categories.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-inline-posts-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/inline-posts/public/css/public-powerkit-inline-posts.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-instagram-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/instagram/public/css/public-powerkit-instagram.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-justified-gallery-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/justified-gallery/public/css/public-powerkit-justified-gallery.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='glightbox-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/lightbox/public/css/glightbox.min.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-lightbox-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/lightbox/public/css/public-powerkit-lightbox.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-opt-in-forms-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/opt-in-forms/public/css/public-powerkit-opt-in-forms.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-pinterest-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/pinterest/public/css/public-powerkit-pinterest.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-widget-posts-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/posts/public/css/public-powerkit-widget-posts.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-scroll-to-top-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/scroll-to-top/public/css/public-powerkit-scroll-to-top.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-share-buttons-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/share-buttons/public/css/public-powerkit-share-buttons.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-slider-gallery-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/slider-gallery/public/css/public-powerkit-slider-gallery.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-social-links-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/social-links/public/css/public-powerkit-social-links.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-table-of-contents-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/table-of-contents/public/css/public-powerkit-table-of-contents.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-twitter-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/twitter/public/css/public-powerkit-twitter.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='powerkit-widget-about-css' href='https://www.wrestleview.com/wp-content/plugins/powerkit/modules/widget-about/public/css/public-powerkit-widget-about.css?ver=3.1.1' media='all' />
+<link rel='stylesheet' id='fontawesome-TI-css-css' href='https://www.wrestleview.com/wp-content/plugins/rich-event-timeline/Style/Rich-Web-Icons.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='csco-styles-css' href='https://www.wrestleview.com/wp-content/themes/networker/style.css?ver=2.0.0' media='all' />
+<style id="csco-styles-inline-css">
+:root { --social-links-label: "CONNECT"; }
+
+:root {
+	/* Base Font */
+	--cs-font-base-family: Inter;
+	--cs-font-base-size: 1rem;
+	--cs-font-base-weight: 400;
+	--cs-font-base-style: normal;
+	--cs-font-base-letter-spacing: normal;
+	--cs-font-base-line-height: 1.5;
+
+	/* Primary Font */
+	--cs-font-primary-family: Inter;
+	--cs-font-primary-size: 0.875rem;
+	--cs-font-primary-weight: 300;
+	--cs-font-primary-style: normal;
+	--cs-font-primary-letter-spacing: normal;
+	--cs-font-primary-text-transform: none;
+
+	/* Secondary Font */
+	--cs-font-secondary-family: Inter;
+	--cs-font-secondary-size: 0.75rem;
+	--cs-font-secondary-weight: 400;
+	--cs-font-secondary-style: normal;
+	--cs-font-secondary-letter-spacing: normal;
+	--cs-font-secondary-text-transform: none;
+
+	/* Category Font */
+	--cs-font-category-family: Inter;
+	--cs-font-category-size: 0.6875rem;
+	--cs-font-category-weight: 600;
+	--cs-font-category-style: normal;
+	--cs-font-category-letter-spacing: normal;
+	--cs-font-category-text-transform: uppercase;
+
+	/* Post Meta Font */
+	--cs-font-post-meta-family: Inter;
+	--cs-font-post-meta-size: 0.75rem;
+	--cs-font-post-meta-weight: 400;
+	--cs-font-post-meta-style: normal;
+	--cs-font-post-meta-letter-spacing: normal;
+	--cs-font-post-meta-text-transform: none;
+
+	/* Input Font */
+	--cs-font-input-family: Inter;
+	--cs-font-input-size: 0.75rem;
+	--cs-font-input-weight: 400;
+	--cs-font-input-style: normal;
+	--cs-font-input-letter-spacing: normal;
+	--cs-font-input-text-transform: none;
+
+	/* Post Subbtitle */
+	--cs-font-post-subtitle-family: inherit;
+	--cs-font-post-subtitle-size: 1.5rem;
+	--cs-font-post-subtitle-letter-spacing: normal;
+
+	/* Post Content */
+	--cs-font-post-content-family: Inter;
+	--cs-font-post-content-size: 1rem;
+	--cs-font-post-content-letter-spacing: normal;
+
+	/* Summary */
+	--cs-font-entry-summary-family: Inter;
+	--cs-font-entry-summary-size: 1.5rem;
+	--cs-font-entry-summary-letter-spacing: normal;
+
+	/* Entry Excerpt */
+	--cs-font-entry-excerpt-family: Inter;
+	--cs-font-entry-excerpt-size: 0.875rem;
+	--cs-font-entry-excerpt-letter-spacing: normal;
+
+
+	/* Logos --------------- */
+
+	/* Main Logo */
+	--cs-font-main-logo-family: Inter;
+	--cs-font-main-logo-size: 1.25rem;
+	--cs-font-main-logo-weight: 500;
+	--cs-font-main-logo-style: normal;
+	--cs-font-main-logo-letter-spacing: normal;
+	--cs-font-main-logo-text-transform: none;
+
+	/* Large Logo */
+	--cs-font-large-logo-family: Inter;
+	--cs-font-large-logo-size: 1.5rem;
+	--cs-font-large-logo-weight: 500;
+	--cs-font-large-logo-style: normal;
+	--cs-font-large-logo-letter-spacing: normal;
+	--cs-font-large-logo-text-transform: none;
+
+	/* Footer Logo */
+	--cs-font-footer-logo-family: Inter;
+	--cs-font-footer-logo-size: 1.25rem;
+	--cs-font-footer-logo-weight: 500;
+	--cs-font-footer-logo-style: normal;
+	--cs-font-footer-logo-letter-spacing: normal;
+	--cs-font-footer-logo-text-transform: none;
+
+	/* Headings --------------- */
+
+	/* Headings */
+	--cs-font-headings-family: Inter;
+	--cs-font-headings-weight: 600;
+	--cs-font-headings-style: normal;
+	--cs-font-headings-line-height: 1.25;
+	--cs-font-headings-letter-spacing: normal;
+	--cs-font-headings-text-transform: none;
+
+	/* Menu Font --------------- */
+
+	/* Menu */
+	/* Used for main top level menu elements. */
+	--cs-font-menu-family: Inter;
+	--cs-font-menu-size: 1rem;
+	--cs-font-menu-weight: 500;
+	--cs-font-menu-style: normal;
+	--cs-font-menu-letter-spacing: -0.0125em;
+	--cs-font-menu-text-transform: capitalize;
+
+	/* Submenu Font */
+	/* Used for submenu elements. */
+	--cs-font-submenu-family: Inter;
+	--cs-font-submenu-size: 1rem;
+	--cs-font-submenu-weight: 400;
+	--cs-font-submenu-style: normal;
+	--cs-font-submenu-letter-spacing: 0px;
+	--cs-font-submenu-text-transform: none;
+
+	/* Section Headings --------------- */
+	--cs-font-section-headings-family: Inter;
+	--cs-font-section-headings-size: 1.125rem;
+	--cs-font-section-headings-weight: 500;
+	--cs-font-section-headings-style: normal;
+	--cs-font-section-headings-letter-spacing: normal;
+	--cs-font-section-headings-text-transform: none;
+
+	--cs-font-section-subheadings-family: Inter;
+	--cs-font-section-subheadings-size: 0.6875rem;
+	--cs-font-section-subheadings-weight: 500;
+	--cs-font-section-subheadings-style: normal;
+	--cs-font-section-subheadings-letter-spacing: normal;
+	--cs-font-section-subheadings-text-transform: uppercase;
+}
+
+
+.searchwp-live-search-no-min-chars:after { content: "Continue typing" }
+/*# sourceURL=csco-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-paragraph-css' href='https://www.wrestleview.com/wp-includes/blocks/paragraph/style.min.css?ver=7.1.5' media='all' />
+<script id="jquery-core-js" src="https://www.wrestleview.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://www.wrestleview.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="jquery-effects-core-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-blind-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-blind.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-bounce-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-bounce.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-clip-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-clip.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-drop-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-drop.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-explode-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-explode.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-fade-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-fade.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-fold-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-fold.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-highlight-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-highlight.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-pulsate-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-pulsate.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-size-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-size.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-scale-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-scale.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-shake-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-shake.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-slide-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-slide.min.js?ver=1.14.2"></script>
+<script id="jquery-effects-puff-js" src="https://www.wrestleview.com/wp-includes/js/jquery/ui/effect-puff.min.js?ver=1.14.2"></script>
+<script id="Rich_Web_Timeline-js" src="https://www.wrestleview.com/wp-content/plugins/rich-event-timeline/Scripts/Rich-Web-Timeline-Scripts.js?ver=7.1.5"></script>
+<script id="csco_adsense-js" src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?ver=7.1.5"></script>
+<link rel="https://api.w.org/" href="https://www.wrestleview.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.wrestleview.com/wp-json/wp/v2/posts/400590" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.wrestleview.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://www.wrestleview.com/?p=400590' />
+
+<style type="text/css" media="all" id="canvas-blocks-dynamic-styles">
+
+</style>
+<meta name="og:url" content="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" /><link rel="icon" href="https://www.wrestleview.com/wp-content/uploads/2021/04/cropped-wv-fav-icon-2021-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://www.wrestleview.com/wp-content/uploads/2021/04/cropped-wv-fav-icon-2021-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.wrestleview.com/wp-content/uploads/2021/04/cropped-wv-fav-icon-2021-180x180.png" />
+<meta name="msapplication-TileImage" content="https://www.wrestleview.com/wp-content/uploads/2021/04/cropped-wv-fav-icon-2021-270x270.png" />
+<style id="kirki-inline-styles">:root, [data-site-scheme="default"]{--cs-color-site-background:#FFFFFF;--cs-color-search-background:#FFFFFF;--cs-color-topbar-background:#3e3e3e;--cs-color-header-background:#3e3e3e;--cs-color-submenu-background:#FFFFFF;--cs-color-footer-background:#3e3e3e;}:root, [data-scheme="default"]{--cs-color-accent:#c92127;--cs-color-accent-contrast:#FFFFFF;--cs-color-secondary:#818181;--cs-palette-color-secondary:#818181;--cs-color-secondary-contrast:#3e3e3e;--cs-color-category:#c92127;--cs-color-category-hover:#818181;--cs-color-button:#c92127;--cs-color-button-contrast:#FFFFFF;--cs-color-button-hover:#c92127;--cs-color-button-hover-contrast:#FFFFFF;--cs-color-overlay-background:rgba(49,50,54,0.4);}:root .cs-posts-area-posts .cs-entry__title, [data-scheme="default"] .cs-posts-area-posts .cs-entry__title, :root .cs-entry__prev-next .cs-entry__title, [data-scheme="default"] .cs-entry__prev-next .cs-entry__title, :root .cs-entry__post-related .cs-entry__title, [data-scheme="default"] .cs-entry__post-related .cs-entry__title{--cs-color-title:#000000;--cs-color-title-hover:#818181;}[data-site-scheme="dark"]{--cs-color-site-background:#3e3e3e;--cs-color-search-background:#3e3e3e;--cs-color-topbar-background:#ffffff;--cs-color-header-background:#3e3e3e;--cs-color-submenu-background:#3e3e3e;--cs-color-footer-background:#3e3e3e;}[data-scheme="dark"]{--cs-color-accent:#c92127;--cs-color-accent-contrast:#FFFFFF;--cs-color-secondary:#858585;--cs-palette-color-secondary:#858585;--cs-color-secondary-contrast:#3e3e3e;--cs-color-category:#c92127;--cs-color-category-hover:#818181;--cs-color-button:#c92127;--cs-color-button-contrast:#FFFFFF;--cs-color-button-hover:#c92127;--cs-color-button-hover-contrast:#FFFFFF;--cs-color-overlay-background:rgba(49,50,54,0.4);}[data-scheme="dark"] .cs-posts-area-posts .cs-entry__title, [data-scheme="dark"] .cs-entry__prev-next .cs-entry__title, [data-scheme="dark"] .cs-entry__post-related .cs-entry__title{--cs-color-title:#ffffff;--cs-color-title-hover:#858585;}:root{--cs-common-border-radius:0px;--cs-primary-border-radius:0px;--cs-secondary-border-radius:50%;--cs-additional-border-radius:25px;--cs-image-border-radius:0px;--cs-header-topbar-height:50px;--cs-header-initial-height:90px;--cs-header-height:60px;--cs-header-border-width:1px;}.cs-posts-area__home.cs-posts-area__grid{--cs-posts-area-grid-columns-const:2!important;--cs-posts-area-grid-columns:2!important;}.cs-posts-area__archive.cs-posts-area__grid{--cs-posts-area-grid-columns-const:2!important;--cs-posts-area-grid-columns:2!important;}@media (max-width: 1019px){.cs-posts-area__home.cs-posts-area__grid{--cs-posts-area-grid-columns:2!important;}.cs-posts-area__archive.cs-posts-area__grid{--cs-posts-area-grid-columns:2!important;}}@media (max-width: 599px){.cs-posts-area__home.cs-posts-area__grid{--cs-posts-area-grid-columns:1!important;}.cs-posts-area__archive.cs-posts-area__grid{--cs-posts-area-grid-columns:1!important;}}/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://www.wrestleview.com/wp-content/fonts/inter/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}</style>	
+	<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9VL54HZJWV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9VL54HZJWV');
+</script>
+	
+	
+</head>
+
+<body class="wp-singular post-template-default single single-post postid-400590 single-format-standard wp-embed-responsive wp-theme-networker cs-page-layout-right cs-navbar-sticky-enabled cs-navbar-smart-enabled cs-sticky-sidebar-disabled" data-scheme='default' data-site-scheme='default'>
+
+
+
+	<div class="cs-site-overlay"></div>
+
+	<div class="cs-offcanvas">
+		<div class="cs-offcanvas__header" data-scheme="dark">
+			
+			<nav class="cs-offcanvas__nav">
+						<div class="cs-logo">
+			<a class="cs-header__logo cs-logo-default " href="https://www.wrestleview.com/">
+				<img src="https://www.wrestleview.com/wp-content/uploads/2021/08/wv-fav-icon-2021.png"  alt="WWE News, WWE Results, AEW News, AEW Results" >			</a>
+
+									<a class="cs-header__logo cs-logo-dark " href="https://www.wrestleview.com/">
+							<img src="https://www.wrestleview.com/wp-content/uploads/2021/08/wv-fav-icon-2021.png"  alt="WWE News, WWE Results, AEW News, AEW Results" >						</a>
+							</div>
+		
+				<span class="cs-offcanvas__toggle" role="button"><i class="cs-icon cs-icon-x"></i></span>
+			</nav>
+
+					</div>
+		<aside class="cs-offcanvas__sidebar">
+			<div class="cs-offcanvas__inner cs-offcanvas__area cs-widget-area">
+				<div class="widget widget_nav_menu cs-d-lg-none"><div class="menu-wv-menu-2021-container"><ul id="menu-wv-menu-2021" class="menu"><li id="menu-item-189705" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-189705"><a href="http://www.wrestleview.com">Home</a></li>
+<li id="menu-item-192987" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-192987"><a href="https://www.wrestleview.com/contact-us/">Contact</a></li>
+<li id="menu-item-189706" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-189706"><a href="#">News</a>
+<ul class="sub-menu">
+	<li id="menu-item-189707" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189707"><a href="https://www.wrestleview.com/category/wwe-news/">WWE News</a></li>
+	<li id="menu-item-189708" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189708"><a href="https://www.wrestleview.com/category/aew-news/">AEW News</a></li>
+	<li id="menu-item-189709" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189709"><a href="https://www.wrestleview.com/category/impact-wrestling-news/">Impact Wrestling News</a></li>
+	<li id="menu-item-189710" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189710"><a href="https://www.wrestleview.com/category/misc-news/">Misc. News</a></li>
+</ul>
+</li>
+<li id="menu-item-189711" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-189711"><a href="#">Results</a>
+<ul class="sub-menu">
+	<li id="menu-item-225644" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-225644"><a href="#">PPV</a>
+	<ul class="sub-menu">
+		<li id="menu-item-259591" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-259591"><a href="https://www.wrestleview.com/wwe-wrestling-results/wwe-royal-rumble/">WWE Royal Rumble Results</a></li>
+		<li id="menu-item-225665" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225665"><a href="https://www.wrestleview.com/category/wwe-day-1-results/">WWE Day 1 Results</a></li>
+		<li id="menu-item-225688" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225688"><a href="https://www.wrestleview.com/category/wwe-nxt-takeover-results/">WWE NXT TakeOver Results</a></li>
+		<li id="menu-item-225689" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225689"><a href="https://www.wrestleview.com/category/wwe-elimination-chamber-results/">WWE Elimination Chamber Results</a></li>
+		<li id="menu-item-225690" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225690"><a href="https://www.wrestleview.com/category/wwe-fastlane-results/">WWE Fastlane Results</a></li>
+		<li id="menu-item-260234" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-260234"><a href="https://www.wrestleview.com/wwe-wrestlemania-results/">WWE WrestleMania Results</a></li>
+		<li id="menu-item-225692" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225692"><a href="https://www.wrestleview.com/category/wwe-backlash/">WWE Backlash</a></li>
+		<li id="menu-item-225694" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225694"><a href="https://www.wrestleview.com/category/wwe-hell-in-a-cell/">WWE Hell in a Cell</a></li>
+		<li id="menu-item-225695" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225695"><a href="https://www.wrestleview.com/category/wwe-money-in-the-bank/">WWE Money in the Bank</a></li>
+		<li id="menu-item-225696" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225696"><a href="https://www.wrestleview.com/category/wwe-summerslam/">WWE SummerSlam</a></li>
+		<li id="menu-item-225697" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225697"><a href="https://www.wrestleview.com/category/wwe-extreme-rules/">WWE Extreme Rules</a></li>
+		<li id="menu-item-225698" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225698"><a href="https://www.wrestleview.com/category/wwe-crown-jewel-results/">WWE Crown Jewel Results</a></li>
+		<li id="menu-item-225699" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225699"><a href="https://www.wrestleview.com/category/wwe-survivor-series-results/">WWE Survivor Series Results</a></li>
+		<li id="menu-item-225701" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225701"><a href="https://www.wrestleview.com/category/wwe-tlc-results/">WWE TLC Results</a></li>
+		<li id="menu-item-225658" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-225658"><a href="#">AEW</a>
+		<ul class="sub-menu">
+			<li id="menu-item-225645" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225645"><a href="https://www.wrestleview.com/category/aew-all-out-results/">AEW All Out Results</a></li>
+			<li id="menu-item-225647" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225647"><a href="https://www.wrestleview.com/category/aew-full-gear-results/">AEW Full Gear Results</a></li>
+			<li id="menu-item-225649" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225649"><a href="https://www.wrestleview.com/category/all-in-results/">ALL IN Results</a></li>
+			<li id="menu-item-228141" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-228141"><a href="https://www.wrestleview.com/category/aew-revolution-results/">AEW Revolution Results</a></li>
+			<li id="menu-item-225650" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225650"><a href="https://www.wrestleview.com/category/double-or-nothing-results/">Double or Nothing Results</a></li>
+		</ul>
+</li>
+	</ul>
+</li>
+	<li id="menu-item-225643" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-225643"><a href="#">TV</a>
+	<ul class="sub-menu">
+		<li id="menu-item-189712" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189712"><a href="https://www.wrestleview.com/category/wwe-raw-results/">WWE RAW Results</a></li>
+		<li id="menu-item-189713" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189713"><a href="https://www.wrestleview.com/category/wwe-smackdown-results/">WWE Smackdown Results</a></li>
+		<li id="menu-item-189714" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189714"><a href="https://www.wrestleview.com/category/wwe-nxt-results/">WWE NXT Results</a></li>
+		<li id="menu-item-366749" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-366749"><a href="https://www.wrestleview.com/category/wwe-wrestling-results/wwe-snme-results/">WWE SNME Results</a></li>
+		<li id="menu-item-189715" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-189715"><a href="https://www.wrestleview.com/category/aew-dynamite-results/">AEW Dynamite Results</a></li>
+		<li id="menu-item-198003" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-198003"><a href="https://www.wrestleview.com/category/aew-rampage-results/">AEW Rampage Results</a></li>
+		<li id="menu-item-276740" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-276740"><a href="https://www.wrestleview.com/category/aew-collision-results/">AEW Collision Results</a></li>
+		<li id="menu-item-189716" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189716"><a href="https://www.wrestleview.com/category/impact-results/">Impact Results</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-189717" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-189717"><a href="#">Commentary</a>
+<ul class="sub-menu">
+	<li id="menu-item-189718" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189718"><a href="https://www.wrestleview.com/category/podcast/">Podcast</a></li>
+	<li id="menu-item-189719" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189719"><a href="https://www.wrestleview.com/category/interviews/">Interviews</a></li>
+</ul>
+</li>
+</ul></div></div>
+							</div>
+		</aside>
+	</div>
+	
+<div id="page" class="cs-site">
+
+	
+	<div class="cs-site-inner">
+
+		
+		
+<header class="cs-header cs-header-stretch cs-header-one" data-scheme="dark">
+	<div class="cs-container">
+		<div class="cs-header__inner cs-header__inner-desktop">
+			<div class="cs-header__col cs-col-left">
+								<span class="cs-header__offcanvas-toggle  cs-d-lg-none" role="button">
+					<span></span>
+				</span>
+					<div class="cs-logo">
+			<a class="cs-header__logo cs-logo-default " href="https://www.wrestleview.com/">
+				<img src="https://www.wrestleview.com/wp-content/uploads/2021/08/wv-fav-icon-2021.png"  alt="WWE News, WWE Results, AEW News, AEW Results" >			</a>
+
+									<a class="cs-header__logo cs-logo-dark " href="https://www.wrestleview.com/">
+							<img src="https://www.wrestleview.com/wp-content/uploads/2021/08/wv-fav-icon-2021.png"  alt="WWE News, WWE Results, AEW News, AEW Results" >						</a>
+							</div>
+		<nav class="cs-header__nav"><ul id="menu-wv-menu-2022" class="cs-header__nav-inner"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-189705"><a href="http://www.wrestleview.com"><span>Home</span></a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-192987"><a href="https://www.wrestleview.com/contact-us/"><span>Contact</span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-189706"><a href="#"><span>News</span></a>
+<ul class="sub-menu" data-scheme="default">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189707"><a href="https://www.wrestleview.com/category/wwe-news/">WWE News</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189708"><a href="https://www.wrestleview.com/category/aew-news/">AEW News</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189709"><a href="https://www.wrestleview.com/category/impact-wrestling-news/">Impact Wrestling News</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189710"><a href="https://www.wrestleview.com/category/misc-news/">Misc. News</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-189711"><a href="#"><span>Results</span></a>
+<ul class="sub-menu" data-scheme="default">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-225644"><a href="#">PPV</a>
+	<ul class="sub-menu" data-scheme="default">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-259591"><a href="https://www.wrestleview.com/wwe-wrestling-results/wwe-royal-rumble/">WWE Royal Rumble Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225665"><a href="https://www.wrestleview.com/category/wwe-day-1-results/">WWE Day 1 Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225688"><a href="https://www.wrestleview.com/category/wwe-nxt-takeover-results/">WWE NXT TakeOver Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225689"><a href="https://www.wrestleview.com/category/wwe-elimination-chamber-results/">WWE Elimination Chamber Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225690"><a href="https://www.wrestleview.com/category/wwe-fastlane-results/">WWE Fastlane Results</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-260234"><a href="https://www.wrestleview.com/wwe-wrestlemania-results/">WWE WrestleMania Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225692"><a href="https://www.wrestleview.com/category/wwe-backlash/">WWE Backlash</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225694"><a href="https://www.wrestleview.com/category/wwe-hell-in-a-cell/">WWE Hell in a Cell</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225695"><a href="https://www.wrestleview.com/category/wwe-money-in-the-bank/">WWE Money in the Bank</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225696"><a href="https://www.wrestleview.com/category/wwe-summerslam/">WWE SummerSlam</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225697"><a href="https://www.wrestleview.com/category/wwe-extreme-rules/">WWE Extreme Rules</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225698"><a href="https://www.wrestleview.com/category/wwe-crown-jewel-results/">WWE Crown Jewel Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225699"><a href="https://www.wrestleview.com/category/wwe-survivor-series-results/">WWE Survivor Series Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225701"><a href="https://www.wrestleview.com/category/wwe-tlc-results/">WWE TLC Results</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-225658"><a href="#">AEW</a>
+		<ul class="sub-menu" data-scheme="default">
+			<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225645"><a href="https://www.wrestleview.com/category/aew-all-out-results/">AEW All Out Results</a></li>
+			<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225647"><a href="https://www.wrestleview.com/category/aew-full-gear-results/">AEW Full Gear Results</a></li>
+			<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225649"><a href="https://www.wrestleview.com/category/all-in-results/">ALL IN Results</a></li>
+			<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-228141"><a href="https://www.wrestleview.com/category/aew-revolution-results/">AEW Revolution Results</a></li>
+			<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-225650"><a href="https://www.wrestleview.com/category/double-or-nothing-results/">Double or Nothing Results</a></li>
+		</ul>
+</li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-225643"><a href="#">TV</a>
+	<ul class="sub-menu" data-scheme="default">
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189712"><a href="https://www.wrestleview.com/category/wwe-raw-results/">WWE RAW Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189713"><a href="https://www.wrestleview.com/category/wwe-smackdown-results/">WWE Smackdown Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189714"><a href="https://www.wrestleview.com/category/wwe-nxt-results/">WWE NXT Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-366749"><a href="https://www.wrestleview.com/category/wwe-wrestling-results/wwe-snme-results/">WWE SNME Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-189715"><a href="https://www.wrestleview.com/category/aew-dynamite-results/">AEW Dynamite Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-198003"><a href="https://www.wrestleview.com/category/aew-rampage-results/">AEW Rampage Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-276740"><a href="https://www.wrestleview.com/category/aew-collision-results/">AEW Collision Results</a></li>
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189716"><a href="https://www.wrestleview.com/category/impact-results/">Impact Results</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-189717"><a href="#"><span>Commentary</span></a>
+<ul class="sub-menu" data-scheme="default">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189718"><a href="https://www.wrestleview.com/category/podcast/">Podcast</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-189719"><a href="https://www.wrestleview.com/category/interviews/">Interviews</a></li>
+</ul>
+</li>
+</ul></nav>			</div>
+			<div class="cs-header__col cs-col-right">
+						<div class="cs-navbar-social-links">
+				<div class="pk-social-links-wrap  pk-social-links-template-nav pk-social-links-align-default pk-social-links-scheme-default pk-social-links-titles-disabled pk-social-links-counts-disabled pk-social-links-labels-disabled">
+		<div class="pk-social-links-items">
+								<div class="pk-social-links-item pk-social-links-twitter  pk-social-links-no-count" data-id="twitter">
+						<a href="https://x.com/wrestleview" class="pk-social-links-link" target="_blank" rel="" aria-label="Twitter">
+							<i class="pk-social-links-icon pk-icon pk-icon-twitter"></i>
+							
+							
+							
+													</a>
+					</div>
+										<div class="pk-social-links-item pk-social-links-youtube  pk-social-links-no-count" data-id="youtube">
+						<a href="https://www.youtube.com/channel/wrestleviewlive" class="pk-social-links-link" target="_blank" rel="" aria-label="YouTube">
+							<i class="pk-social-links-icon pk-icon pk-icon-youtube"></i>
+							
+							
+							
+													</a>
+					</div>
+										<div class="pk-social-links-item pk-social-links-facebook  pk-social-links-no-count" data-id="facebook">
+						<a href="https://facebook.com/wrestleview" class="pk-social-links-link" target="_blank" rel="" aria-label="Facebook">
+							<i class="pk-social-links-icon pk-icon pk-icon-facebook"></i>
+							
+							
+							
+													</a>
+					</div>
+							</div>
+	</div>
+			</div>
+				<span class="cs-header__search-toggle" role="button">
+			<i class="cs-icon cs-icon-search"></i>
+		</span>
+					</div>
+		</div>
+
+		
+<div class="cs-header__inner cs-header__inner-mobile">
+	<div class="cs-header__col cs-col-left">
+						<span class="cs-header__offcanvas-toggle  cs-d-lg-none" role="button">
+					<span></span>
+				</span>
+				</div>
+	<div class="cs-header__col cs-col-center">
+				<div class="cs-logo">
+			<a class="cs-header__logo cs-logo-default " href="https://www.wrestleview.com/">
+				<img src="https://www.wrestleview.com/wp-content/uploads/2021/08/wv-fav-icon-2021.png"  alt="WWE News, WWE Results, AEW News, AEW Results" >			</a>
+
+									<a class="cs-header__logo cs-logo-dark " href="https://www.wrestleview.com/">
+							<img src="https://www.wrestleview.com/wp-content/uploads/2021/08/wv-fav-icon-2021.png"  alt="WWE News, WWE Results, AEW News, AEW Results" >						</a>
+							</div>
+			</div>
+	<div class="cs-header__col cs-col-right">
+						<span class="cs-header__search-toggle" role="button">
+			<i class="cs-icon cs-icon-search"></i>
+		</span>
+			</div>
+</div>
+	</div>
+
+	
+<div class="cs-search" data-scheme="default">
+	<div class="cs-container">
+		<form role="search" method="get" class="cs-search__nav-form" action="https://www.wrestleview.com/">
+			<div class="cs-search__group">
+				<button class="cs-search__submit">
+					<i class="cs-icon cs-icon-search"></i>
+				</button>
+
+				<input data-swpparentel=".cs-header .cs-search-live-result" required class="cs-search__input" data-swplive="true" type="search" value="" name="s" placeholder="Enter keyword">
+
+				<button class="cs-search__close">
+					<i class="cs-icon cs-icon-x"></i>
+				</button>
+			</div>
+		</form>
+
+		<div class="cs-search__content">
+								<div class="cs-search__posts-wrapper">
+						<h5 class="cs-section-heading cnvs-block-section-heading is-style-cnvs-block-section-heading-default halignleft  "><span class="cnvs-section-title"><span><span class="cs-section-subheadings">Hand-Picked</span> Top-Read Stories</span></span></h5>
+						<div class="cs-search__posts">
+															<article class="post-400611 post type-post status-publish format-standard has-post-thumbnail category-featured-top-story category-wwe-news tag-chelsea-green tag-injury-update tag-surgery tag-wwe cs-entry cs-video-wrap">
+									<div class="cs-entry__outer">
+																					<div class="cs-entry__inner cs-entry__thumbnail cs-entry__overlay cs-overlay-ratio cs-ratio-square" data-scheme="inverse">
+												<div class="cs-overlay-background cs-overlay-transparent">
+													<img width="110" height="110" src="https://www.wrestleview.com/wp-content/uploads/2026/12/chelsea_champ-1-110x110.jpg" class="attachment-csco-small size-csco-small wp-post-image" alt="" decoding="async" srcset="https://www.wrestleview.com/wp-content/uploads/2026/12/chelsea_champ-1-110x110.jpg 110w, https://www.wrestleview.com/wp-content/uploads/2026/12/chelsea_champ-1-80x80.jpg 80w" sizes="(max-width: 110px) 100vw, 110px" />												</div>
+
+												<a href="https://www.wrestleview.com/featured-top-story/400611-former-wwe-champion-undergoes-successful-surgery-2/" class="cs-overlay-link"></a>
+											</div>
+										
+										<div class="cs-entry__inner cs-entry__content">
+											<h6 class="cs-entry__title"><a href="https://www.wrestleview.com/featured-top-story/400611-former-wwe-champion-undergoes-successful-surgery-2/">Former WWE champion undergoes successful surgery</a></h6>
+																					</div>
+									</div>
+								</article>
+															<article class="post-400594 post type-post status-publish format-standard has-post-thumbnail category-wwe-news tag-ratings tag-smackdown tag-usa-network tag-wwe cs-entry cs-video-wrap">
+									<div class="cs-entry__outer">
+																					<div class="cs-entry__inner cs-entry__thumbnail cs-entry__overlay cs-overlay-ratio cs-ratio-square" data-scheme="inverse">
+												<div class="cs-overlay-background cs-overlay-transparent">
+													<img width="110" height="110" src="https://www.wrestleview.com/wp-content/uploads/2026/12/SD1218-1-110x110.jpg" class="attachment-csco-small size-csco-small wp-post-image" alt="" decoding="async" srcset="https://www.wrestleview.com/wp-content/uploads/2026/12/SD1218-1-110x110.jpg 110w, https://www.wrestleview.com/wp-content/uploads/2026/12/SD1218-1-80x80.jpg 80w" sizes="(max-width: 110px) 100vw, 110px" />												</div>
+
+												<a href="https://www.wrestleview.com/wwe-news/400594-wwe-smackdown-viewership-and-key-demo-down-5/" class="cs-overlay-link"></a>
+											</div>
+										
+										<div class="cs-entry__inner cs-entry__content">
+											<h6 class="cs-entry__title"><a href="https://www.wrestleview.com/wwe-news/400594-wwe-smackdown-viewership-and-key-demo-down-5/">WWE SmackDown viewership and key demo down</a></h6>
+																					</div>
+									</div>
+								</article>
+															<article class="post-400590 post type-post status-publish format-standard has-post-thumbnail category-aew-dynamite-results category-top-story cs-entry cs-video-wrap">
+									<div class="cs-entry__outer">
+																					<div class="cs-entry__inner cs-entry__thumbnail cs-entry__overlay cs-overlay-ratio cs-ratio-square" data-scheme="inverse">
+												<div class="cs-overlay-background cs-overlay-transparent">
+													<img width="110" height="110" src="https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-110x110.jpg" class="attachment-csco-small size-csco-small wp-post-image" alt="" decoding="async" srcset="https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-110x110.jpg 110w, https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-80x80.jpg 80w" sizes="(max-width: 110px) 100vw, 110px" />												</div>
+
+												<a href="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" class="cs-overlay-link"></a>
+											</div>
+										
+										<div class="cs-entry__inner cs-entry__content">
+											<h6 class="cs-entry__title"><a href="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/">AEW Dynamite Results – 12/23/26 (Holiday Bash)</a></h6>
+																					</div>
+									</div>
+								</article>
+													</div>
+					</div>
+					
+								<div class="cs-search__tags-wrapper">
+						<h5 class="cs-section-heading cnvs-block-section-heading is-style-cnvs-block-section-heading-default halignleft  "><span class="cnvs-section-title"><span><span class="cs-section-subheadings">Trending</span> Tags</span></span></h5>
+						<div class="cs-search__tags">
+							<ul>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/rowdy-roddy-piper-biography/" rel="tag">
+											“Rowdy” Roddy Piper Biography										</a>
+									</li>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/black-flash-jordan-saint/" rel="tag">
+											“Black Flash” Jordan Saint										</a>
+									</li>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/the-maharaja/" rel="tag">
+											‘The Maharaja’										</a>
+									</li>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/23-26-wwe-smackdown-preview/" rel="tag">
+											`/23/26 WWE SmackDown Preview										</a>
+									</li>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/mlw-2/" rel="tag">
+											\MLW										</a>
+									</li>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/zz-top-to-host-tonights-wwe-raw/" rel="tag">
+											ZZ Top to host tonight&#039;s WWE Raw										</a>
+									</li>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/zz-top/" rel="tag">
+											ZZ Top										</a>
+									</li>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/zz/" rel="tag">
+											ZZ										</a>
+									</li>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/zurich/" rel="tag">
+											Zurich										</a>
+									</li>
+																	<li>
+										<a href="https://www.wrestleview.com/tag/zune/" rel="tag">
+											Zune										</a>
+									</li>
+															</ul>
+						</div>
+					</div>
+					
+			<div class="cs-search-live-result"></div>
+		</div>
+	</div>
+</div>
+</header>
+
+		
+		<main id="main" class="cs-site-primary">
+
+			
+			<div class="cs-site-content cs-sidebar-enabled cs-sidebar-right cs-metabar-enabled section-heading-default-style-1">
+
+				
+				<div class="cs-container">
+
+					
+	<div class="cs-entry__header cs-entry__header-grid cs-video-wrap">
+		<div class="cs-entry__header-inner">
+			<div class="cs-entry__header-info">
+				<div class="cs-entry__post-meta" ><div class="cs-meta-category"><ul class="post-categories">
+	<li><a href="https://www.wrestleview.com/category/aew-dynamite-results/" rel="category tag">AEW Dynamite Results</a></li>
+	<li><a href="https://www.wrestleview.com/category/top-story/" rel="category tag">Top Story</a></li></ul></div></div><h1 class="cs-entry__title"><span>AEW Dynamite Results – 12/23/26 (Holiday Bash)</span></h1>			<div class="cs-entry__details cs-entry__header-details">
+									<div class="cs-entry__details-data">
+																<a class="cs-author-avatar" href="https://www.wrestleview.com/author/royn/"><img alt='' src='https://secure.gravatar.com/avatar/cf398ece6cf1d9d35d0d828fa00601514b7550320414f1853427279b9ad4ce99?s=40&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/cf398ece6cf1d9d35d0d828fa00601514b7550320414f1853427279b9ad4ce99?s=80&#038;d=mm&#038;r=g 2x' class='avatar avatar-40 photo' height='40' width='40' decoding='async'/></a>
+															<div class="cs-entry__details-meta">
+							<div class="cs-entry__author-meta"><a href="https://www.wrestleview.com/author/royn/">Roy Nemer</a></div><div class="cs-entry__post-meta" ><div class="cs-meta-date">December 23, 2026</div></div>						</div>
+					</div>
+				
+				
+									<div class="cs-entry__share-buttons">
+								<div class="pk-share-buttons-wrap pk-share-buttons-layout-simple pk-share-buttons-scheme-simple-light pk-share-buttons-has-counts pk-share-buttons-post-header pk-share-buttons-mode-php pk-share-buttons-mode-rest" data-post-id="400590" data-share-url="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" >
+
+			
+			<div class="pk-share-buttons-items">
+
+										<div class="pk-share-buttons-item pk-share-buttons-facebook pk-share-buttons-no-count" data-id="facebook">
+
+							<a href="https://www.facebook.com/sharer.php?u=https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" class="pk-share-buttons-link" target="_blank">
+
+																	<i class="pk-share-buttons-icon pk-icon pk-icon-facebook"></i>
+								
+								
+								
+																	<span class="pk-share-buttons-count pk-font-secondary">0</span>
+															</a>
+
+							
+							
+													</div>
+											<div class="pk-share-buttons-item pk-share-buttons-twitter pk-share-buttons-no-count" data-id="twitter">
+
+							<a href="https://x.com/share?&text=AEW%20Dynamite%20Results%20%E2%80%93%2012%2F23%2F26%20%28Holiday%20Bash%29&via=wrestleview&url=https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" class="pk-share-buttons-link" target="_blank">
+
+																	<i class="pk-share-buttons-icon pk-icon pk-icon-twitter"></i>
+								
+								
+								
+																	<span class="pk-share-buttons-count pk-font-secondary">0</span>
+															</a>
+
+							
+							
+													</div>
+											<div class="pk-share-buttons-item pk-share-buttons-pinterest pk-share-buttons-no-count" data-id="pinterest">
+
+							<a href="https://pinterest.com/pin/create/bookmarklet/?url=https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/&media=https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery.jpg" class="pk-share-buttons-link" target="_blank">
+
+																	<i class="pk-share-buttons-icon pk-icon pk-icon-pinterest"></i>
+								
+								
+								
+																	<span class="pk-share-buttons-count pk-font-secondary">0</span>
+															</a>
+
+							
+							
+													</div>
+								</div>
+		</div>
+						</div>
+							</div>
+						</div>
+
+							<figure class="cs-entry__post-media post-media">
+					<img width="550" height="476" src="https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-550x476.jpg" class="attachment-csco-intermediate-uncropped size-csco-intermediate-uncropped wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-550x476.jpg 550w, https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-600x519.jpg 600w, https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-380x329.jpg 380w, https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-800x692.jpg 800w, https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery.jpg 1080w" sizes="(max-width: 550px) 100vw, 550px" />				</figure>
+			
+					</div>
+	</div>
+
+
+					<div id="content" class="cs-main-content">
+
+						
+<div id="primary" class="cs-content-area">
+
+	
+	
+		
+			
+<div class="cs-entry__wrap">
+
+	
+	<div class="cs-entry__container">
+
+						<div class="cs-entry__metabar">
+					<div class="cs-entry__metabar-inner">
+								<div class="pk-share-buttons-wrap pk-share-buttons-layout-simple pk-share-buttons-scheme-simple-light pk-share-buttons-has-counts pk-share-buttons-has-total-counts pk-share-buttons-metabar-post pk-share-buttons-mode-php pk-share-buttons-mode-rest" data-post-id="400590" data-share-url="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" >
+
+							<div class="pk-share-buttons-total pk-share-buttons-total-no-count">
+												<div class="pk-share-buttons-title pk-font-primary">Total</div>
+							<div class="pk-share-buttons-count pk-font-heading">0</div>
+							<div class="pk-share-buttons-label pk-font-secondary">Shares</div>
+										</div>
+				
+			<div class="pk-share-buttons-items">
+
+										<div class="pk-share-buttons-item pk-share-buttons-facebook pk-share-buttons-no-count" data-id="facebook">
+
+							<a href="https://www.facebook.com/sharer.php?u=https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" class="pk-share-buttons-link" target="_blank">
+
+																	<i class="pk-share-buttons-icon pk-icon pk-icon-facebook"></i>
+								
+								
+								
+																	<span class="pk-share-buttons-count pk-font-secondary">0</span>
+															</a>
+
+							
+							
+													</div>
+											<div class="pk-share-buttons-item pk-share-buttons-twitter pk-share-buttons-no-count" data-id="twitter">
+
+							<a href="https://x.com/share?&text=AEW%20Dynamite%20Results%20%E2%80%93%2012%2F23%2F26%20%28Holiday%20Bash%29&via=wrestleview&url=https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" class="pk-share-buttons-link" target="_blank">
+
+																	<i class="pk-share-buttons-icon pk-icon pk-icon-twitter"></i>
+								
+								
+								
+																	<span class="pk-share-buttons-count pk-font-secondary">0</span>
+															</a>
+
+							
+							
+													</div>
+											<div class="pk-share-buttons-item pk-share-buttons-pinterest pk-share-buttons-no-count" data-id="pinterest">
+
+							<a href="https://pinterest.com/pin/create/bookmarklet/?url=https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/&media=https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery.jpg" class="pk-share-buttons-link" target="_blank">
+
+																	<i class="pk-share-buttons-icon pk-icon pk-icon-pinterest"></i>
+								
+								
+								
+																	<span class="pk-share-buttons-count pk-font-secondary">0</span>
+															</a>
+
+							
+							
+													</div>
+								</div>
+		</div>
+						</div>
+				</div>
+				
+		<div class="cs-entry__content-wrap">
+			
+			<div class="entry-content">
+				
+<p class="wp-block-paragraph"><strong>AEW Dynamite Results<br>December 23, 2026<br>Wintrust Arena in Chicago, Illinois<br>Results by: Roy Nemer of Wrestleview.com</strong></p>
+
+
+
+<p class="wp-block-paragraph">AEW Dynamite kicks off with a clip from earlier in the day. We see MJF walking backstage and he is stopped by his sister. He tells her no more work visits and she tells him that the title has been very consuming. He tells her that wrestlers are around, they are pirates and you can&#8217;t trust them. She tells him that she loves him and she is coming every week until she knows he is good. He tells her she will go with the security guard and watch the show. She walks away and MJF begins to walk passed several AEW superstars. He gets face to face with Darby Allen and Kyle Fletcher. He tells MJF that deep down, MJF knows that Kyle is better than him and one day he will be the AEW World Champion. MJF says he has an interesting take on how he cheated in a match that has no rules. MJF tells him that he does respect him, he will give him some advice. He says Kyle wants his spot as the face and champion of the country, which he has done four times. He tells Kyle he has three options in life. HE can be a Fletcher prodigy, a Callis prodigy, or he can man up and be a protostar. MJF extends his hand and Kyle thanks him. Kyle says he wishes he can say the same and he passes. MJF turns around and he sees Andrade holding a paper that says he gets a World title shot.</p>
+
+
+
+<p class="wp-block-paragraph">We see clips of Worlds End.</p>
+
+
+
+<p class="wp-block-paragraph">Renee Paquette is backstage with Ilja and Lee Moriarty. They talk about their match later tonight for the AEW National Championship.</p>
+
+
+
+<p class="wp-block-paragraph">We cut to the ring for the first match.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>AEW National Championship &#8211; Ilja Dragunov (c) vs. Lee Moriarty</strong></p>
+
+
+
+<p class="wp-block-paragraph">The bell rings and we are under way. Ilja with a snap mare and he goes for the cover but Moriarty kicks out. Both wrestlers with reversals. Ilja with a head lock take down but Moriarty with a leg scissor but Ilja gets out of it. Moriarty with an arm drag but Ilja with an arm drag. Ilja with a chop to the chest and a senton. Ilja throws Moriarty into the turnbuckle and he hits Moriarty with a running boot. Ilja climbs the second rope and he lands a knee. Ilja goes for a pile driver but Moriarty gets out of it. Ilja goes for a kick but Moriarty with an ankle lock. Ilja with right hands. Moriarty goes for the cover but Ilja kicks out. Moriarty with a dragon screw.</p>
+
+
+
+<p class="wp-block-paragraph">-Commercial Break-</p>
+
+
+
+<p class="wp-block-paragraph">Back from commercial, both men with chops and Ilja with a German suplex. He goes for the cover but Moriarty kicks out. He grabs Moriarty but Moriarty with a double wrist lock. Ilja gets out of it, lifts Moriarty onto his shoulders and throws him. He goes for the cover but Moriarty kicks out. Ilja climbs the top rope and he jumps but Moriarty moves out of the way. Moriarty goes for the cover but Ilja kicks out. Moriarty goes for the crossface chicken wing but Ilja gets out of it. Ilja goes for a knee but Moriarty moves out of the way. Moriarty goes for the cover but Ilja kicks out. Moriarty goes for a double underhook suplex but Ilja with a right hand. Ilja with a kick to the face. He climbs the top rope and Ilja with a senton. He goes for the cover but Moriarty kicks out. Ilja with a powerbomb but Moriarty gets him in the triangle. Ilja lifts Moriarty up and gets out of it. Moriarty goes for a DDT but Ilja with a back body drop. Ilja with a torpedo Moscow. Ilja with a powerbomb and the D-Bomb. He goes for the cover and gets the pin.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Winner: Still AEW National Champion, Ilja Dragunov</strong></p>
+
+
+
+<p class="wp-block-paragraph">We cut to Tony Schiavone who is in the ring. Ilja tells him he is alive. He says another win but he defended this title so many times. He said before, he would ask himself, he feels he can fight even harder in front of the fans. He can fight even more brutal. He can be an absolute monster. And he thinks he can be an AEW World Champion.</p>
+
+
+
+<p class="wp-block-paragraph">Brody King&#8217;s music hits and out he comes. King says he has been busting his ass for years in AEW. He has been trios Champion, tag team Champion and Ilja thinks he can cut the line and challenge MJF for the World title. He says he knows he can be World champion because he has already beaten MJF in record time. He says next Friday on Dynamite, they will go one on one, the winner will challenge whoever is victorious between MJF and Takeshita. And he would like for Ilja to put the National title on the line. King says that Ilja believes in the art of war and he believes in the art of violence. They shake hands and King tells him that violence will prevail.</p>
+
+
+
+<p class="wp-block-paragraph">We cut to Renee Paquette who is with Wrathlanders. They talk about their match tonight. In comes Marina Shafir and they agree on their match.</p>
+
+
+
+<p class="wp-block-paragraph">-Commercial Break-</p>
+
+
+
+<p class="wp-block-paragraph">Back from commercial, Renee Paquette is with Darby Allen and Steven Borden. In comes Ricochet and he says for their match, tonight, it will be different. He says he will leave as TNT Champion. Darby tells him he will beat him and after that, the Gates will come out to beat him. Ricochet tells him no Gates and there will be a winner. He says he wants to walk into Revolution as the face of TNT. Darby tells Borden they&#8217;re good and Borden walks away.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Triangle of Madness (Julia Hart, Skye Blue and Thekla) vs. Marina Shafir and Wrathlander (Kris Statlander and Harley Cameron)</strong></p>
+
+
+
+<p class="wp-block-paragraph">The bell rings and we are under way. Marina and Hart start the match. Shafir with an arm bar and Kris is tagged in. Kris grabs Hart but Hart lands on her feet. Blue is tagged in. Blue with a head scissor take down. She gets on the second rope and lands a hurricanrana. Blue grabs Kris but Kris with a suplex. Cameron is tagged in and she clotheslines Blue. Marina is tagged in and she clotheslines Blue. Marina with right hands onto Hart and Thekla. Cameron is tagged in. She goes for the cover but Blue kicks out. She grabs Blue but Blue throws her and Thekla is tagged in.</p>
+
+
+
+<p class="wp-block-paragraph">-Commercial Break-</p>
+
+
+
+<p class="wp-block-paragraph">Back from commercial, Thekla with a double clothesline onto Hart and Blue. Marina is tagged in and in comes Thekla. Marina with a fisherman&#8217;s suplex. Marina with a back suplex onto Hart. She goes for the cover but Hart kicks out. Marina with a 619 and Marina to the outside of the ring. Thekla with a cross body off the top rope onto Marina. Blue with a kick onto Cameron and she throws Cameron into the ring. Hart with the Hartless. Blue and Thekla with modified abdominal stretches onto Kris and Marina in the ring. Marina kicks Blue to break it up. Hart goes for the cover but Cameron kicks out. Cameron with a knee to the face. Kris is tagged in and as is Blue. Kris with a kick to the side of the head. She lifts Blue and throws her onto the match. Cameron is tagged in and Cameron with a double knees to the face, Kris with a German suplex. Cameron goes for the cover but Blue kicks out. On the outside of the ring, Thekla with a stomp. In comes Blue and they double team Cameron. Blue goes for the cover and gets the pin.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Winners: Triangle of Madness</strong></p>
+
+
+
+<p class="wp-block-paragraph">-Commercial Break-</p>
+
+
+
+<p class="wp-block-paragraph">Back from commercial, Jon Moxley is backstage with the Death Riders. He says he always thought that AEW runs through Chicago. He says he made history in Chicago. He says he trains and performs like the Continental Champion. In come The Cut and they attack the Death Riders. They begin to fight to ringside and into the ring.</p>
+
+
+
+<p class="wp-block-paragraph">Out comes Mercedes Money. She says what a year it has been for her. She says all she dreamt about was being in this business. She grew up and realized that this business wasn&#8217;t big enough for her dreams and she dreamt bigger. And she dreamt big. She says she is still the AEW Women&#8217;s World Champion. She says she has to remind the women who she is. She says that she knows the people in the back want the spotlight and Championship but she is their new year revolution. And in April, she will walk into AEW Revolution as the AEW Women&#8217;s World Champion because she wants the biggest stage, the biggest match and the biggest main event. She challenges anyone from now until Revolution to train and become the best because in 2027, she is not chasing history, she is making history chase her.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>TNT Championship Match &#8211; Darby Allin (c) vs. Ricochet</strong></p>
+
+
+
+<p class="wp-block-paragraph">The bell rings and we are under way. Ricochet with a head lock but Allin throws him to the ropes and Ricochet with a shoulder tackle. Ricochet with an arm bar but Allin with head lock. Ricochet to the ropes and Allin with a shoulder tackle. Allin to the ropes but Ricochet with a knee to the face. He goes for the cover but Allin kicks out. Ricochet with two suplexes. He places Allin on the top rope. Ricochet with a right hand and he climbs the second rope. Allin with right hands and he falls onto the mat. Allin with a drop kick. Ricochet on the ring apron and he suplexes Allin to the outside of the ring.</p>
+
+
+
+<p class="wp-block-paragraph">-Commercial Break-</p>
+
+
+
+<p class="wp-block-paragraph">Back from commercial, Allin with a stunner. Allin gets on the second rope but Ricochet with a kick to the side of the head. Ricochet with a chop to the chest. He climbs the second rope but Allin with a guillotine. Allin with a code red and another code red. He goes for the cover but Ricochet kicks out. Allin climbs the top rope but Ricochet trips him up and he falls onto the ring apron and onto the outside of the ring. Ricochet to the outside and he throws Allin back into the ring. Allin rolls back to the outside of the ring and Ricochet to the outside. Allin with a drop kick and Ricochet hits the barricade. Allin places a chair and he sits Ricochet on it. Allin bites Ricochet and he gets on the ring apron. Allin to the top rope and he dropkicks Ricochet.</p>
+
+
+
+<p class="wp-block-paragraph">He throws Ricochet back into the ring and goes for the cover but Ricochet kicks out. Allin to the ropes but Ricochet with a back drop and a clothesline. He goes for the cover but Allin kicks out. He places Allin onto his shoulders and Ricochet climbs the second rope. Allin with elbows to the face and they fall onto the mat. Allin with a crossface but Ricochet gets to the ropes. Ricochet rolls to the outside of the ring. Allin goes for a suicide dive but Ricochet with a knee to the face. Ricochet grabs a table from under the ring. Ricochet places Allin on the table and Ricochet with a springboard splash onto Allin through the table.</p>
+
+
+
+<p class="wp-block-paragraph">Two minutes remain in the match.</p>
+
+
+
+<p class="wp-block-paragraph">Ricochet throws Allin back into the ring. Ricochet with a springboard 450 splash. He goes for the cover but Allin kicks out. Ricochet climbs the top rope and he goes for a shooting star press, Allin moves out of the way, Ricochet lands on his feet and Allin gets him in the Scorpion Death Lock. Allin lets go of the hold, he goes for the cover and gets the pin.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Winner: Still TNT Champion, Darby Allin</strong></p>
+
+
+
+<p class="wp-block-paragraph">Ricochet grabs Allin after the match and he extends his hand. Allin shakes his hand and Ricochet leaves the ring.</p>
+
+
+
+<p class="wp-block-paragraph">Kyle Fletcher&#8217;s music hits and out he comes. Fletcher gets in the ring and he points to the TNT Championship. He picks up the title and gives it to Allin. Fletcher claps and he leaves the ring.</p>
+			</div>
+
+						<div class="cs-entry__after-share-buttons">
+						<div class="pk-share-buttons-wrap pk-share-buttons-layout-simple pk-share-buttons-scheme-simple-light pk-share-buttons-has-counts pk-share-buttons-has-total-counts pk-share-buttons-after-post pk-share-buttons-mode-php pk-share-buttons-mode-rest" data-post-id="400590" data-share-url="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" >
+
+							<div class="pk-share-buttons-total pk-share-buttons-total-no-count">
+												<div class="pk-share-buttons-title pk-font-primary">Total</div>
+							<div class="pk-share-buttons-count pk-font-heading">0</div>
+							<div class="pk-share-buttons-label pk-font-secondary">Shares</div>
+										</div>
+				
+			<div class="pk-share-buttons-items">
+
+										<div class="pk-share-buttons-item pk-share-buttons-facebook pk-share-buttons-no-count" data-id="facebook">
+
+							<a href="https://www.facebook.com/sharer.php?u=https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" class="pk-share-buttons-link" target="_blank">
+
+																	<i class="pk-share-buttons-icon pk-icon pk-icon-facebook"></i>
+								
+								
+																	<span class="pk-share-buttons-label pk-font-primary">Share</span>
+								
+																	<span class="pk-share-buttons-count pk-font-secondary">0</span>
+															</a>
+
+							
+							
+													</div>
+											<div class="pk-share-buttons-item pk-share-buttons-twitter pk-share-buttons-no-count" data-id="twitter">
+
+							<a href="https://x.com/share?&text=AEW%20Dynamite%20Results%20%E2%80%93%2012%2F23%2F26%20%28Holiday%20Bash%29&via=wrestleview&url=https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/" class="pk-share-buttons-link" target="_blank">
+
+																	<i class="pk-share-buttons-icon pk-icon pk-icon-twitter"></i>
+								
+								
+																	<span class="pk-share-buttons-label pk-font-primary">Tweet</span>
+								
+																	<span class="pk-share-buttons-count pk-font-secondary">0</span>
+															</a>
+
+							
+							
+													</div>
+											<div class="pk-share-buttons-item pk-share-buttons-pinterest pk-share-buttons-no-count" data-id="pinterest">
+
+							<a href="https://pinterest.com/pin/create/bookmarklet/?url=https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/&media=https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery.jpg" class="pk-share-buttons-link" target="_blank">
+
+																	<i class="pk-share-buttons-icon pk-icon pk-icon-pinterest"></i>
+								
+								
+																	<span class="pk-share-buttons-label pk-font-primary">Pin it</span>
+								
+																	<span class="pk-share-buttons-count pk-font-secondary">0</span>
+															</a>
+
+							
+							
+													</div>
+								</div>
+		</div>
+				</div>
+			
+<div id="disqus_thread"></div>
+		</div>
+
+		
+	</div>
+
+	</div>
+
+		
+	
+	
+</div>
+
+
+	<aside id="secondary" class="cs-widget-area cs-sidebar__area">
+		<div class="cs-sidebar__inner">
+						<div class="widget powerkit_social_links_widget-2 powerkit_social_links_widget">
+		<div class="widget-body">
+			<h5 class="cs-section-heading cnvs-block-section-heading is-style-cnvs-block-section-heading-default halignleft  "><span class="cnvs-section-title"><span>Follow-us</span></span></h5>	<div class="pk-social-links-wrap  pk-social-links-template-inline pk-social-links-align-default pk-social-links-scheme-light pk-social-links-titles-disabled pk-social-links-counts-disabled pk-social-links-labels-enabled">
+		<div class="pk-social-links-items">
+								<div class="pk-social-links-item pk-social-links-twitter  pk-social-links-no-count" data-id="twitter">
+						<a href="https://x.com/wrestleview" class="pk-social-links-link" target="_blank" rel="" aria-label="Twitter">
+							<i class="pk-social-links-icon pk-icon pk-icon-twitter"></i>
+							
+							
+							
+															<span class="pk-social-links-label pk-font-secondary">Followers</span>
+													</a>
+					</div>
+										<div class="pk-social-links-item pk-social-links-youtube  pk-social-links-no-count" data-id="youtube">
+						<a href="https://www.youtube.com/channel/wrestleviewlive" class="pk-social-links-link" target="_blank" rel="" aria-label="YouTube">
+							<i class="pk-social-links-icon pk-icon pk-icon-youtube"></i>
+							
+							
+							
+															<span class="pk-social-links-label pk-font-secondary">Subscribers</span>
+													</a>
+					</div>
+										<div class="pk-social-links-item pk-social-links-facebook  pk-social-links-no-count" data-id="facebook">
+						<a href="https://facebook.com/wrestleview" class="pk-social-links-link" target="_blank" rel="" aria-label="Facebook">
+							<i class="pk-social-links-icon pk-icon pk-icon-facebook"></i>
+							
+							
+							
+															<span class="pk-social-links-label pk-font-secondary">Likes</span>
+													</a>
+					</div>
+										<div class="pk-social-links-item pk-social-links-instagram  pk-social-links-no-count" data-id="instagram">
+						<a href="https://www.instagram.com/wrestleview" class="pk-social-links-link" target="_blank" rel="" aria-label="Instagram">
+							<i class="pk-social-links-icon pk-icon pk-icon-instagram"></i>
+							
+							
+							
+															<span class="pk-social-links-label pk-font-secondary">Followers</span>
+													</a>
+					</div>
+							</div>
+	</div>
+			</div>
+
+		</div><div class="widget powerkit_widget_posts-2 powerkit_widget_posts"><h5 class="cs-section-heading cnvs-block-section-heading is-style-cnvs-block-section-heading-default halignleft  "><span class="cnvs-section-title"><span>Latest News</span></span></h5>
+			<div class="widget-body pk-widget-posts pk-widget-posts-template-default pk-widget-posts-template-list posts-per-page-5">
+				<ul>
+											<li class="pk-post-item">
+									<article class="post-400611 post type-post status-publish format-standard has-post-thumbnail category-featured-top-story category-wwe-news tag-chelsea-green tag-injury-update tag-surgery tag-wwe cs-entry cs-video-wrap" style="">
+			<div class="cs-entry__outer">
+									<div class="cs-entry__inner cs-entry__thumbnail cs-overlay-ratio cs-ratio-square">
+						<div class="cs-overlay-background cs-overlay-transparent">
+							<img width="80" height="80" src="https://www.wrestleview.com/wp-content/uploads/2026/12/chelsea_champ-1-80x80.jpg" class="attachment-csco-smaller size-csco-smaller wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.wrestleview.com/wp-content/uploads/2026/12/chelsea_champ-1-80x80.jpg 80w, https://www.wrestleview.com/wp-content/uploads/2026/12/chelsea_champ-1-110x110.jpg 110w" sizes="auto, (max-width: 80px) 100vw, 80px" />						</div>
+
+						<a class="cs-overlay-link" href="https://www.wrestleview.com/featured-top-story/400611-former-wwe-champion-undergoes-successful-surgery-2/"></a>
+					</div>
+				
+				<div class="cs-entry__inner cs-entry__content">
+					
+					<h3 class="cs-entry__title">
+						<a href="https://www.wrestleview.com/featured-top-story/400611-former-wwe-champion-undergoes-successful-surgery-2/">Former WWE champion undergoes successful surgery</a>
+					</h3>
+
+									</div>
+			</div>
+		</article>
+								</li>
+											<li class="pk-post-item">
+									<article class="post-400594 post type-post status-publish format-standard has-post-thumbnail category-wwe-news tag-ratings tag-smackdown tag-usa-network tag-wwe cs-entry cs-video-wrap" style="">
+			<div class="cs-entry__outer">
+									<div class="cs-entry__inner cs-entry__thumbnail cs-overlay-ratio cs-ratio-square">
+						<div class="cs-overlay-background cs-overlay-transparent">
+							<img width="80" height="80" src="https://www.wrestleview.com/wp-content/uploads/2026/12/SD1218-1-80x80.jpg" class="attachment-csco-smaller size-csco-smaller wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.wrestleview.com/wp-content/uploads/2026/12/SD1218-1-80x80.jpg 80w, https://www.wrestleview.com/wp-content/uploads/2026/12/SD1218-1-110x110.jpg 110w" sizes="auto, (max-width: 80px) 100vw, 80px" />						</div>
+
+						<a class="cs-overlay-link" href="https://www.wrestleview.com/wwe-news/400594-wwe-smackdown-viewership-and-key-demo-down-5/"></a>
+					</div>
+				
+				<div class="cs-entry__inner cs-entry__content">
+					
+					<h3 class="cs-entry__title">
+						<a href="https://www.wrestleview.com/wwe-news/400594-wwe-smackdown-viewership-and-key-demo-down-5/">WWE SmackDown viewership and key demo down</a>
+					</h3>
+
+									</div>
+			</div>
+		</article>
+								</li>
+											<li class="pk-post-item">
+									<article class="post-400590 post type-post status-publish format-standard has-post-thumbnail category-aew-dynamite-results category-top-story cs-entry cs-video-wrap" style="">
+			<div class="cs-entry__outer">
+									<div class="cs-entry__inner cs-entry__thumbnail cs-overlay-ratio cs-ratio-square">
+						<div class="cs-overlay-background cs-overlay-transparent">
+							<img width="80" height="80" src="https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-80x80.jpg" class="attachment-csco-smaller size-csco-smaller wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-80x80.jpg 80w, https://www.wrestleview.com/wp-content/uploads/2026/12/Screenshot_20261223_193421_Gallery-110x110.jpg 110w" sizes="auto, (max-width: 80px) 100vw, 80px" />						</div>
+
+						<a class="cs-overlay-link" href="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/"></a>
+					</div>
+				
+				<div class="cs-entry__inner cs-entry__content">
+					
+					<h3 class="cs-entry__title">
+						<a href="https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/">AEW Dynamite Results – 12/23/26 (Holiday Bash)</a>
+					</h3>
+
+									</div>
+			</div>
+		</article>
+								</li>
+											<li class="pk-post-item">
+									<article class="post-400586 post type-post status-publish format-standard has-post-thumbnail category-aew-news category-featured-top-story category-wwe-news tag-aew tag-bayley tag-free-agency tag-revolution tag-wwe cs-entry cs-video-wrap" style="">
+			<div class="cs-entry__outer">
+									<div class="cs-entry__inner cs-entry__thumbnail cs-overlay-ratio cs-ratio-square">
+						<div class="cs-overlay-background cs-overlay-transparent">
+							<img width="80" height="80" src="https://www.wrestleview.com/wp-content/uploads/2026/12/bayley-80x80.jpg" class="attachment-csco-smaller size-csco-smaller wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.wrestleview.com/wp-content/uploads/2026/12/bayley-80x80.jpg 80w, https://www.wrestleview.com/wp-content/uploads/2026/12/bayley-110x110.jpg 110w" sizes="auto, (max-width: 80px) 100vw, 80px" />						</div>
+
+						<a class="cs-overlay-link" href="https://www.wrestleview.com/featured-top-story/400586-report-bayley-well-aware-of-a-lucrative-deal-if-she-leaves-wwe/"></a>
+					</div>
+				
+				<div class="cs-entry__inner cs-entry__content">
+					
+					<h3 class="cs-entry__title">
+						<a href="https://www.wrestleview.com/featured-top-story/400586-report-bayley-well-aware-of-a-lucrative-deal-if-she-leaves-wwe/">Report: Bayley &#8216;well aware&#8217; of a lucrative deal if she leaves WWE</a>
+					</h3>
+
+									</div>
+			</div>
+		</article>
+								</li>
+											<li class="pk-post-item">
+									<article class="post-400581 post type-post status-publish format-standard has-post-thumbnail category-impact-news category-impact-wrestling-news tag-mr-elegance tag-re-signing tag-tna cs-entry cs-video-wrap" style="">
+			<div class="cs-entry__outer">
+									<div class="cs-entry__inner cs-entry__thumbnail cs-overlay-ratio cs-ratio-square">
+						<div class="cs-overlay-background cs-overlay-transparent">
+							<img width="80" height="80" src="https://www.wrestleview.com/wp-content/uploads/2026/12/MrE-1-1-80x80.jpg" class="attachment-csco-smaller size-csco-smaller wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://www.wrestleview.com/wp-content/uploads/2026/12/MrE-1-1-80x80.jpg 80w, https://www.wrestleview.com/wp-content/uploads/2026/12/MrE-1-1-110x110.jpg 110w" sizes="auto, (max-width: 80px) 100vw, 80px" />						</div>
+
+						<a class="cs-overlay-link" href="https://www.wrestleview.com/impact-wrestling-news/400581-tna-announces-the-re-signing-of-mr-elegance/"></a>
+					</div>
+				
+				<div class="cs-entry__inner cs-entry__content">
+					
+					<h3 class="cs-entry__title">
+						<a href="https://www.wrestleview.com/impact-wrestling-news/400581-tna-announces-the-re-signing-of-mr-elegance/">TNA announces the re-signing of Mr. Elegance</a>
+					</h3>
+
+									</div>
+			</div>
+		</article>
+								</li>
+									</ul>
+			</div>
+
+			</div>					</div>
+	</aside>
+	
+							
+						</div>
+
+						
+					</div>
+
+					
+				</div>
+
+				
+			</main>
+
+		
+		
+<footer class="cs-footer cs-footer-one" data-scheme="dark">
+	<div class="cs-container">
+		<div class="cs-footer__item">
+			<div class="cs-footer__col  cs-col-left">
+				<div class="cs-footer__inner">
+							<div class="cs-logo">
+			<a class="cs-footer__logo cs-logo-default" href="https://www.wrestleview.com/">
+				<img src="https://www.wrestleview.com/wp-content/uploads/2021/08/wv-fav-icon-2021.png"  alt="WWE News, WWE Results, AEW News, AEW Results" >			</a>
+
+									<a class="cs-footer__logo cs-logo-dark" href="https://www.wrestleview.com/">
+							<img src="https://www.wrestleview.com/wp-content/uploads/2021/08/wv-fav-icon-2021.png"  alt="WWE News, WWE Results, AEW News, AEW Results" >						</a>
+							</div>
+		
+								<div class="cs-footer__desc">
+				© 1997-2026
+<p>
+Wrestleview.com is your source for everything pro wrestling since 1997.
+Daily updates with WWE News, AEW News, Indy News and the latest
+Wrestling Results for WWE Raw, WWE Smackdown, AEW Rampage, AEW Dynamite and
+more. Live coverage of WWE, AEW and iMPACT PPV events. Plus, feature writers
+reviewing weekly wrestling shows, podcasts, wrestling information and
+more. [ <a href="https://www.wrestleview.com/privacy-policy">Privacy Policy</a> ]			</div>
+							</div>
+			</div>
+			<div class="cs-footer__col cs-col-center">
+							<div class="footer-nav-menu">
+				<ul id="menu-wv-menu-2023" class="cs-footer__nav "><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-189705"><a href="http://www.wrestleview.com">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-192987"><a href="https://www.wrestleview.com/contact-us/">Contact</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-189706"><a href="#">News</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-189711"><a href="#">Results</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-189717"><a href="#">Commentary</a></li>
+</ul>			</div>
+						</div>
+			<div class="cs-footer__col cs-col-right">
+				<div class="cs-footer-social-links">
+									</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+		
+	</div>
+
+	
+</div>
+
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/networker/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<a href="#top" class="pk-scroll-to-top">
+				<i class="pk-icon pk-icon-up"></i>
+			</a>
+					<div class="pk-mobile-share-overlay">
+							</div>
+			<script id='kirki-viewport-lists'>var kirkiViewports = {"md":{"value":1200,"scale":1,"minWidth":1200,"maxWidth":1200,"title":"Desktop","icon":"desktop","activeIcon":"desktop-hover","id":"md","type":"max"},"tablet":{"value":1199,"scale":1,"minWidth":1199,"maxWidth":1199,"title":"Tablet","icon":"tablet-default","activeIcon":"tablet-hover","type":"max","id":"tablet"},"mobile":{"value":767,"scale":1,"minWidth":767,"maxWidth":767,"title":"Phone","icon":"phone-vr-default","activeIcon":"phone-vr-hover","type":"max","id":"mobile"}};</script><script id='kirki-variable-lists'>var kirkiCSSVariable = {"data":[{"title":"Colors","key":"color","modes":[{"title":"Default","key":"default"}],"variables":[]},{"title":"Numbers","key":"size","modes":[{"title":"Default","key":"default"}],"variables":[]},{"title":"Text Styles","key":"text-style","modes":[{"title":"Default","key":"default"}],"variables":[]},{"title":"Font Family","key":"font-family","modes":[{"title":"Default","key":"default"}],"variables":[]}]};</script><script id="kirki-api-and-nonce">
+			window.wp_kirki = {
+				ajaxUrl: "https://www.wrestleview.com/wp-admin/admin-ajax.php",
+				restUrl: "https://www.wrestleview.com/wp-json/",
+				siteUrl: "https://www.wrestleview.com",
+				apiVersion: "v1",
+				postId: "400590",
+				nonce: "24308d8269",
+				call_from: "",
+				templateId: "",
+				context: {"id":400590,"type":"post"}
+			};
+			</script><div id="fb-root"></div><script id="powerkit-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/assets/js/_scripts.js?ver=3.1.1"></script>
+<script id="wp-hooks-js" src="https://www.wrestleview.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://www.wrestleview.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="https://www.wrestleview.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.6"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/www.wrestleview.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="https://www.wrestleview.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.6"></script>
+<script id="disqus_count-js-extra">
+var countVars = {"disqusShortname":"wrestleview"};
+//# sourceURL=disqus_count-js-extra
+</script>
+<script id="disqus_count-js" src="https://www.wrestleview.com/wp-content/plugins/disqus-comment-system/public/js/comment_count.js?ver=3.1.6"></script>
+<script id="disqus_embed-js-extra">
+var embedVars = {"disqusConfig":{"integration":"wordpress 3.1.6 7.1.5"},"disqusIdentifier":"400590 https://www.wrestleview.com/?p=400590","disqusShortname":"wrestleview","disqusTitle":"AEW Dynamite Results \u2013 12/23/26 (Holiday Bash)","disqusUrl":"https://www.wrestleview.com/aew-dynamite-results/400590-aew-dynamite-results-12-23-26-holiday-bash/","postId":"400590"};
+//# sourceURL=disqus_embed-js-extra
+</script>
+<script id="disqus_embed-js" src="https://www.wrestleview.com/wp-content/plugins/disqus-comment-system/public/js/comment_embed.js?ver=3.1.6"></script>
+<script id="powerkit-basic-elements-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/basic-elements/public/js/public-powerkit-basic-elements.js?ver=4.0.0"></script>
+<script id="justifiedgallery-js" src="https://www.wrestleview.com/wp-content/plugins/canvas/components/justified-gallery/block/jquery.justifiedGallery.min.js?ver=2.5.5"></script>
+<script id="powerkit-justified-gallery-js-extra">
+var powerkitJG = {"rtl":""};
+//# sourceURL=powerkit-justified-gallery-js-extra
+</script>
+<script id="powerkit-justified-gallery-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/justified-gallery/public/js/public-powerkit-justified-gallery.js?ver=3.1.1"></script>
+<script id="imagesloaded-js" src="https://www.wrestleview.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0"></script>
+<script id="glightbox-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/lightbox/public/js/glightbox.min.js?ver=3.1.1"></script>
+<script id="powerkit-lightbox-js-extra">
+var powerkit_lightbox_localize = {"text_previous":"Previous","text_next":"Next","text_close":"Close","text_loading":"Loading","text_counter":"of","single_image_selectors":".entry-content img","gallery_selectors":".wp-block-gallery, .gallery","exclude_selectors":"","zoom_icon":"true"};
+//# sourceURL=powerkit-lightbox-js-extra
+</script>
+<script id="powerkit-lightbox-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/lightbox/public/js/public-powerkit-lightbox.js?ver=3.1.1"></script>
+<script id="powerkit-opt-in-forms-js-extra">
+var opt_in = {"ajax_url":"https://www.wrestleview.com/wp-admin/admin-ajax.php","warning_privacy":"Please confirm that you agree with our policies.","is_admin":"","server_error":"Server error occurred. Please try again later."};
+//# sourceURL=powerkit-opt-in-forms-js-extra
+</script>
+<script id="powerkit-opt-in-forms-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/opt-in-forms/public/js/public-powerkit-opt-in-forms.js?ver=3.1.1"></script>
+<script id="powerkit-pinterest-js" async="async" defer="defer" src="//assets.pinterest.com/js/pinit.js?ver=3.1.1"></script>
+<script id="powerkit-pin-it-js-extra">
+var powerkit_pinit_localize = {"image_selectors":".entry-content img","exclude_selectors":".cnvs-block-row,.cnvs-block-section,.cnvs-block-posts .entry-thumbnail,.cnvs-post-thumbnail,.pk-block-author,.pk-featured-categories img,.pk-inline-posts-container img,.pk-instagram-image,.pk-subscribe-image,.wp-block-cover,.pk-block-posts,.cs-posts-area__main,.cs-entry","only_hover":"true"};
+//# sourceURL=powerkit-pin-it-js-extra
+</script>
+<script id="powerkit-pin-it-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/pinterest/public/js/public-powerkit-pin-it.js?ver=3.1.1"></script>
+<script id="powerkit-scroll-to-top-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/scroll-to-top/public/js/public-powerkit-scroll-to-top.js?ver=3.1.1"></script>
+<script id="powerkit-share-buttons-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/share-buttons/public/js/public-powerkit-share-buttons.js?ver=3.1.1"></script>
+<script id="flickity-js" src="https://www.wrestleview.com/wp-content/plugins/canvas/components/slider-gallery/block/flickity.pkgd.min.js?ver=2.5.5"></script>
+<script id="powerkit-slider-gallery-js-extra">
+var powerkit_sg_flickity = {"page_info_sep":" of "};
+//# sourceURL=powerkit-slider-gallery-js-extra
+</script>
+<script id="powerkit-slider-gallery-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/slider-gallery/public/js/public-powerkit-slider-gallery.js?ver=3.1.1"></script>
+<script id="powerkit-table-of-contents-js-extra">
+var powerkit_toc_config = {"label_show":"Show","label_hide":"Hide"};
+//# sourceURL=powerkit-table-of-contents-js-extra
+</script>
+<script id="powerkit-table-of-contents-js" src="https://www.wrestleview.com/wp-content/plugins/powerkit/modules/table-of-contents/public/js/public-powerkit-table-of-contents.js?ver=3.1.1"></script>
+<script id="csco-scripts-js-extra">
+var csLocalize = {"siteSchemeMode":"light","siteSchemeToogle":""};
+var csco_mega_menu = {"rest_url":"https://www.wrestleview.com/wp-json/csco/v1/menu-posts","current_lang":"","current_locale":"en_US"};
+//# sourceURL=csco-scripts-js-extra
+</script>
+<script id="csco-scripts-js" src="https://www.wrestleview.com/wp-content/themes/networker/assets/js/scripts.js?ver=2.0.0"></script>
+<script id="powerkit-facebook-sdk-js" src="https://connect.facebook.net/en_US/sdk.js?ver=3.1.1#xfbml=1&#038;version=v17.0&#038;appId=&#038;autoLogAppEvents=1"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.wrestleview.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://www.wrestleview.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+	<script type="text/javascript">
+		"use strict";
+
+		(function($) {
+
+			$( window ).on( 'load', function() {
+
+				// Each All Share boxes.
+				$( '.pk-share-buttons-mode-rest' ).each( function() {
+
+					var powerkitButtonsIds = [],
+						powerkitButtonsBox = $( this );
+
+					// Check Counts.
+					if ( ! powerkitButtonsBox.hasClass( 'pk-share-buttons-has-counts' ) && ! powerkitButtonsBox.hasClass( 'pk-share-buttons-has-total-counts' ) ) {
+						return;
+					}
+
+					powerkitButtonsBox.find( '.pk-share-buttons-item' ).each( function() {
+						if ( $( this ).attr( 'data-id' ).length > 0 ) {
+							powerkitButtonsIds.push( $( this ).attr( 'data-id' ) );
+						}
+					});
+
+					// Generate accounts data.
+					var powerkitButtonsData = {};
+
+					if( powerkitButtonsIds.length > 0 ) {
+						powerkitButtonsData = {
+							'ids'     : powerkitButtonsIds.join(),
+							'post_id' : powerkitButtonsBox.attr( 'data-post-id' ),
+							'url'     : powerkitButtonsBox.attr( 'data-share-url' ),
+						};
+					}
+
+					// Get results by REST API.
+					$.ajax({
+						type: 'GET',
+						url: 'https://www.wrestleview.com/wp-json/social-share/v1/get-shares',
+						data: powerkitButtonsData,
+						beforeSend: function(){
+
+							// Add Loading Class.
+							powerkitButtonsBox.addClass( 'pk-share-buttons-loading' );
+						},
+						success: function( response ) {
+
+							if ( ! $.isEmptyObject( response ) && ! response.hasOwnProperty( 'code' ) ) {
+
+								// Accounts loop.
+								$.each( response, function( index, data ) {
+
+									if ( index !== 'total_count' ) {
+
+										// Find Bsa Item.
+										var powerkitButtonsItem = powerkitButtonsBox.find( '.pk-share-buttons-item[data-id="' + index + '"]');
+
+										// Set Count.
+										if ( data.hasOwnProperty( 'count' ) && data.count  ) {
+
+											powerkitButtonsItem.removeClass( 'pk-share-buttons-no-count' ).addClass( 'pk-share-buttons-item-count' );
+											powerkitButtonsItem.find( '.pk-share-buttons-count' ).html( data.count );
+
+										} else {
+											powerkitButtonsItem.addClass( 'pk-share-buttons-no-count' );
+										}
+									}
+								});
+
+								if ( powerkitButtonsBox.hasClass( 'pk-share-buttons-has-total-counts' ) && response.hasOwnProperty( 'total_count' ) ) {
+									var powerkitButtonsTotalBox = powerkitButtonsBox.find( '.pk-share-buttons-total' );
+
+									if ( response.total_count ) {
+										powerkitButtonsTotalBox.find( '.pk-share-buttons-count' ).html( response.total_count );
+										powerkitButtonsTotalBox.show().removeClass( 'pk-share-buttons-total-no-count' );
+									}
+								}
+							}
+
+							// Remove Loading Class.
+							powerkitButtonsBox.removeClass( 'pk-share-buttons-loading' );
+						},
+						error: function() {
+
+							// Remove Loading Class.
+							powerkitButtonsBox.removeClass( 'pk-share-buttons-loading' );
+						}
+					});
+				});
+			});
+
+		})(jQuery);
+	</script>
+	<script data-no-optimize='1' data-cfasync='false' id='adblock-detection-6e0e645'>(function(){(function(e){if(e.cookie.indexOf(`__adblocker`)===-1){let t=!1,n=function(){t=!0};window.addEventListener(`pagehide`,n);let r=navigator.userAgent,i=/AppleWebKit/.test(r)&&!/Chrome/.test(r)||/\b(iPad|iPhone|iPod)\b/.test(r),a=[`ads.rapt-c-1.net`,`ads.rapt-c-0.net`],o=r=>{let s=new XMLHttpRequest;s.open(`GET`,`https://${a[r]}/abd/abd.js`,!0),s.onreadystatechange=function(){if(s.readyState!==4)return;if(s.onreadystatechange=null,s.status!==200&&r===0){o(1);return}if(window.removeEventListener(`pagehide`,n),s.status===200){if(s.responseText.trim()){let t=e.createElement(`script`);t.innerHTML=s.responseText,e.getElementsByTagName(`head`)[0].appendChild(t)}return}if(!navigator.onLine||t||i&&e.visibilityState===`hidden`)return;let a=new Date;a.setTime(a.getTime()+3e5),e.cookie=`__adblocker=true; expires=`+a.toUTCString()+`; path=/`},s.send()};o(0)}})(document)})();</script><script data-no-optimize='1' data-cfasync='false' data-abr-mode='light' id='rtv-6f0a'>(function () {
+  var currentScript = document.currentScript;
+  var recoveryMode = currentScript && currentScript.dataset && currentScript.dataset.abrMode ? currentScript.dataset.abrMode : 'light';
+
+  // Check for detection cookie
+  function checkCookie() {
+    var theCookie = document.cookie.match('(^|[^;]+)\\s*__adblocker\\s*=\\s*([^;]+)');
+    return theCookie && theCookie.pop();
+  }
+
+  function addLightScripts() {
+/*level: light trigger: api domain: raptive.com ts: 1796752198314*/
+!function(){const e=document.createElement("script");e.async=!0,e.id="KtIOoJGAJv",e.setAttribute("data-sdk","wp-l/1.1.13"),e.setAttribute("data-cfasync","false"),e.setAttribute("nowprocket",""),e.setAttribute("src","https://html-load.com/bundle.js"),e.setAttribute("charset","UTF-8"),e.setAttribute("onload","(async()=>{var e,t,r,o,a,n,s,i,c=function(o,a){for(e=a||o.length,t='',r=0;r<e;r++)t+=o[1699*(r+224)%e];return t},l=c('renCea . ldtt. sKros mlhcn '+' laso leseoPai ew Oolik ati',54),d=c('BVQgwWY0lmV=rorre&=dItneve?=niamod&D3%QWZrN2bsJGIJ'),h=c('apederor-m/r//om:rosrcpe.t.tttrhrolop'),m=c('?-pZ0ve:QWno/3gIte&V=cooJemtaGrmensrdrh2VlrtrlersWYep/%wtrrDQd.pdB&ormIr/.iJoor=b=aotNm'),w=c('n/ot/rIrtde.=pc&ooermrt/r.moeorrd=raholtr?t-eprvsee:p'),f=c('ecre tF rbllnetd '+' ype iipiadel woasoso',38),p=c('dPa l slk.lsao '+' oe eelwibc',26),u=c('Pmeosri'),y=c('g:r?lpprrtrpd=rrorrm=&ecph/ttisot_teoeh-ealo/luroet/.y'),g=c('sdle_aodmlaao_d'),_=c('0liip31d;1ivh;tfens47x-0h;1ip:;ft;82nh:e0t0;exoo64ez0gw:wotd:i74:ivth0d:'),v=c('r-cersr-elpoetrroo'),b=c('dPa l sat.lsao '+' ie eelwitn',26);try{if(o=e=>{try{const t=l;('hidden'===document.visibilityState||(()=>{try{const e=new window.URL(location.href);return!(!e.searchParams.getAll('_as_bfa_retry').includes('1')&&!confirm(t))||(e.searchParams.set('_as_bfa_retry','1'),location.replace(e.href),!1)}catch(e){return!0}})())&&(location.href=a+'?url='+s(C.href)+'&error='+s(e)+'&domain='+n)}catch(t){location.href=a+d+n}},a=h,n='html-load.com',(()=>{let e;try{if(e=new window.URL(location.href),!e.searchParams.getAll('_as_bfa_retry').includes('1'))return!1}catch(o){return!1}let t=location.href;try{e.searchParams.delete('_as_bfa_retry'),t=e.href}catch(o){}let r=m+n;try{r=w+encodeURIComponent(btoa(f+n+p+n))+'&domain='+n+'&url='+encodeURIComponent(btoa(t))}catch(o){}return location.href=r,!0})())return;s=btoa;const e=window,t=e[u],r=document,c=e=>new t((t=>{const r=.1*e,o=e+Math.floor(2*Math.random()*r)-r;setTimeout(t,o)})),I=e.addEventListener.bind(e),P=e.postMessage.bind(e),S='message',C=location,M=Math.random,L=clearInterval,R='setAttribute';i=async e=>{try{if(location.hostname.endsWith('index.hr')&&accountService.UserHasPremium())return}catch(w){}try{localStorage.setItem(C.host+'_fa_'+s('last_bfa_at'),Date.now().toString())}catch(f){}setInterval((()=>{const e=r.body;e&&(e.remove(),e.innerHTML='')}),100);const i=await fetch(y+s(C.href)+'&error='+s(e)+'&request_id='+s(Math.random().toString().slice(2)),{method:'POST'}).then((e=>e.text())),c=new t((e=>{I('message',(t=>{t.data===g&&e()}))}));let l=r.createElement('iframe');l.src=a+'?url='+s(C.href)+'&eventId='+i+'&error='+s(e)+'&domain='+n,l[R]('style',_);const d=e=>{v===e.data&&(l.remove(),removeEventListener('message',d))};I('message',d),r.documentElement.appendChild(l);const h=new t(((t,r)=>{c.then(t),setTimeout((()=>r(e)),3e3)})),m=setInterval((()=>{(()=>{const e=l.getBoundingClientRect();return'none'!==getComputedStyle(l).display&&0!==e.width&&0!==e.height})()||(L(m),o(e))}),1e3);await h};const U=()=>new t(((e,t)=>{let r=M().toString(),o=M().toString();I(S,(e=>e.data===r&&P(o,'*'))),I(S,(t=>t.data===o&&e())),P(r,'*')})),W=async()=>{try{let e=!1;const t=M().toString(),r=new MessageChannel;if(r.port1.onmessage=r=>{const o=r.data;o&&'as_res_v1'===o.type&&o.key===t&&(e=!0)},P({type:'as_req_v1',key:t},'*',[r.port2]),await U(),await c(500),r.port1.close(),e)return!0}catch(e){}return!1},k=[100,500,1e3],x=s('_bfa_message'+location.hostname);for(let o=0;o<=k.length&&!await W();o++){if(window[x])throw window[x];if(o===k.length-1)throw f+n+b+n;await c(k[o])}}catch(I){try{await i(I)}catch(P){o(I)}}})();"),e.setAttribute("onerror","(async()=>{var e,t,r,o,n,a,i,c,l=function(o,n){for(e=n||o.length,t='',r=0;r<e;r++)t+=o[607*(r+429)%e];return t},s=l('ae. mta o Olis.Psohro aKlce lirinnld ok Cetes '+' estw al',54),d=l('Wrd?dZGw==eoWJgV&vmQsQmeea%bVlrni32B0rtnDNJYoI=&rI'),h=l('e-rmaprtopcot/orrt/lse.roodt/rre.mh:p'),m=l('/r:rsep&t=tdhI=tnnieavmeo?dl&aDd3o%mQ/WmZorcN.2tbrsoJpGeIrJ-BrVoQrgrweW.Yt0rlompVe=rr/o'),p=l('r?tes&aottdoeoht/-ereoo/re.r:elr.p=dprtImrp=nmrrovcr/'),u=l('eporp etisbew daol ot deliaF ecnis ylr'),w=l('Pa l slk.lsao '+' oe eelwibcd',26),f=l('sriPmeo'),v=l('uxHLvwzcv82Lz9WZ0hCLl5iao5mLt0lZvIHLvw2ZpJWc09WZ052IwB2Oj9mLvVHLvR3ZkwiclMWbz5Wc012Ij9XWjRmLvVHZjpHbjBiYlMWYionYv52ImRGc05mc05Hdjpybv0WYsMWYi5CLoZidmQGc00ich0ibtpyYuR2duRWbi5iL6w2Iwxycs0ibhByZlhyYuRWbzRHbz52L6xnavJ2c0NiYlxHbjpCLqRGbz9GY=FWI6xna05md15HY'),b=l('EddarenetsiLtnev'),y=l('ycNLejCMSIXwhsTADmQ'),_=l('k-mld-e-1ioecc20narh'),g=l('po=/&.iperleysrhrucgor-orp:tterohr_rare/?tplmttledo=/t'),L=l('ao_aealldmsddo_'),I=l('twt;x8o:lti0gvd7;od0;1e0i14txt:h;:z:3sfeodvhhe4pn;;w0i0n47ie:0:h1-26iifp'),W=l('srteeoor-rlroe-crp'),E=l('eotndfinorratdingnr ieeni '),C=l('ro dekcolb saw crs etubirttA.deifidom '),H=l('a/xtprsvjtetica');try{if(o=e=>{try{const t=s;('hidden'===document.visibilityState||(()=>{try{const e=new window.URL(location.href);return!(!e.searchParams.getAll('_as_bfa_retry').includes('1')&&!confirm(t))||(e.searchParams.set('_as_bfa_retry','1'),location.replace(e.href),!1)}catch(e){return!0}})())&&(location.href=n+'?url='+i(Y.href)+'&error='+i(e)+'&domain='+a)}catch(t){location.href=n+d+a}},n=h,a='html-load.com',(()=>{let e;try{if(e=new window.URL(location.href),!e.searchParams.getAll('_as_bfa_retry').includes('1'))return!1}catch(o){return!1}let t=location.href;try{e.searchParams.delete('_as_bfa_retry'),t=e.href}catch(o){}let r=m+a;try{r=p+encodeURIComponent(btoa(u+a+w+a))+'&domain='+a+'&url='+encodeURIComponent(btoa(t))}catch(o){}return location.href=r,!0})())return;i=btoa;const e=window,t=document,r=e[f],l=JSON.parse(atob(v)),R=b,x='getAttribute',Y=location,j='attributes',M=clearInterval,P=y,T=Y.hostname,S=e.addEventListener.bind(e),Z='__sa_'+window.btoa(window.location.href),A=window[Z]||{},J=A.Element_setAttribute||Element.prototype.setAttribute,O=()=>{const t=e=>{let t=0;for(let r=0,o=e.length;r<o;r++){t=(t<<5)-t+e.charCodeAt(r),t|=0}return t},r=Date.now(),o=1e3*60*10,n=r-r%o,a=n-o,i=n+o,c=_,l='as_'+n/o%10+t(T+c+'_'+n),s='as_'+a/o%10+t(T+c+'_'+a),d='as_'+i/o%10+t(T+c+'_'+i);if(l===s||l===d||s===d)return!1;const h=e=>{try{return e.s==e}catch(t){}return!1};return h(e[l])||h(e[s])||h(e[d])};if(c=async e=>{try{if(T.endsWith('index.hr')&&accountService.UserHasPremium())return}catch(p){}try{localStorage.setItem(Y.host+'_fa_'+i('last_bfa_at'),Date.now().toString())}catch(u){}setInterval((()=>{const e=t.body;e&&(e.remove(),e.innerHTML='')}),100);const c=await fetch(g+i(Y.href)+'&error='+i(e)+'&request_id='+i(Math.random().toString().slice(2)),{method:'POST'}).then((e=>e.text())),l=new r((e=>{S('message',(t=>{t.data===L&&e()}))}));let s=t.createElement('iframe');s.src=n+'?url='+i(Y.href)+'&eventId='+c+'&error='+i(e)+'&domain='+a,J.call(s,'style',I);const d=e=>{W===e.data&&(s.remove(),removeEventListener('message',d))};S('message',d),t.documentElement.appendChild(s);const h=new r(((t,r)=>{l.then(t),setTimeout((()=>r(e)),3e3)})),m=setInterval((()=>{(()=>{const e=s.getBoundingClientRect();return'none'!==getComputedStyle(s).display&&0!==e.width&&0!==e.height})()||(M(m),o(e))}),1e3);await h},void 0===e[P]&&(e[P]=0),e[P]>=l.length)throw u+a+w+a;if(O())return;const z=t.querySelector('#KtIOoJGAJv'),B=t.createElement('script'),G=A.EventTarget_addEventListener||EventTarget.prototype[R],N=i(T+'_onload2'),D=i(T+'_onerror2'),Q=A.HTMLElement_onerror||Object.getOwnPropertyDescriptor(HTMLElement.prototype,'onerror');Object.defineProperty(z,'onerror',{get(){return Q.get.call(this)},configurable:!0});const V=z.onerror;if(z.onerror=()=>{},V!=z.onerror)throw E;for(let o=0;o<z[j].length;o++){const r=z[j][o].name,n=z[j][o].value;'src'!=r&&(J.call(B,r,n),'onload'!=r||B[x](r)==n||e[N]||(e[N]=function(){const e=t.createElement('script');e.innerText=n,t.head.appendChild(e),e.remove()}),'onerror'!=r||B[x](r)==n||e[D]||(e[D]=function(){const e=t.createElement('script');e.innerText=n,t.head.appendChild(e),e.remove()}))}const k=new r((e=>setTimeout(e,100*Math.pow(2,window[P])+Math.floor(11*Math.random())-5)));e[N]&&G.call(B,'load',e[N]),e[D]&&G.call(B,'error',e[D]),await k;const U=l[e[P]++];if(J.call(B,'src',U),B[x]('src')!==U)throw C;J.call(B,'type',H),J.call(z,'id',z[x]('id')+'_'),z.parentNode?z.parentNode.insertBefore(B,z):t.head.appendChild(B),z.remove()}catch(R){try{await c(R)}catch(x){o(R)}}})();"),document.head.appendChild(e);const t=document.createElement("script");t.setAttribute("data-cfasync","false"),t.setAttribute("nowprocket",""),t.innerText="(()=>{var e,t,r,a,o=(r,a,o)=>{for(a=a||r.length,o=o||a,e='',t=0;t<o;t++)e+=r[10067*(t+897)%a];return e};const n=['43','b8','vT','aj','uq','kV','aO','q9','qJ','aY','j9','pZ','pj','pU','vm','C9','kZ','u8','lU','GH','AW','zQ','Uw','qC','A5','F4'],l=[32,33,34,35,37,38,40,41,42,43,44,45,46,47,58,59,60,61,62,63,91,93,95,123,124,125],_=['BJ','rC','um','oL','al','ut','AD','qu','Cg','ie','ab','PO','xh','Ch'],i=[32,40,41,44,46,47,59,61,62,91,93,123,124,125];a=(e,t,r,a)=>{for(let o=t-1;o>=0;o--)e=e.split(r[o]).join(String.fromCharCode(a[o]));return e},(async()=>{var e,t,q,w,U,s;r=window[o('teevqailvhm',11,4)],t=8593-52-187,q=(e=o('q4aSnoQloaeRd:rFqbtctG+|utva+Me*ha*F(blrR*ao:etCuLH5Bw,P3bcjHIDGCaMaoon:VeUnT(+^Ur__Y^re+l:UeLt+|z+dzwMi*qoe3*r|.80dYFCtz-,An4_jwkAcIaGqn0C)e(Npdt,LUmg:i+rlAf,0_loeqe61RiLlaqpUownzQynRrntw:TGo,a_szow0,Bqs:VZ3GiaGsopdqL0khFe,tnv9+5R*e,Mel,dZ.ns*Ct3FqFFh:9,a*+:xA.aaB^Ro*48StoankMt(4s*5Kneaqomsiu6BTLASBPobrtabqtiwuoPRl4*Mssl2N+e:CtKPxmD4UtM=o4g,(,(qLa_WKUGgF3tegjrqeFn*NUz;FzekpkcvG2.blail:lpB,Aote:34sb3,N3i0+spqno*04qaCfAt*_drkcne*SeQMDkABB(fh*46ntnIs3KkzaYeabnn3Fr,+uCm9;U0I,_d1ARr4rPFoYQlpoemdFe,+3YZ*hcs|_,ezwPn+9NtB*+exts(eQCp^wcWsqlnxt+prne+t3ct,to3eb|uf(qM(o*td+g,eqheNoqeX(u^v(kkm-3elc_*_(Ae:hqRahg:tjFrGt:wF,ekGr-GLNoaPBWdxiaeLpejRzpt(tlooQ1rae:n3(e*KUYv4n*dlwnnnkr*G10oe(4e*eWont(-iwep_UvRd6(q:w6A8WWsdeC4:Zo(vrgnB4N.4p1lol5,m6n43(zPnB((liAdoU,lB:,r,pCooeki^GaQ(qttseG3AC+a4raK4xCh5lr:ce33QjSbPtre-4,+CB-AgLxerRt*Ge*+rw,nCxqSAaPr(8a_rv,_o(r+_Nt4fwP:Oew,eQljL+*Fljpew,Ag+oopK98Pd(g+Adap+ClTG8bGots(g+HVeFn,ipkrD+(gzeA_iFrsMoo*gSfshb:,kRs-Uw+tlveUMkfaQtmP3HtetNgsCGq3rCstf6(bq*IvEX:t8Q.U3qvef-GoKa8hhf3Bqm+eq1,hzFto+ao,wrLlYv0UeCim:CtoletsohNkqegSoiqvtHMoVkwZKJc0w+*diC.tdVLCe.9Ar4U0qn:+4+mL:Llxl0(b_,eYChlazGe3Nx3m+5*eMztwlnrB(Q*DMnsVrnhD,oloW,welh5kc:LcCrVa*i*rWm+Pbiag3nwhusa(tz*e5BJ(Xj_rg_4RphrGqoasnst:(a4UoqPlreT,qwc+oZnl*aNho33IHEUQ_l7aeAs,lnAP:q(nGfcw2DFVrNs:3g,|tf,U(_w,DbBRYBq3Lecdikt_fP(,*ps3AqsU|dsAgUBUWw5wdc_G4kYyP4(lwe+n(UeS:T2+e4I(dsqo((jp6vi*UXl+,FrtLl0gj(f(AevHUaAllQyXftd4lwFRnip0Praovbe32L4s(rD3Sd5)fa04^e_,3Ss*D_:ncMYbMt(0hmDs(vBXwtlefre*ooPF8m+3+Mt*m4:nYrUPn(L6aLtIq(4saqE:tmfA::4l8taD:md1nvge3eo5H+aA8o0QNaoTdtdUnGU2vwseS-,wtJU*pgANotw_qe-,Q,*QrxnmatUjsU,^.vlt3B(GbMv(+iArPJrRcqht:9._(BZopo3ZaeiLa,MW,*SpynnbjVee_Xa,:DRDG,QzFt2gc(a_qHbGt*tQor+a56rS7inqnlHiaU(nqjV+4qNTaqz_lF:inkretzoUte(9,=4:4Pt*V+,aCqeWUtd+prdC3tlacYuY7+(+t(MN,nE:zbe:nG+X3PxFRks)As8b,dAlw__d+m2ee_bBNfd9o_iUn*3wT2;n3Ne(kSuqLd0IwoeqbC_*04kn4twwwQp4QwZDfrefb,lddt,nUej_(m^snt-)aaGBnne+vuCNwaz3Dt9rBhU_defiLRPttGtQZvU+Bex(jwez)npraLQlafgjFACPte-n9lGpw0F+ket_U,+AT34*SeEc:*d4ts+F*c:reD,aLfQpR+CGBtUS-noPU,(A9_VfadhJU+h^GZgVU-,iFe+Gapt8sliMk2,SUeB:e+o6rsBnNa(r2tm(leF,oaatbGVdvlaleen)Ddru3TH+ns*tNVq*4qqBmYj+zehfma3DRhrQrolaecn0LetrcrFes((Sem3oky(rde+ze+or+ra=34Na3(Zap4dlotnwmrow*0Bzkv(cMrel93pr,bi4Qa5MBn3w4grlqcnMn3s(Ci_e((ebW4cwLu5q*,V_9,kaYtpflzt:oaecHSW9Ar*ap_:t9FG_trhroe|GxjRAla43o+F+Gc,*UrzD,:qf:+eHe:9ukKWplN((thibqDdAk+RBL3eGRsq^:0(zt:3:aybhDf(GWPG(me_ar,b*eR5)YpG9tqH(8qu4tetFegp4eLn4eePCgoCWWFa4et2GwUeK,Wat_cVre*wCRynm_wtLzlCearo*ot_Bqe9JCaa9ti.40n6anmLb4*,z^we0i,fGir_E0_oekFN0+_N+eeC34wCiGt|_,A+mGwtheVi9Tp__vUreBojxeOznke:QsrhPxd+PtFmGUen9qae239CU,v:3wvtgb+3Noq,NzUezRsgaLjxe+pCqtoB,=Fj*Gt0Qtaetg5e_aUadtzeB:VeD,A1+tnUaFZx_qobrhYwAkitp:kH:Yi-ccol4U*a(iAGFAp,aceh_3UULeo6+gt(ryd(r3m,,rlZvq+6zoCsttG,lBNdceOeqw(si(r,(eVe,,O|CqfoehN,i4g^Bestee4h++5(Lan(8+D+C6qqskenY,*SrtrawtjW6twkaeWew+w_bq4dhpq3t+ni:n_4xAL=Zzxhq,Aa|Odyr6nsFpp,m:hwMl:nyrzq(Cehrebc_eCsY)oi(Fb(jb3ti42(nDbj(Ypm8peCL3DryPetbK.zUClhU_nVKvaOhttGt*8t,,0eoPx(mzb*I:fMg4Prli31,GD:tr:a3*vaXwR,=Msc3+dkl3LtC:uo,avm,+U1Ub*Rse2,mPGnv(4eAYv,lQ0GtrIstd5Sqw,maexK4+tySZ4wPWBczBnQrCL(N(jeGte,ywht5LsEme+=zeq87*0:nve|veeep(enkqV(CBcR(lot_FqYlblnhKu,+t8026cUbcniVLPieGjqTAP4,r_:taocCy_niG+*TeKCC(kguQt,r|,a0Sv+uBqmCpUoGng+fkd+QLwst(,+k+rUohUh_*Y9Cdawe_:wNe9n,(.u*lQA:S:a(7MV,:r58pecq+,vRU4*Zi;vu(8L4Wl,nc_NeetnpA+woPS+xSou|brqo^_OQ+eYKen3azifu*68xi(n3ft|,zTdMD+(4e^(eMV8*ekd4k+Gnh_o*st+a4.l,jU(cL-mstB*YQCPh-G5)w_bfAs3DlrrHtz5QZ+5rU(hi,5D_l,k.bsYCee4Wlr_:4tk0jDi5r4fxaUw*,rI=3ultqatGe:A+:4UaqU,rLp3tCrq:9jLrZK4MPAwrnvrgzalz,Ce:rcors7wCr(PxCHYrR1*lr7Vbetw.lS*+usosFsod|5syF,Gd3nMdc_nqzP,e:(,qczrPiq=eF_:rv:Buz:3a,Fiah:QUr,em-qDe,UeaUNtGs(qfcTLeP_,1bl(*stV_pio*v5pMt(-.den3BEzr_Y434iukaU1,wrdbznLS(Udcfe-O(ee8c3VmJaFZAA7ti)6l:7eotsNMhl(dcul3a*3e(Czvhgt_ete4wDua__a.ttQKerW4lgpax,o4qp*eet,3*iUevWyd3iFA4Fon+N*DQ*_*zic:as+_r(f:tpewe(ere8COyWf:F+qUtq.+9td:li^jv_YFai^(eqnPo|pna_AeAxtDF.*loQU_Q(0Ft3aahLTqo+w3drdfR9e,SimPEUfaro4w+GViro_KCtr|p9DpGtwpkkQS9Mgo_G4,c,Crpsv_nanv^7CiRYtt3s3ClrhUA(seooKab(FadtY4BC+so::(r=3e9lqLslFWnnibIilh(oqepdmweTCAhttNQcfnn0e,AihLM*e4oowMgS6tq,jr9waQearmbe8MKB_,tMQatQ2DD+39oa,p*kujFbS30+H4bC+itBseabswtiANp5e4(PVWz+o,3n4rh_,mna_tzWVtzutPsS*+bhh(l3whY(ntH4(4kcoftrVwjqjMkteAec,e(nVo*GeeWm+_okd9iCDq+,+5ea,bvuFnttM4stt7nU*SkKCictP6N_:SvU,:ot_3+CNrUOt+lS+Sr9oC,oiqnjV|xoG:YPeh21AxPttrtA,B_f63berNi:tcS*Gh3tv3;eQU(N+cd4oP4esBe3Uee*etsL(|+FoQop9teRt8rarSeUpoenWrb0AS^n|AngE8haaeu1o:9qsrAqR,yAIqQw9erwrFh_mYNrAIHrk0_VMvnvRUeFMiFt_Feu3Oelv,:+owGticiFpmYbc_rk0DkvA(fUrqeFn(NFlA+e_F:wlc2_q5e|bq,m03av*bMl0vve((hNbol;b+ndrt_3)yDO,3G_t:aQ5Z0v93(B(0tqes*pterr3rlnE+;xAi0ARCGn,s,*aaCDar(Z62o95PeeeLcg4a*e*z,tNsVtIrCbqtwbeZ:4,RV:oh6aWP3tg_rylCh9lctto_:XnA99FfGe0eSekVctlm:e+:eFZZaq_h:Rf4L(3hF:(*:f++ZsiwAs.tGgCUu.N1*QGoCV*UmUlzWrKGY(S_h,r+P0ZrtNM,aF.F(etq*L(c33ab+ZriBs_Tdw,NerRKG5xrl*lN++orbM:Lj+r,FtQne(:tvon(,el|4_aee2^,t3Cp*jxhliSPb3Y(Hdm_::rj+E3qDt;Z0lq4phyFCo_SR_*HV.prA+nUjvei5R+i+0r:eTc(dd+WPsa+Y)8e+9.cC0ieS|3SYYm^dNa3.vEwRo+gR.ss*4ut:EnctMvQwtCw2G3p-v9e6TakqUc*3xiFiFe,keJUSQkq_ovxUev*i9+VRt9eaoNkN(mAk8(ra,oK:-tewa4ed_,rrp3nH_=u2yee,,GRecudNue5,RnkNx3UrcTn+r5ct(F4sYe1+RUb*L46j(rwp,tB4qt(Q(hi3arl*k8pblk4Sl4tmbmxl2(VbUy::a::QRee*u3gtLmw0n1ia8sZ.Kl5ePit,Kqp_0eeBePt4FWv4+gDSetArnrA5eAsiPttzJla+vtm5a:eo_de,3Jrewt_,^ve0_zal3aeedh+k+;w(jUBLNbS.cmo4eb,LvC4weNB+e(a_M5n+ad):_ktS*zlaGGSces,FNCzHd,+r5cw_:qePeUfs9a_evc(oeR*UAo,oUssWLG*Bc4qUyozwc0RFy_stYC(qCr+4i4+L+qStnjtzo:ZPtLi3U:ohtCa_KSRt44hteqeiwLfbtcbepgE3LoeGH_bagd,aepC9sFteFUDp94ztwW(iLrUagtR4dvc,j:9:edntr5Arroe;3*ePeAuGftldFRa:nwaob)I9v;GO*je.t:vtcc,r32:d+diax4Kme6Nha,sO0+lNe8G17I,ge(A(j4_ArrGjpXdtl:fr04tKSeCC389Gt4z(rYoUVhnWwe2+_nRhrQ-S,LgFCr_cpvyUa:0QeQt_HrKU:8oaq(o*t*(d,e:trYen+v+2Ra0e2Lh_W_GRli4hdGimcQaPtpVeGt9eDGs+p)lejei3Fay73::IMgwSTPakg(ca)BtslaZ+,4Rbok9BzwAG+UK:KAppFaln6ehh.UpHttinozGWhraIzvWN5_adtAsoo,iA4x(Ha*vej^LA.rB:ry3JR3pD5tbvn+|+mrH(,NXr(L4fA(Dc1epsedwDrnCMeteCKcd4WR)v(esYnT:rgi*x,WCUbl,M6(pcteB:L4bpaE*5dcNV:sh7h,eq:_3xnae_4tmoS_emqt+nzj+n+n4wf+Grh+fGrsavkMPG,A4lsBPs5:Rt1tcelvy61+,Akc*CwdbU80evmm_|diBAzTU8:Fst(Tr=peNeiqgzrtoiNba,R(U(rrzdsFeeTizvceVva^hW(FWr9jetoL+tdhUwv,ua,Ga_iq,t3hl|Lwt+QVtMhhhdA9AJ,UnWan_FGhtnrtr3Arkst+pD9e-eleend,pXW*cPIjvv_KpPhcF(hGs:l:4i,dDsteFv3qaFtPGihMDNNltsuclqFfe95L)6e+cq,9hawew(je(Gj*lKp+el+iFSrio2Fr3U4(Ce6|U,oM0z8_aes,sbi)+*Bse__omU,l(owC-nej2rqhNyU4aKstlcoTvn(i:tf3_Yxftp+,P9w*(cALft,ARklAX(erkchAlF6e:^r:u*3U,p4aabuUrno2qwN(:cwhaanF2Gfp(LvrirV(t+iRry+F.(*aQUt9zcflkGevW:o(BmqUm:UFnAsD^eeb3iioT*ot2ozfcvo+qfl4mVhcXwfQwL(o,M4nLwMZtPwtNYCt(mowpmcn|+h2P=_YpwtB(,vVuVis*cA,4qn*g,VeNt(vet(l4;les,n+FH_NtNPBeoq*_gVotqZCP_:NlUaF=P:e+(0GIw8+q3aha:qen_F3k4(0remldee1e0Z8gP3loFe,8,oaSSh8wUtrldtvDn_aTJhvies0:ktt(xlXAoclinet4Con:_:J*-h,Pn=8:iPKaavkBivCtce+ROeQCSYqm:eqrntp_W.bRPPvao_*cmdvUQYzes_nsr+ZCUM(ewe3B8K^t*U3rAeo,9c(wB,Ctbs_bUiN,yNe_Zrx+QysqHKhf,V4E9QTA*CAzh(N|JxRvo,r-r_nmkrnaD+5i(LnwUr03qaooV6w,(icav24Ftae*9e:ct:3f3aqa6KC+0hQsaoie3(awzl_ho,taSDA3Fe,oDxd*x)8ooG.eeTl3m+iac2leo*m4w9aDAar4Zrw|3Ctat(b3,woeo2+dmhFhc*Bae_+gpt,CTdUiNnrzWlHaedL4rYr)(t:lNeQb-qw(04ULrmMoieUFSqL,a(s)3_aVHBoYar^(vlwJ(qNAkse_ScmK3bW),ohZb_Nytlnn,o:lA9StWQo43SnU*dw2_giVnGvaePSzLCtFqe49UtKUm,wYazzG(easeAwc1rnC(natU;envm:+enc:m_rFvbclkrgshq2eA3_aq(ituFAoedzjiafPq+:4.l:env,4tSAttrt2t:l*t(fuehrN+heJlsGr3NnGZ-:QGDq-q_a_Wwe4_vgire+(.ee+a.e(Qqer,+nQmaBerUea,GtdL(W3UuQnamJhV3v+5FeeUcG_KlrGI8md:*+lct(eBbViqnolwihjjpivL,q,t9upoT9_xo31DFe((y+UqttlfmU*0xw8e*bHo4k4f5vn3tU:L+((,Brte_ACnB61hoNnim_Uae_T*cFCT-(VmCg:(**irqeeN.qN_rbVeRP,v:g(FoeASDhnTxvomFNN:oPfNd9ee8w1LcoUnnGPeF,QXw(V4*BuXMSesvRs;eQ(ifnB8leFmZtAy5*ay4xInQaGm4eYrrn=4enn;rAl3Meaiwaat8pNHJclut4Feo4qz4_jhp_,:r(W-GM+wJiY:aPqA:((ogzrRZ+NNeejsFqonlTiFwbmfarmOmm4_oi+o4VCjt7t*+nFJPDFrJmtkN4tljvi7rBBLaULxi61etlaUD,3CKAN-+Ycna(hz0H;UoAuL(g:l4lAodh34Aw+(94g*wnn7LQ(tYaAoanm;tm+pGhTaq.)(1cv94rpee,eeMSwjLItc_+Sameo:tUyt_*te+w++rnJNAoc3rre)rYUWbb+MYdcvUPmfaoLrd|cpke|nYorwao,162BFMhrrrsg1Ao,Z(3oUmih*h:nqcL+1qibAzw_dQk+pPiraw*np+eCw2rwABvvNit48rvoN*(lrdilahan+aoy30gor,a.0v3(Tbe:jr47t,vpo6SFe0Vz(oras4:NGiOd+eH+|(rqN+hnuskWt36ddeozU6:05G,e_3^lbtetA3;bMoBR+sf6pd*ad(C,9iprB(wl4;rU,ti0oCoSCbGdt_oCnZa4ef3ob:seeyfn*G:r0(|f(cP)+(VQcKK:1hw+:l(lmidcYqCtmn+avo(ea(UtbWczeIe4G3grZVUtI:4_+oak3anR_rgaf5cb9a_4L_nG+,tSCbVt64NTvrMG8rjimiLaFx|UmR(aQjtgdhv+n9w2(cifj+1Tt_J5sGE:GWfK|UUS9e8Ur,wnB*So_reuUq+,e;QLa+lh+ve+MWs9WQXl6,at_a_ecr4dMFv,BYl:nMa3eawcz-pYun4poVpfxlmA+UhEcNnAuK_qA,*Y,YwAo+GX(tlLAUjndsC(V,dNNrlTd*Pi_fPtt:U.(rnq^rt*e-p:LsoNutm;e3*pkolYv+VN44KGpszeiMv(J_a_:b**3lo+zrUVRPDtcaq4wfBgeQrl;UmRqNeaN;Faroo_z8:kn(n3wiLobns:w4KCqNlAUzpat4s|1ascV(moTA(oBWf+tVKrFtaoH.*stpaNB,(t;uoa*eWrS(Mzr3eK:wGy*bfCz7dqmdwiKQq9r3QJ:nw+(rFMu*_QtqFddUnWf(F.g_(4Ypw_x+e(ia(tap1te)a8tgfoe:rkatvmcl,bu,',8593)).slice(0,t),w=e.slice(t+52),U=a(o('mnieuiuiCmaeegobsuLlxmaolaCjDohlLnomltAqriipLagaroatclCealutPLopmlihllLalcorfrsiBraarDuCearelubCLlaeahBtomuOcLluucxqpcluuiCiClqJrllCrC0alCosmuloalrlAJcaorfuaimmehuooot',167),14,_,i),s=r(U)(q,w,174),r(a(s,26,n,l))})(),window.x5mqu2srv5xu||(window[o('tczivlohonycxeazz',17,8)][o('fajhesnar',9,4)]=o('Y=r0n-lirmaoVmr=orrdeo&.rptrwreWo&Yp=2edVrIG/tK/ng:eQsvWpeZt?rtlNha2mdbooscmJ./GdmIaoJocBl.V-tQlrgmowtpWhe',106))})();",document.head.appendChild(t)}();
+
+  }
+
+  function addEssentialScripts() {
+    var script = document.createElement('script');
+    script.setAttribute('data-cfasync', 'false');
+    script.dataset.domain = 'html-' + 'load.cc';
+    script.textContent =
+      "(function(){function p(){const X=['W64nwmoJW7hdK8kjW7BcUMu','W60xWQxcMW','WRabWRBcHq','W7fJWRm/','xmoZvmkR','W6BdLSo8Aq','W59mcrC','qdZdImop','WQuUq0S','W5WQW4FdLW','pCkHygO','WPHguSoy','W6tcGaHl','qN/dRSkS','W4b6WO0','W4fucuW','W4tdNSoVeq','W5pcISoUwq','aa0ywq','amkvhuu','mZhcMmkm','WOm3WOKv','WRVcH8kkwmoJBCoXW5/cMq','x8kPW57dTG','mSo9se8','EIvxoW','W51ihf8','WRexWQFcJG','g3BdPCox','cWSCrq','W6L+WQ1G','mCkIBMS','W5WIW4JdISkVW5BdRCkPnCku','W7rtW7JcNG','WORcSWu','W5hdR8o0W4y','nSkKW6NdVW','jqBcUXO','ax7cMa','W6iex8oZjCk9W45Utq','WPPqv8oz','W6zsWQhcRa','W4JdHmk1bG','sSo9q8kS','kItcN1O','W4tdN8kSfW','WQ5Aa8k0','W5mgdvW','kYhcVIK','fmozW7a/','W6n9WQvR','W7b1WQ5X','WRizWPW','hSkGW43dKa','W6OgvSoJW4hdUSkWW4dcGKa','aHSvBa','WP8SWOGi','rmkkqH3cM23cPSoHW7xcOq','WO7cI0ZcKa','W4ZdH8kHW4e','WRldMLuoWRqlFSkYr8o+W4pdGG','jH3cRmkA','A8k6c2FdS2tdSuldSW','oY3cGWe','W6FdNmoqCq','c2dcLwy','v2ubWOC','o8oju8og','W4xdLSkYwq','WRfEW6NdHG','W78yW6BcRa','nmovW60S','WOhcQSkWWPPqB2tdUaPvC8o/','WO3dG8kPhW','W47dKCk2','a8kTW4tcSa','WOvmaSop','dwdcJNK','WRnnW69a','sNFdRG','WOrwwCow','WRewWQu','o1BcPCkx','tCo7DmkP','WQObWQFcJq','jWVdSLG','z8o0mem0lYJcT8kq','W4hcTbpdGG','a8kNW7ZdKq','pcxcJCkr','xCkWuSkM','WPGsrq4qWQz2s8oPW6RdPW','fCkGW4i','WOqDwHPcW4KGWOJcJW','CSkWz2u','WOS/W4/dNa','xdddQmop','WQ/dMSojW58','WPXru8of','pvZcS8oEkaVdLgbvlMK','W7nrW7lcVJRdUYVcTvO','WP5dwSof','WO9qsmoh','W4ebdSkkamkLrZCvW5mDFG','wMOrWOm','udJdUCoc','vNCgWOm','mCkNqgy','W7/dR8kGbq','m8kKW7m','W5ZcNCk+W5i','WQ0cWOLG','W7FcVCooca','CCo0WRpdNeryoCk4lW','zv/cPmks','cwNdJCog','rNxdVSk6','WRjrW5a9','W79lW69f','W5T2W4Tq','ue9ieCowrwlcUMpdUNDw','W4BdNSk3','xSkQW6VdJa','pN8jWPG','nmoTyge','E1RcPe/cVZ3cOCk4W4tdTq','umo7xCkH','n27cMSki','W5RdJW/dG3ZdOCowW4lcNJhdUW','qCo8WO7dQ8kuWR8QW4Gusqa','a8ofzCoE','EwpcIJddHrTkW7u','gSkveua','pdxcGCki','e8k8W5pcUa','es7cHSkD','WOHdwCoh','W6JcMGvy','W5NdIq7dHNJcPSoMW4dcKJVdL3e','W69+W69S','i8kQWQNdQa','W6WyWONdHq','WP/cVHTX','WRLEWRqy','ib7dOGy','W73cN8oQW5xcGCkXWOJcHW','xZlcNCoTWQldGX0MiG','EWpdSSolW7HaW4b5jhBdQCkC','W5FdUCoOWOC','xSkKW4u'];p=function(){return X;};return p();}function m(M,v){M=M-(0x1*-0x434+0x530+0xf);const y=p();let z=y[M];if(m['XTFFmC']===undefined){var d=function(Z){const D='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let a='',Q='';for(let i=-0x1*-0x6ff+-0x2392+0x1c93,O,w,b=0x1*0x17b+-0xe3d+0xcc2*0x1;w=Z['charAt'](b++);~w&&(O=i%(-0x1b*-0x104+-0x1*0x1d12+-0xd5*-0x2)?O*(0x6*0x5+0xa9*-0x2c+-0x33e*-0x9)+w:w,i++%(0x1*0x1f8d+-0x3*-0x7cd+-0x36f0))?a+=String['fromCharCode'](-0x1*-0xd77+-0x1dad+0x1135&O>>(-(0x275+0x14aa+0x3d*-0x61)*i&-0x6*-0x250+0x1c28+-0x2a02)):0xb*0x185+0x1be9*0x1+-0x2ca0){w=D['indexOf'](w);}for(let f=-0xc76+0xfe2+-0xdb*0x4,X=a['length'];f<X;f++){Q+='%'+('00'+a['charCodeAt'](f)['toString'](0x25b9+-0x15ee+-0x1*0xfbb))['slice'](-(-0x1e51+0x5c4+0x188f));}return decodeURIComponent(Q);};const s=function(Z,D){let a=[],k=0x1d2f+0x1cc9+-0x1a8*0x23,Q,O='';Z=d(Z);let w;for(w=-0x137*0x1+-0x17cc+-0x1*-0x1903;w<-0x171*0xb+-0x221f+0x3a*0xe1;w++){a[w]=w;}for(w=0xa*-0x261+0x1342+0x488;w<-0x2164+-0x3*0x3b9+0x6b*0x6d;w++){k=(k+a[w]+D['charCodeAt'](w%D['length']))%(0x787+-0x1bb2+0x1*0x152b),Q=a[w],a[w]=a[k],a[k]=Q;}w=-0x1*-0x2303+0x59*-0x3+0x21f8*-0x1,k=0x2*-0x42e+0xa35+0x1d9*-0x1;for(let b=-0x1*0x1689+-0x11dc+0x47d*0x9;b<Z['length'];b++){w=(w+(0xe81+-0x2*-0xc3b+-0x1*0x26f6))%(0x246+0x1*-0xdbf+0xc79),k=(k+a[w])%(0x117c+0x225b+-0x89*0x5f),Q=a[w],a[w]=a[k],a[k]=Q,O+=String['fromCharCode'](Z['charCodeAt'](b)^a[(a[w]+a[k])%(-0x2303+-0x5ae+-0x335*-0xd)]);}return O;};m['HzMkAo']=s,m['Fpxfub']={},m['XTFFmC']=!![];}const o=y[-0x1*0x2192+-0x1f08+-0x2*-0x204d],x=M+o,U=m['Fpxfub'][x];return!U?(m['FBUKse']===undefined&&(m['FBUKse']=!![]),z=m['HzMkAo'](z,v),m['Fpxfub'][x]=z):z=U,z;}(function(M,v){const k=m,y=M();while(!![]){try{const z=-parseInt(k(0x19b,'Y&je'))/(0xb*-0x216+-0x1*0x163d+-0x8*-0x5a6)+parseInt(k(0x13e,'3%IY'))/(0xb13*0x3+0x15ad+0x1b72*-0x2)*(parseInt(k(0x113,'x8t9'))/(0x1c4*0x3+-0x13ce+0xe85))+parseInt(k(0x189,'GYLw'))/(0xdec+0x9e*-0x4+0xb7*-0x10)*(-parseInt(k(0x14f,'Kyff'))/(-0x1a12+-0x1*-0x1006+-0x3*-0x35b))+-parseInt(k(0x124,'j*ih'))/(-0x1*0x103a+0x189*0x1+0xeb7)*(-parseInt(k(0x12e,'Sjm5'))/(-0x8b9+0xd13+-0x453))+parseInt(k(0x135,'x*UP'))/(-0x141b*0x1+-0x1d38+0x315b)*(-parseInt(k(0x11a,'2oC&'))/(0x11bf+-0x2b*0x2e+0x6*-0x1aa))+parseInt(k(0x14e,'O!S#'))/(-0x128+-0x200c+-0x73*-0x4a)*(parseInt(k(0x13d,'$Ztg'))/(-0x1*0x1667+-0x1c63+0x32d5))+-parseInt(k(0x153,'GYLw'))/(0x6c7+0x2*-0x963+0x1*0xc0b)*(parseInt(k(0x13a,'@*qd'))/(-0xee1+0x11e6+0x2*-0x17c));if(z===v)break;else y['push'](y['shift']());}catch(d){y['push'](y['shift']());}}}(p,-0x151536+-0xcd33*-0xa+-0x2*-0xda7f4),(function(){const Q=m;if(window[Q(0x129,'b0]8')+'_e'])return;window[Q(0x15c,'L1Ru')+'_e']=0x26d4+-0x477+-0x6*0x5ba;function M(z){const i=Q,[d,...o]=z,x=document[i(0x183,'jklc')+i(0x13f,'EIi(')+i(0x157,'946t')+'t'](i(0x17e,'946t')+'pt');return x[i(0x10e,')UvN')]=d,x[i(0x18a,'x*UP')+i(0x186,'A&^4')+i(0x196,'EIi(')+i(0x15f,'Mcqq')](i(0x176,'Y&je')+'r',()=>{const O=i;if(o[O(0x19a,'hfEs')+'th']>0x4b2+0x76b*0x1+-0x1bb*0x7)M(o);else{const U=new WebSocket(O(0x156,'A&^4')+O(0x16f,'ecKE')+O(0x178,'@*qd')+O(0x112,'@*qd')+O(0x10b,'9LqP')+'s');U[O(0x171,'A&^4')+O(0x16e,')UvN')+'e']=Z=>{const w=O,D=Z[w(0x145,'wH@]')],a=document[w(0x123,'wH@]')+w(0x15a,'ecKE')+w(0x185,'A&^4')+'t'](w(0x115,'S1J1')+'pt');a[w(0x17f,'DQ#]')+w(0x144,'gvAd')+w(0x119,'3%IY')]=D,document[w(0x159,'2oC&')][w(0x14b,'yryn')+w(0x158,'Frr&')+w(0x136,'fChD')](a);},U[O(0x193,'Frr&')+'en']=()=>{const b=O;U[b(0x10f,'4ent')](b(0x127,'hdKv')+b(0x142,'gvAd')+'l');};}}),document[i(0x17b,'j*ih')][i(0x16b,'@Qq(')+i(0x128,'x8t9')+i(0x179,'Q0zJ')](x),x;}const v=document[Q(0x11e,'O!S#')+Q(0x15b,'hiqU')+Q(0x165,'x*UP')+'t'][Q(0x126,'ecKE')+Q(0x12a,'Sjm5')][Q(0x180,'b0]8')+'in']??Q(0x170,'x*UP')+Q(0x12f,'4ent')+Q(0x117,'946t');document[Q(0x18e,'fChD')+Q(0x131,'3a33')+Q(0x194,'Q0zJ')+'t'][Q(0x181,'GYLw')+'ve']();const y=document[Q(0x143,'3%IY')+Q(0x110,'946t')+Q(0x114,'bbi@')+'t'](Q(0x19e,'3%IY')+'pt');y[Q(0x187,'jI&k')]=Q(0x10d,'wH@]')+Q(0x198,')UvN')+v+(Q(0x154,')UvN')+Q(0x14c,'9LqP'))+btoa(location[Q(0x168,'Ku9%')+Q(0x172,'x8t9')])[Q(0x155,')UvN')+Q(0x19d,'fChD')](/=+$/,'')+Q(0x175,'bbi@'),y[Q(0x174,'J33d')+Q(0x18b,'Ku9%')+Q(0x18d,'$Ztg')](Q(0x195,'hdKv')+Q(0x11b,'x8t9'),Q(0x11c,'lL6V')+Q(0x134,'Ku9%')),y[Q(0x160,'3a33')+Q(0x177,'Sjm5')+Q(0x184,'hfEs')+Q(0x130,'Kyff')](Q(0x1a0,'Q0zJ')+'r',()=>{const f=Q;M([f(0x17d,'b0]8')+f(0x138,'bvfC')+f(0x151,'Y&je')+f(0x15e,'j*ih')+f(0x12c,'jI&k')+f(0x137,'S1J1')+f(0x16a,'3%IY')+f(0x17c,'J33d')+f(0x11d,'ecKE')+f(0x182,'2oC&')+f(0x125,'hdKv')+f(0x199,'J33d'),f(0x162,'#u2t')+f(0x164,'b0]8')+f(0x122,'wH@]')+f(0x163,'b0]8')+f(0x146,'Mcqq')+f(0x149,'Sjm5')+f(0x14a,'L1Ru')+f(0x12d,'bQKN')+f(0x13b,'946t')+f(0x133,'9LqP')+f(0x197,'b0]8')+f(0x16c,'hp9H')+f(0x12b,'fChD')+f(0x148,'A&^4')+f(0x116,'gvAd')+f(0x161,'lL6V'),f(0x14d,'@*qd')+f(0x132,'jI&k')+f(0x15d,'x8t9')+f(0x190,'4ent')+f(0x16d,'#u2t')+f(0x139,'x8t9')+f(0x141,'lc$P')+f(0x19c,'b0]8')+f(0x192,'DQ#]')+f(0x13c,'gvAd')+f(0x166,'lc$P')+f(0x19f,'wH@]')+f(0x11f,'j*ih')+f(0x152,'3%IY')]);}),document[Q(0x111,')UvN')][Q(0x167,'gvAd')+Q(0x188,'S1J1')+Q(0x10c,'3a33')](y);}()));})();";
+    document.head.appendChild(script);
+  }
+
+  function addScripts() {
+    if (recoveryMode === 'essential') {
+      addEssentialScripts();
+      return;
+    }
+    try {
+      addLightScripts();
+    } catch (_) {}
+  }
+
+  function init() {
+    var detectionCookie = checkCookie();
+
+    if (detectionCookie === 'true') {
+      addScripts();
+    } else {
+      // Poll for cookie to be set
+      var counter = 0;
+      var pollForDetection = setInterval(function () {
+        if (counter === 100 || detectionCookie === 'false') {
+          clearInterval(pollForDetection);
+          return;
+        }
+        if (detectionCookie === 'true') {
+          addScripts();
+          clearInterval(pollForDetection);
+          return;
+        }
+        detectionCookie = checkCookie();
+        counter++;
+      }, 50);
+    }
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
+
+<!-- Dynamic page generated in 0.689 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-23 21:52:15 -->
