@@ -256,7 +256,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1798113087&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1798134652&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -282,7 +282,7 @@ jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","curr
 //# sourceURL=jquery-ui-datepicker-js-after
 </script>
 <script id="wpdp-scripts2-js-extra">
-var wpdp_obj = {"nonce":"713d0df89b","wpml_current_language":null};
+var wpdp_obj = {"nonce":"431cf75aaa","wpml_current_language":null};
 //# sourceURL=wpdp-scripts2-js-extra
 </script>
 <script id="wpdp-scripts2-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/scripts-front.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
@@ -987,7 +987,7 @@ gtag("config", "GT-MQP9FZ6");
         </div>                
                 <div class="ad-sidebar-portrait"></div>
 
-                <div class="widget-title the-global-title"><div class="the-subtitle"><h3>RESULTS</h3></div></div><div class="results sidebar-list"><ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set/">AEW Dynamite Holiday Bash Results (12/23/2026): MJF Appears, More Set</a> <span class="date">December 23, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/nwa-powerrr-results-12-19/">NWA Powerrr Results (12/19)</a> <span class="date">December 23, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-22-2026-sky-team-vs-hechicero-angel-de-oro-two-title-matches-more/">CMLL Martes de Arena Mexico Results (12/22/2026): Sky Team vs. Hechicero &amp; Ángel de Oro, Two Title Matches, More</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/mlw-fusion-results-12-17/">MLW Fusion Results (12/17)</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more/">WWE NXT Results (12/22/2026): Kendal Grey vs. Thea Hail, Grayson Waller vs. Mason Rook, More</a> <span class="date">December 22, 2026 </span></li></ul></div>            </div><!-- /sidebar-container -->
+                <div class="widget-title the-global-title"><div class="the-subtitle"><h3>RESULTS</h3></div></div><div class="results sidebar-list"><ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/gcw-for-all-the-dogs-results-12-20/">GCW For All The Dogs Results (12/20)</a> <span class="date">December 24, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set/">AEW Dynamite Holiday Bash Results (12/23/2026): MJF Appears, More Set</a> <span class="date">December 23, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/nwa-powerrr-results-12-19/">NWA Powerrr Results (12/19)</a> <span class="date">December 23, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-22-2026-sky-team-vs-hechicero-angel-de-oro-two-title-matches-more/">CMLL Martes de Arena Mexico Results (12/22/2026): Sky Team vs. Hechicero &amp; Ángel de Oro, Two Title Matches, More</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/mlw-fusion-results-12-17/">MLW Fusion Results (12/17)</a> <span class="date">December 22, 2026 </span></li></ul></div>            </div><!-- /sidebar-container -->
 
                         <div class="latest-posts-container">
                 <div class="latest-posts-list-container">
@@ -996,6 +996,27 @@ gtag("config", "GT-MQP9FZ6");
                     </div>
 
                     <div class="latest-posts-list">
+
+                        
+                            <div class="latest-post-item">
+                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/gcw-for-all-the-dogs-results-12-20/">
+                                        <div class="image-container">
+                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/24104515/Screenshot_20261221_143433_Gallery-2.jpg-768x429.webp"
+                                                alt="GCW For All The Dogs Results (12/20)">
+                                        </div>
+                                    </a>
+                                
+                                <div class="featured-text">
+                                    <div class="title"><a
+                                            href="https://www.fightful.com/wrestling/gcw-for-all-the-dogs-results-12-20/">GCW For All The Dogs Results (12/20)</a>
+                                    </div>
+                                    <div class="post-excerpt">Game Changer Wrestling held its GCW For All The Dogs event on...</div>
+                                    <div class="post-meta">
+                                        <span class="post-date">December 24, 2026 10:46 am</span>
+                                                                                    | <span class="post-author">By Jeremy Lambert</span>
+                                                                            </div>
+                                </div>
+                            </div><!-- /latest-post-item -->
 
                         
                             <div class="latest-post-item">
@@ -1292,36 +1313,15 @@ gtag("config", "GT-MQP9FZ6");
                             </div><!-- /latest-post-item -->
 
                         
-                            <div class="latest-post-item">
-                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/attack-under-the-mistletour-night-1-results-12-19/">
-                                        <div class="image-container">
-                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20175352/Screenshot-2026-12-20-at-5.52.21-PM-768x394.png"
-                                                alt="ATTACK! Under The Mistletour Night 1 Results (12/19)">
-                                        </div>
-                                    </a>
-                                
-                                <div class="featured-text">
-                                    <div class="title"><a
-                                            href="https://www.fightful.com/wrestling/attack-under-the-mistletour-night-1-results-12-19/">ATTACK! Under The Mistletour Night 1 Results (12/19)</a>
-                                    </div>
-                                    <div class="post-excerpt">ATTACK! Pro Wrestling held its ATTACK! Under The Mistletour night one event...</div>
-                                    <div class="post-meta">
-                                        <span class="post-date">December 20, 2026 5:54 pm</span>
-                                                                                    | <span class="post-author">By Jeremy Lambert</span>
-                                                                            </div>
-                                </div>
-                            </div><!-- /latest-post-item -->
-
-                        
                     </div><!-- /latest-posts-list -->
 
                     <div class="pagination">
                         <span aria-current="page" class="page-numbers current">1</span>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202612241251&#038;zwts=20261224115127">2</a>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=3&#038;nocache=202612241251&#038;zwts=20261224115127">3</a>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;zwts=20261224175052">2</a>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=3&#038;zwts=20261224175052">3</a>
 <span class="page-numbers dots">&hellip;</span>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=948&#038;nocache=202612241251&#038;zwts=20261224115127">948</a>
-<a class="next page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202612241251&#038;zwts=20261224115127">>></a>                    </div>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=948&#038;zwts=20261224175052">948</a>
+<a class="next page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;zwts=20261224175052">>></a>                    </div>
 
                 </div><!-- /list-container -->
             </div><!-- /posts-container -->
@@ -1349,7 +1349,7 @@ gtag("config", "GT-MQP9FZ6");
 	<div class="the-subtitle"><h3>LATEST WRESTLING PODCAST</h3></div>
 </div>
 <div class="sidebar-single">
-	<div class="latest-wrestling-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/bayley-to-aew-aews-flu-game-aew-dynamite-12-23-2026-full-show-review-higlights/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/HV5sVzFMsdw/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
+	<div class="latest-wrestling-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/mustafa-ali-crosses-the-line-to-aew-in-the-weeds-12-24-26/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/1CmQak5ntnI/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
 </div><div class="clearfix"></div></div><!-- .widget /--><div id="block-115" class="container-wrapper widget widget_block"><div class="widget-title the-global-title">
 	<div class="the-subtitle"><h3>LATEST THE HUMP</h3></div>
 </div>
@@ -1359,12 +1359,12 @@ gtag("config", "GT-MQP9FZ6");
 	<div class="the-subtitle"><h3>LATEST FIGHTFUL OVERBOOKED</h3></div>
 </div>
 <div class="sidebar-single">
-	<div class="fightful-overbooked-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/is-bayley-leaving-wwe-a-reality-in-the-weeds-12-23-26/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/X7ttMzgyxmM/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
+	<div class="fightful-overbooked-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/mustafa-ali-crosses-the-line-to-aew-in-the-weeds-12-24-26/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/1CmQak5ntnI/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
 </div><div class="clearfix"></div></div><!-- .widget /--><div id="block-117" class="container-wrapper widget widget_block"><div class="widget-title the-global-title">
 <div class="the-subtitle"><h3>RESULTS</h3></div>
 </div>
 <div class="sidebar-list">
-<ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set/">AEW Dynamite Holiday Bash Results (12/23/2026): MJF Appears, More Set</a> <span class="date">December 23, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/nwa-powerrr-results-12-19/">NWA Powerrr Results (12/19)</a> <span class="date">December 23, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-22-2026-sky-team-vs-hechicero-angel-de-oro-two-title-matches-more/">CMLL Martes de Arena Mexico Results (12/22/2026): Sky Team vs. Hechicero &amp; Ángel de Oro, Two Title Matches, More</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/mlw-fusion-results-12-17/">MLW Fusion Results (12/17)</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more/">WWE NXT Results (12/22/2026): Kendal Grey vs. Thea Hail, Grayson Waller vs. Mason Rook, More</a> <span class="date">December 22, 2026 </span></li></ul>
+<ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/gcw-for-all-the-dogs-results-12-20/">GCW For All The Dogs Results (12/20)</a> <span class="date">December 24, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set/">AEW Dynamite Holiday Bash Results (12/23/2026): MJF Appears, More Set</a> <span class="date">December 23, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/nwa-powerrr-results-12-19/">NWA Powerrr Results (12/19)</a> <span class="date">December 23, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-22-2026-sky-team-vs-hechicero-angel-de-oro-two-title-matches-more/">CMLL Martes de Arena Mexico Results (12/22/2026): Sky Team vs. Hechicero &amp; Ángel de Oro, Two Title Matches, More</a> <span class="date">December 22, 2026 </span></li><li class="listing-item"><a class="title" href="https://www.fightful.com/wrestling/mlw-fusion-results-12-17/">MLW Fusion Results (12/17)</a> <span class="date">December 22, 2026 </span></li></ul>
 </div>
 <div class="clearfix"></div></div><!-- .widget /-->						</div><!-- .theiaStickySidebar /-->
 					</aside><!-- .sidebar /-->
@@ -1491,7 +1491,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/results/?nocache=202612241251&amp;zwts=20261224115127"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/results/?zwts=20261224175052"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -1515,7 +1515,7 @@ gtag("config", "GT-MQP9FZ6");
 		</div><!-- .tie-popup-container /-->
 	</div><!-- .tie-popup /-->
 	<style type="text/css" data-ctf-style="3">.ctf-feed-3 .ctf-tweet-actions a{font-size:12px!important;}.ctf-feed-3 .ctf-quoted-tweet{font-size:20px!important;}.ctf-feed-3 .ctf-twitterlink{font-size:9px!important;}.ctf-feed-3.ctf-regular-style .ctf-item, .ctf-feed-3 .ctf-header{border-bottom:1px solid #DDD!important;}</style><script id="patreon-wordpress-js-js" src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/js/app.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
-<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612241151"></script>
+<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612240550"></script>
 <script id="tie-scripts-js-extra">
 var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.php","is_side_aside_light":"","is_taqyeem_active":"","is_sticky_video":"","mobile_menu_top":"","mobile_menu_active":"area_1","mobile_menu_parent":"","lightbox_all":"true","lightbox_gallery":"true","lightbox_skin":"dark","lightbox_thumb":"horizontal","lightbox_arrows":"true","is_singular":"1","autoload_posts":"","reading_indicator":"true","lazyload":"","select_share":"true","select_share_twitter":"true","select_share_facebook":"true","select_share_linkedin":"","select_share_email":"","facebook_app_id":"5303202981","twitter_username":"","responsive_tables":"true","ad_blocker_detector":"","sticky_behavior":"default","sticky_desktop":"true","sticky_mobile":"true","sticky_mobile_behavior":"default","ajax_loader":"\u003Cdiv class=\"loader-overlay\"\u003E\n\t\t\t\t\u003Cdiv class=\"spinner\"\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce1\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce2\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce3\"\u003E \u003C/div\u003E\n\t\t\t\t\u003C/div\u003E\n\t\t\t\u003C/div\u003E","type_to_search":"","lang_no_results":"Nothing Found","sticky_share_mobile":"true","sticky_share_post":"","sticky_share_post_menu":""};
 //# sourceURL=tie-scripts-js-extra
@@ -1527,7 +1527,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="tie-js-desktop-js" src="https://www.fightful.com/wp-content/themes/jannah/assets/js/desktop.min.js?ver=7.3.0"></script>
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="ctf_scripts-js-extra">
-var ctfOptions = {"ajax_url":"https://www.fightful.com/wp-admin/admin-ajax.php","nonce":"57c44c73fa","font_method":"svg","placeholder":"https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/img/placeholder.png","resized_url":"https://www.fightful.com/wp-content/uploads/sb-twitter-feed-images/"};
+var ctfOptions = {"ajax_url":"https://www.fightful.com/wp-admin/admin-ajax.php","nonce":"106f57e125","font_method":"svg","placeholder":"https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/img/placeholder.png","resized_url":"https://www.fightful.com/wp-content/uploads/sb-twitter-feed-images/"};
 //# sourceURL=ctf_scripts-js-extra
 </script>
 <script id="ctf_scripts-js" src="https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/js/ctf-scripts.min.js?ver=2.5.0"></script>
@@ -1566,5 +1566,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-24 06:51:29 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-24 12:50:52 by W3 Total Cache
 -->
