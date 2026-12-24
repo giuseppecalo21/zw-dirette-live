@@ -1,0 +1,20 @@
+{
+  "file": "20261224004851-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-24T00:49:05+00:00",
+  "response": {
+    "id": 388192,
+    "content": {
+      "rendered": "<p>Benvenuti alla diretta testuale di AEW Dynamite Holiday Bash, in onda dalla Wintrust Arena di Chicago, Illinois. Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 319727,
+    "categories": [
+      10805,
+      45
+    ]
+  }
+}
