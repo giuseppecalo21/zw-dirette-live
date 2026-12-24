@@ -1,0 +1,30 @@
+{
+  "file": "20261224055258-00-q01.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-24T05:53:10+00:00",
+  "response": [
+    {
+      "date": "2026-12-20T05:57:27",
+      "link": "https://zonawrestling.net/risultati-aew-worlds-end-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Worlds End 2026"
+      }
+    },
+    {
+      "date": "2026-12-19T00:54:38",
+      "link": "https://zonawrestling.net/risultati-f1rst-wrestling-super-secret-show-2026/",
+      "title": {
+        "rendered": "RISULTATI: F1RST Wrestling Super Secret Show 2026"
+      }
+    },
+    {
+      "date": "2026-12-17T07:52:44",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-16-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Dynamite 16.12.2026"
+      }
+    }
+  ]
+}

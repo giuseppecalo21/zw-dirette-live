@@ -1,0 +1,19 @@
+{
+  "file": "20261224055258-11-q12.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-24T05:53:28+00:00",
+  "response": [
+    {
+      "id": 15474,
+      "count": 6,
+      "name": "CMFTR"
+    },
+    {
+      "id": 11689,
+      "count": 281,
+      "name": "FTR"
+    }
+  ]
+}
