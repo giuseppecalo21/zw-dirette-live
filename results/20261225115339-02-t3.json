@@ -1,0 +1,19 @@
+{
+  "file": "20261225115339-02-t3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-25T11:53:55+00:00",
+  "response": [
+    {
+      "id": 6468,
+      "count": 103,
+      "name": "JOEY JANELA"
+    },
+    {
+      "id": 14379,
+      "count": 2,
+      "name": "Joey Janela’s Spring Break"
+    }
+  ]
+}

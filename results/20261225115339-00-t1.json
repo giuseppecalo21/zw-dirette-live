@@ -1,0 +1,59 @@
+{
+  "file": "20261225115339-00-t1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-25T11:53:53+00:00",
+  "response": [
+    {
+      "id": 9245,
+      "count": 316,
+      "name": "GCW"
+    },
+    {
+      "id": 16937,
+      "count": 2,
+      "name": "gcw bloodsport"
+    },
+    {
+      "id": 13831,
+      "count": 3,
+      "name": "GCW Fight Club"
+    },
+    {
+      "id": 13633,
+      "count": 5,
+      "name": "GCW Homecoming"
+    },
+    {
+      "id": 18319,
+      "count": 1,
+      "name": "GCW Live in Milan"
+    },
+    {
+      "id": 18617,
+      "count": 1,
+      "name": "GCW Melee"
+    },
+    {
+      "id": 18724,
+      "count": 1,
+      "name": "GCW Rude Awakening"
+    },
+    {
+      "id": 13897,
+      "count": 5,
+      "name": "GCW TAG TEAM TITLE"
+    },
+    {
+      "id": 13896,
+      "count": 2,
+      "name": "GCW ULTRAVIOLENT TITLE"
+    },
+    {
+      "id": 13738,
+      "count": 10,
+      "name": "GCW WORLD TITLE"
+    }
+  ]
+}

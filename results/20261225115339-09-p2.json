@@ -1,0 +1,23 @@
+{
+  "file": "20261225115339-09-p2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-25T11:54:05+00:00",
+  "response": [
+    {
+      "date": "2026-12-13T21:00:00",
+      "link": "https://zonawrestling.net/risultati-gcw-deck-the-halls-with-light-tubes-2026/",
+      "title": {
+        "rendered": "RISULTATI: GCW Deck The Halls With Light Tubes 2026"
+      }
+    },
+    {
+      "date": "2026-10-26T18:30:19",
+      "link": "https://zonawrestling.net/risultati-gcw-shotzi-blackhearts-drive-in-from-hell-2026/",
+      "title": {
+        "rendered": "RISULTATI: GCW Shotzi Blackheart&#8217;s Drive-In From Hell 2026"
+      }
+    }
+  ]
+}
