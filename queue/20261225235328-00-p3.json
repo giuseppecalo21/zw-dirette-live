@@ -1,0 +1,1 @@
+{"action": "get", "path": "wp/v2/posts?search=Wrestling+Open+RI&categories=2&per_page=4&context=edit&_fields=id,date,link,title.raw,content.raw"}
