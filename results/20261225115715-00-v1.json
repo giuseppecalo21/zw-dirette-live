@@ -1,0 +1,81 @@
+{
+  "file": "20261225115715-00-v1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-25T11:57:35+00:00",
+  "response": [
+    {
+      "id": 388251,
+      "date": "2026-12-21T22:30:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-gcw-for-all-the-dogs-2026/",
+      "title": {
+        "raw": "RISULTATI: GCW For All The Dogs 2026"
+      },
+      "author": 1,
+      "featured_media": 388252,
+      "categories": [
+        15147,
+        2
+      ]
+    },
+    {
+      "id": 386668,
+      "date": "2026-12-03T10:58:06",
+      "status": "publish",
+      "link": "https://zonawrestling.net/aew-mercedes-mone-conserva-il-titolo-grazie-allintervento-di-the-cut/",
+      "title": {
+        "raw": "AEW: Mercedes Moné conserva il titolo grazie all'intervento del The Cut"
+      },
+      "author": 566,
+      "featured_media": 386669,
+      "categories": [
+        10805
+      ]
+    },
+    {
+      "id": 385785,
+      "date": "2026-11-18T16:25:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/aew-tony-schiavone-critica-la-scena-di-swerve-strickland-che-beve-il-sangue-di-hangman-page-e-stata-disgustosa/",
+      "title": {
+        "raw": "AEW: Tony Schiavone critica la scena di Swerve Strickland che beve il sangue di Hangman Page: “È stata disgustosa”"
+      },
+      "author": 605,
+      "featured_media": 385787,
+      "categories": [
+        10805
+      ]
+    },
+    {
+      "id": 385537,
+      "date": "2026-11-15T10:40:30",
+      "status": "publish",
+      "link": "https://zonawrestling.net/aew-the-cut-trionfano-nel-caos-dellanarchy-in-the-arena-match-a-full-gear/",
+      "title": {
+        "raw": "AEW: The Cut trionfano nel caos dell'Anarchy in the Arena Match a Full Gear"
+      },
+      "author": 566,
+      "featured_media": 385544,
+      "categories": [
+        10805
+      ]
+    },
+    {
+      "id": 383752,
+      "date": "2026-10-26T08:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/bentornato-bullet-club-bentornato-jay-white/",
+      "title": {
+        "raw": "Bentornato “Bullet Club”, bentornato.. Jay White"
+      },
+      "author": 332,
+      "featured_media": 383765,
+      "categories": [
+        42,
+        6507
+      ]
+    }
+  ]
+}
