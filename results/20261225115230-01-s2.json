@@ -1,0 +1,49 @@
+{
+  "file": "20261225115230-01-s2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-25T11:52:48+00:00",
+  "response": [
+    {
+      "id": 387978,
+      "date": "2026-12-21T06:58:47",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Greektown Wrestling 11th Anniversary 2026"
+      }
+    },
+    {
+      "id": 388183,
+      "date": "2026-12-20T12:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NWA Powerrr 19.12.2026"
+      }
+    },
+    {
+      "id": 387762,
+      "date": "2026-12-13T12:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NWA Powerrr 12.12.2026"
+      }
+    },
+    {
+      "id": 386993,
+      "date": "2026-12-06T12:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NWA Powerrr 05.12.2026"
+      }
+    },
+    {
+      "id": 386600,
+      "date": "2026-11-29T12:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NWA Powerrr 28.11.2026"
+      }
+    }
+  ]
+}

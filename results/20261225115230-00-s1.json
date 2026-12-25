@@ -1,0 +1,49 @@
+{
+  "file": "20261225115230-00-s1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-25T11:52:47+00:00",
+  "response": [
+    {
+      "id": 386668,
+      "date": "2026-12-03T10:58:06",
+      "status": "publish",
+      "title": {
+        "raw": "AEW: Mercedes Moné conserva il titolo grazie all'intervento del The Cut"
+      }
+    },
+    {
+      "id": 385785,
+      "date": "2026-11-18T16:25:00",
+      "status": "publish",
+      "title": {
+        "raw": "AEW: Tony Schiavone critica la scena di Swerve Strickland che beve il sangue di Hangman Page: “È stata disgustosa”"
+      }
+    },
+    {
+      "id": 385537,
+      "date": "2026-11-15T10:40:30",
+      "status": "publish",
+      "title": {
+        "raw": "AEW: The Cut trionfano nel caos dell'Anarchy in the Arena Match a Full Gear"
+      }
+    },
+    {
+      "id": 383752,
+      "date": "2026-10-26T08:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "Bentornato “Bullet Club”, bentornato.. Jay White"
+      }
+    },
+    {
+      "id": 383915,
+      "date": "2026-10-25T10:16:35",
+      "status": "publish",
+      "title": {
+        "raw": "AEW: Jon Moxley nei guai, nuovi nemici mettono i Death Riders alle corde"
+      }
+    }
+  ]
+}
