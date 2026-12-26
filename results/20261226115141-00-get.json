@@ -1,0 +1,129 @@
+{
+  "file": "20261226115141-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-26T11:52:07+00:00",
+  "response": [
+    {
+      "id": 388283,
+      "date": "2026-12-26T06:55:53",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE SmackDown 25.12.2026"
+      }
+    },
+    {
+      "id": 388231,
+      "date": "2026-12-25T06:56:01",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ROH TV 24.12.2026"
+      }
+    },
+    {
+      "id": 388198,
+      "date": "2026-12-24T06:55:38",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite Holiday Bash 23.12.2026"
+      }
+    },
+    {
+      "id": 388174,
+      "date": "2026-12-23T12:55:39",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Martes de Arena México 22.12.2026"
+      }
+    },
+    {
+      "id": 388146,
+      "date": "2026-12-23T07:01:36",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE NXT 22.12.2026"
+      }
+    },
+    {
+      "id": 388277,
+      "date": "2026-12-22T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open RI (Beyond Wrestling) 21.12.2026"
+      }
+    },
+    {
+      "id": 388102,
+      "date": "2026-12-22T12:54:53",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Lunes Clásico 21.12.2026"
+      }
+    },
+    {
+      "id": 388058,
+      "date": "2026-12-22T06:59:33",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Raw 21.12.2026"
+      }
+    },
+    {
+      "id": 388048,
+      "date": "2026-12-22T01:03:55",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ATTACK! Under The Mistletour 2026, seconda serata"
+      }
+    },
+    {
+      "id": 388046,
+      "date": "2026-12-22T01:02:49",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Domingo Familiar 20.12.2026"
+      }
+    },
+    {
+      "id": 388251,
+      "date": "2026-12-21T22:30:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: GCW For All The Dogs 2026"
+      }
+    },
+    {
+      "id": 388013,
+      "date": "2026-12-21T18:54:22",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: NJPW Road to Tokyo Dome 21.12.2026"
+      }
+    },
+    {
+      "id": 388111,
+      "date": "2026-12-21T15:50:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: BWT \"La Luchadora Twilight\" 20.12.2026"
+      }
+    },
+    {
+      "id": 387978,
+      "date": "2026-12-21T06:58:47",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Greektown Wrestling 11th Anniversary 2026"
+      }
+    },
+    {
+      "id": 388044,
+      "date": "2026-12-21T02:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Sábado de Coliseo 19.12.2026"
+      }
+    }
+  ]
+}
