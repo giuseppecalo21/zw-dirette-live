@@ -1,0 +1,19 @@
+{
+  "file": "20261226055240-12-q13.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-26T05:53:13+00:00",
+  "response": [
+    {
+      "id": 6133,
+      "count": 371,
+      "name": "nia jax"
+    },
+    {
+      "id": 6283,
+      "count": 1,
+      "name": "nia jax debut"
+    }
+  ]
+}
