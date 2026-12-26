@@ -1,0 +1,44 @@
+{
+  "file": "20261226235200-03-g4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-26T23:52:17+00:00",
+  "response": [
+    {
+      "date": "2026-12-26T17:00:00",
+      "link": "https://zonawrestling.net/i-migliori-match-del-2026-targato-tna-wrestling/",
+      "title": {
+        "rendered": "I migliori match del 2026 targato TNA Wrestling"
+      }
+    },
+    {
+      "date": "2026-12-26T10:40:00",
+      "link": "https://zonawrestling.net/wwe-charlotte-flair-espulsa-dal-bordo-ring-tatum-paxley-batte-nia-jax-e-ora-ce-jacy-jayne/",
+      "title": {
+        "rendered": "WWE: Charlotte Flair espulsa dal bordo ring, Tatum Paxley batte Nia Jax. E ora c&#8217;è Jacy Jayne"
+      }
+    },
+    {
+      "date": "2026-12-26T10:32:00",
+      "link": "https://zonawrestling.net/wwe-blake-monroe-fa-perdere-paige-contro-tiffany-stratton-poi-la-attacca-alla-gamba/",
+      "title": {
+        "rendered": "WWE: Blake Monroe fa perdere Paige contro Tiffany Stratton, poi la attacca alla gamba"
+      }
+    },
+    {
+      "date": "2026-12-26T10:24:00",
+      "link": "https://zonawrestling.net/wwe-hornswoggle-torna-a-smackdown-e-aiuta-danhausen-a-battere-ricky-saints/",
+      "title": {
+        "rendered": "WWE: Hornswoggle torna a SmackDown e aiuta Danhausen a battere Ricky Saints"
+      }
+    },
+    {
+      "date": "2026-12-26T10:04:19",
+      "link": "https://zonawrestling.net/wwe-kevin-owens-scaglia-un-albero-di-natale-su-sami-zayn-poi-cody-rhodes-vince-il-12-man-tag/",
+      "title": {
+        "rendered": "WWE: Kevin Owens scaglia un albero di Natale su Sami Zayn, poi Cody Rhodes vince il 12-man tag"
+      }
+    }
+  ]
+}

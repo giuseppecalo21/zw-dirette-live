@@ -1,0 +1,19 @@
+{
+  "file": "20261226235200-05-g6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-26T23:52:19+00:00",
+  "response": [
+    {
+      "id": 1626,
+      "count": 1,
+      "name": "Wrestlers indipendenti"
+    },
+    {
+      "id": 11057,
+      "count": 3,
+      "name": "wrestling indipendente"
+    }
+  ]
+}
