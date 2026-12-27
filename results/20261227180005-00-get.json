@@ -1,0 +1,56 @@
+{
+  "file": "20261227180005-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T18:00:20+00:00",
+  "response": [
+    {
+      "id": 388402,
+      "date": "2026-12-26T21:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-cmll-funcion-especial-de-navidad-25-12-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Función Especial de Navidad 25.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388403,
+      "categories": [
+        16187,
+        2
+      ]
+    },
+    {
+      "id": 256245,
+      "date": "2021-12-27T19:15:19",
+      "status": "publish",
+      "link": "https://zonawrestling.net/video-cmll-funcion-especial-de-navidad/",
+      "title": {
+        "raw": "VIDEO: CMLL Funcion Especial de Navidad"
+      },
+      "author": 319,
+      "featured_media": 256136,
+      "categories": [
+        52,
+        45,
+        55
+      ]
+    },
+    {
+      "id": 256134,
+      "date": "2021-12-26T16:12:18",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-cmll-funcion-espacial-de-navidad-25-12-2021/",
+      "title": {
+        "raw": "RISULTATI: CMLL Funcion Espacial De Navidad 25.12.2021"
+      },
+      "author": 319,
+      "featured_media": 256136,
+      "categories": [
+        52,
+        45,
+        2
+      ]
+    }
+  ]
+}
