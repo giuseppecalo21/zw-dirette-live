@@ -1,0 +1,65 @@
+{
+  "file": "20261227115507-01-r2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T11:55:37+00:00",
+  "response": [
+    {
+      "date": "2026-12-25T19:31:41",
+      "link": "https://zonawrestling.net/mvp-ha-fornito-qualche-dettaglio-in-piu-sul-suo-addio-alla-mlw/",
+      "title": {
+        "rendered": "MVP ha fornito qualche dettaglio in più sul suo addio alla MLW"
+      }
+    },
+    {
+      "date": "2026-12-25T18:31:35",
+      "link": "https://zonawrestling.net/wwe-iyo-sky-potrebbe-non-lottare-affatto-nel-2027/",
+      "title": {
+        "rendered": "WWE: IYO SKY potrebbe non lottare affatto nel 2027"
+      }
+    },
+    {
+      "date": "2026-12-25T18:09:24",
+      "link": "https://zonawrestling.net/wwe-ufficiale-il-ritorno-di-oba-femi/",
+      "title": {
+        "rendered": "WWE: Ufficiale il ritorno di Oba Femi"
+      }
+    },
+    {
+      "date": "2026-12-24T21:00:00",
+      "link": "https://zonawrestling.net/risultati-wwe-main-event-23-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Main Event 23.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-23T19:05:43",
+      "link": "https://zonawrestling.net/wwe-penta-favorito-per-lultima-wrestlemania-di-rey-mysterio/",
+      "title": {
+        "rendered": "WWE: Penta favorito per l&#8217;ultima WrestleMania di Rey Mysterio"
+      }
+    },
+    {
+      "date": "2026-12-23T03:18:14",
+      "link": "https://zonawrestling.net/wwe-in-backstage-preoccupa-leta-dei-top-quasi-tutti-tra-i-39-e-i-43-anni/",
+      "title": {
+        "rendered": "WWE: In backstage preoccupa l&#8217;età dei top, quasi tutti tra i 39 e i 43 anni"
+      }
+    },
+    {
+      "date": "2026-12-22T10:00:00",
+      "link": "https://zonawrestling.net/wwe-iyo-sky-doveva-arrivare-da-campionessa-a-wrestlemania-43/",
+      "title": {
+        "rendered": "WWE: IYO SKY doveva arrivare da campionessa a WrestleMania 43"
+      }
+    },
+    {
+      "date": "2026-12-22T08:00:42",
+      "link": "https://zonawrestling.net/wwe-iyo-sky-lascia-vacante-il-titolo-intercontinentale-femminile-ecco-come-sara-scelta-la-nuova-campionessa/",
+      "title": {
+        "rendered": "WWE: IYO SKY lascia vacante il titolo Intercontinentale femminile, ecco come sarà scelta la nuova campionessa"
+      }
+    }
+  ]
+}

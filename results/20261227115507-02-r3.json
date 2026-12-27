@@ -1,0 +1,44 @@
+{
+  "file": "20261227115507-02-r3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T11:55:40+00:00",
+  "response": [
+    {
+      "date": "2026-12-20T12:58:36",
+      "link": "https://zonawrestling.net/risultati-aaa-guerra-de-titanes-2026-prima-serata/",
+      "title": {
+        "rendered": "RISULTATI: AAA Guerra de Titanes 2026, prima serata"
+      }
+    },
+    {
+      "date": "2026-11-15T09:58:57",
+      "link": "https://zonawrestling.net/wwe-aaa-rey-fenix-ed-el-carnicero-infortunati-durante-le-registrazioni-aaa/",
+      "title": {
+        "rendered": "WWE/AAA: Rey Fenix ed El Carnicero infortunati durante le registrazioni AAA"
+      }
+    },
+    {
+      "date": "2026-11-01T09:26:41",
+      "link": "https://zonawrestling.net/risultati-aaa-heroes-inmortales-2026-seconda-serata/",
+      "title": {
+        "rendered": "RISULTATI: AAA Héroes Inmortales 2026, seconda serata"
+      }
+    },
+    {
+      "date": "2026-10-11T05:05:03",
+      "link": "https://zonawrestling.net/risultati-aaa-on-fox-10-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: AAA on FOX 10.10.2026"
+      }
+    },
+    {
+      "date": "2026-10-05T12:15:22",
+      "link": "https://zonawrestling.net/risultati-aaa-on-fox-spoiler-registrazioni-03-10-2026/",
+      "title": {
+        "rendered": "RISULTATI: AAA on FOX, spoiler delle registrazioni del 03.10.2026"
+      }
+    }
+  ]
+}
