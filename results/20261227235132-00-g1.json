@@ -1,0 +1,129 @@
+{
+  "file": "20261227235132-00-g1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T23:51:47+00:00",
+  "response": [
+    {
+      "id": 388408,
+      "date": "2026-12-27T19:02:30",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AAA Live Event Sacramento 26.12.2026"
+      }
+    },
+    {
+      "id": 388405,
+      "date": "2026-12-27T19:01:32",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Sábado de Coliseo 26.12.2026"
+      }
+    },
+    {
+      "id": 388378,
+      "date": "2026-12-27T13:00:54",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Holiday Live Tour Madison Square Garden 26.12.2026"
+      }
+    },
+    {
+      "id": 388375,
+      "date": "2026-12-27T12:58:35",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AAA Guerra de Titanes 2026, seconda serata"
+      }
+    },
+    {
+      "id": 388344,
+      "date": "2026-12-27T07:00:56",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Collision Holiday Bash 26.12.2026"
+      }
+    },
+    {
+      "id": 388402,
+      "date": "2026-12-26T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Función Especial de Navidad 25.12.2026"
+      }
+    },
+    {
+      "id": 388283,
+      "date": "2026-12-26T06:55:53",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE SmackDown 25.12.2026"
+      }
+    },
+    {
+      "id": 388231,
+      "date": "2026-12-25T06:56:01",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ROH TV 24.12.2026"
+      }
+    },
+    {
+      "id": 388342,
+      "date": "2026-12-24T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Main Event 23.12.2026"
+      }
+    },
+    {
+      "id": 388198,
+      "date": "2026-12-24T06:55:38",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite Holiday Bash 23.12.2026"
+      }
+    },
+    {
+      "id": 388174,
+      "date": "2026-12-23T12:55:39",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Martes de Arena México 22.12.2026"
+      }
+    },
+    {
+      "id": 388146,
+      "date": "2026-12-23T07:01:36",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE NXT 22.12.2026"
+      }
+    },
+    {
+      "id": 388277,
+      "date": "2026-12-22T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open RI (Beyond Wrestling) 21.12.2026"
+      }
+    },
+    {
+      "id": 388102,
+      "date": "2026-12-22T12:54:53",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Lunes Clásico 21.12.2026"
+      }
+    },
+    {
+      "id": 388058,
+      "date": "2026-12-22T06:59:33",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Raw 21.12.2026"
+      }
+    }
+  ]
+}
