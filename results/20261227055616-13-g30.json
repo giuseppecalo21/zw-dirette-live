@@ -1,0 +1,14 @@
+{
+  "file": "20261227055616-13-g30.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T05:56:40+00:00",
+  "response": [
+    {
+      "id": 15025,
+      "count": 121,
+      "name": "Sol Ruca"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "20261227055616-27-g7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T05:56:59+00:00",
+  "response": [
+    {
+      "date": "2026-12-26T06:55:53",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-25-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 25.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-23T10:40:26",
+      "link": "https://zonawrestling.net/wwe-lizzy-rain-e-shiloh-hill-trionfano-nel-caotico-christmas-chaos-mixed-tag-team-match/",
+      "title": {
+        "rendered": "WWE: Lizzy Rain e Shiloh Hill trionfano nel caotico Christmas Chaos Mixed Tag Team Match"
+      }
+    },
+    {
+      "date": "2026-12-23T07:01:36",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-22-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 22.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-23T03:39:56",
+      "link": "https://zonawrestling.net/nxt-22-12-2026-ladro-di-un-samoano-consegna-quella-cintura-al-legittimo-proprietario/",
+      "title": {
+        "rendered": "NXT 22.12.2026 Ladro di un samoano, consegna quella cintura al legittimo proprietario"
+      }
+    },
+    {
+      "date": "2026-12-22T08:29:35",
+      "link": "https://zonawrestling.net/wwe-tutti-gli-spoiler-della-puntata-di-smackdown-del-25-dicembre-2026/",
+      "title": {
+        "rendered": "WWE: Tutti gli spoiler della puntata di SmackDown del 25 dicembre 2026"
+      }
+    }
+  ]
+}
