@@ -1,0 +1,57 @@
+{
+  "file": "20261227175416-07-s7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T17:54:49+00:00",
+  "response": [
+    {
+      "id": 388174,
+      "date": "2026-12-23T12:55:39",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-22-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Martes de Arena México 22.12.2026"
+      }
+    },
+    {
+      "id": 388102,
+      "date": "2026-12-22T12:54:53",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-21-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 21.12.2026"
+      }
+    },
+    {
+      "id": 388046,
+      "date": "2026-12-22T01:02:49",
+      "link": "https://zonawrestling.net/risultati-cmll-domingo-familiar-20-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Domingo Familiar 20.12.2026"
+      }
+    },
+    {
+      "id": 388044,
+      "date": "2026-12-21T02:00:00",
+      "link": "https://zonawrestling.net/risultati-cmll-sabado-de-coliseo-19-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Sábado de Coliseo 19.12.2026"
+      }
+    },
+    {
+      "id": 387868,
+      "date": "2026-12-19T12:54:21",
+      "link": "https://zonawrestling.net/risultati-cmll-viernes-espectacular-18-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Viernes Espectacular 18.12.2026"
+      }
+    },
+    {
+      "id": 387642,
+      "date": "2026-12-16T12:54:40",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-15-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Martes de Arena México 15.12.2026"
+      }
+    }
+  ]
+}

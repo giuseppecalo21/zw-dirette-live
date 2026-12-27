@@ -1,0 +1,49 @@
+{
+  "file": "20261227175416-01-s10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T17:54:34+00:00",
+  "response": [
+    {
+      "id": 331729,
+      "date": "2024-08-24T14:22:21",
+      "link": "https://zonawrestling.net/aew-cmll-grande-serata-per-castagnoli-in-messico-vince-linternational-grand-prix/",
+      "title": {
+        "rendered": "AEW/CMLL: Grande serata per Castagnoli in Messico, vince l’International Grand Prix"
+      }
+    },
+    {
+      "id": 329404,
+      "date": "2024-07-24T18:28:51",
+      "link": "https://zonawrestling.net/aew-mjf-difendera-il-titolo-aew-contro-templario-alla-cmll/",
+      "title": {
+        "rendered": "AEW: MJF difenderà il titolo AEW contro Templario alla CMLL"
+      }
+    },
+    {
+      "id": 320408,
+      "date": "2024-03-13T20:40:00",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-12-03-2024-difeso-titolo-mlw/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Martes De Arena Mexico 12.03.2024 (difeso Titolo MLW)"
+      }
+    },
+    {
+      "id": 316739,
+      "date": "2024-01-24T12:50:00",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-23-01-2024/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Martes De Arena Mexico 23.01.2024"
+      }
+    },
+    {
+      "id": 316098,
+      "date": "2024-01-17T22:11:35",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-16-01-2024/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Martes De Arena Mexico 16.01.2024"
+      }
+    }
+  ]
+}

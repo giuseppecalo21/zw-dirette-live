@@ -1,0 +1,49 @@
+{
+  "file": "20261227175416-05-s5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T17:54:45+00:00",
+  "response": [
+    {
+      "id": 388375,
+      "date": "2026-12-27T12:58:35",
+      "link": "https://zonawrestling.net/risultati-aaa-guerra-de-titanes-2026-seconda-serata/",
+      "title": {
+        "rendered": "RISULTATI: AAA Guerra de Titanes 2026, seconda serata"
+      }
+    },
+    {
+      "id": 387794,
+      "date": "2026-12-18T18:10:02",
+      "link": "https://zonawrestling.net/aaa-wwe-nel-backstage-si-parla-del-futuro-di-la-parka-nella-compagnia/",
+      "title": {
+        "rendered": "AAA/WWE: Nel backstage si parla del futuro di La Parka nella compagnia"
+      }
+    },
+    {
+      "id": 387691,
+      "date": "2026-12-17T08:06:01",
+      "link": "https://zonawrestling.net/video-wwe-worlds-collide-doomsday-16-12-2026/",
+      "title": {
+        "rendered": "VIDEO: WWE Worlds Collide: Doomsday del 16.12.2026"
+      }
+    },
+    {
+      "id": 387609,
+      "date": "2026-12-16T08:43:20",
+      "link": "https://zonawrestling.net/wwe-worlds-collide-doomsday-registrato-stanotte-tutti-i-risultati/",
+      "title": {
+        "rendered": "WWE: Worlds Collide Doomsday, registrato stanotte, tutti i risultati"
+      }
+    },
+    {
+      "id": 387234,
+      "date": "2026-12-12T07:33:19",
+      "link": "https://zonawrestling.net/wwe-ecco-la-card-completa-di-worlds-collide-doomsday-cody-rhodes-e-kevin-owens-nei-triple-threat/",
+      "title": {
+        "rendered": "WWE: Ecco la card completa di Worlds Collide Doomsday, Cody Rhodes e Kevin Owens nei Triple Threat"
+      }
+    }
+  ]
+}
