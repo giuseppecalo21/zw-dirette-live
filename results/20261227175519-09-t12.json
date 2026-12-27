@@ -1,0 +1,19 @@
+{
+  "file": "20261227175519-09-t12.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T17:55:39+00:00",
+  "response": [
+    {
+      "id": 12219,
+      "count": 5,
+      "name": "Andrade &amp; Angel Garza"
+    },
+    {
+      "id": 11561,
+      "count": 42,
+      "name": "Angel Garza"
+    }
+  ]
+}

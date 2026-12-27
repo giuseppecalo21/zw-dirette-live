@@ -1,0 +1,14 @@
+{
+  "file": "20261227175519-17-t3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T17:55:45+00:00",
+  "response": [
+    {
+      "id": 9882,
+      "count": 152,
+      "name": "Thunder Rosa"
+    }
+  ]
+}

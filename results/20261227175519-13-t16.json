@@ -1,0 +1,14 @@
+{
+  "file": "20261227175519-13-t16.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T17:55:42+00:00",
+  "response": [
+    {
+      "id": 12769,
+      "count": 12,
+      "name": "LADY SHANI"
+    }
+  ]
+}
