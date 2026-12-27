@@ -1,16 +1,14 @@
 # Risultati automatici – ultimo giro
 
-Ora: 27/12/2026 07:01 (ora italiana). Canale: Make (scenario 9888949). Letture tramite GitHub.
+Ora: 27/12/2026 13:02 (ora italiana). Canale: Make (scenario 9888949). Letture tramite GitHub.
 
 ## Candidati (ultime 48 ore)
-- AEW Collision Holiday Bash 26.12 (Fightful 27/12 01:05 UTC, mod. 03:33): PUBBLICATO, ID 388344, https://zonawrestling.net/risultati-aew-collision-holiday-bash-26-12-2026/ (immagine 388346, categorie Risultati + AEW).
-- WWE Main Event 23.12 (Fightful 27/12 00:26 UTC): PUBBLICATO, ID 388342, https://zonawrestling.net/risultati-wwe-main-event-23-12-2026/ (retrodatato al 24/12 21:00, immagine 388343, categorie Risultati + WWE).
-- AAA Guerra de Titanes Week Two 26.12 (Fightful 27/12 02:37 UTC, mod. 03:32): RIMANDATO, orario d'inizio non noto e non ancora trascorse 4 ore dalla pubblicazione (fino alle 06:37 UTC). Da fare al prossimo giro.
-- WWE Holiday Live Tour al Madison Square Garden 26.12 (Fightful 27/12 03:38 UTC): RIMANDATO, orario d'inizio non noto e non ancora trascorse 4 ore dalla pubblicazione (fino alle 07:38 UTC). Da fare al prossimo giro.
-- TWE Chattanooga Fools Holiday 11.12, WWE SmackDown 25.12, Wrestling Open RI 21.12, ROH TV 24.12, GCW For All The Dogs 20.12: già pubblicati.
+- AAA Guerra de Titanes Week Two 26.12 (Fightful 27/12 02:37 UTC, mod. 03:32): PUBBLICATO, ID 388375, https://zonawrestling.net/risultati-aaa-guerra-de-titanes-2026-seconda-serata/ (immagine 388376, categorie Risultati + AAA).
+- WWE Holiday Live Tour al Madison Square Garden 26.12 (Fightful 27/12 03:38 UTC): PUBBLICATO, ID 388378, https://zonawrestling.net/risultati-wwe-holiday-live-tour-madison-square-garden-26-12-2026/ (immagine 388379, categorie Risultati + WWE).
+- AEW Collision Holiday Bash 26.12, WWE Main Event 23.12, WWE SmackDown 25.12, ROH TV 24.12, AEW Dynamite 23.12, TWE 11.12, Wrestling Open RI 21.12, GCW 20.12: già pubblicati o fuori dalle 48 ore.
 
 ## Note
-- Collision: Fightful chiama "The Cut" anche David Finlay e Clark Connors, la diretta (Wrestleview) li chiama "The Dogs": nome della coppia omesso nell'articolo.
+- MSG: Fightful non indica il campione Intercontinentale; Chad Gable (c) ricavato dai risultati di Raw 21.12 su zonawrestling.net. Contesto su Mysterio/Rusev e Liv Morgan/Bayley dagli articoli già pubblicati sul sito.
 
 ## Errori
-- Nessuno. (Il clone locale era in HEAD staccato e il push falliva: risolto con checkout di main.)
+- Nessuno. (Clone locale di nuovo in HEAD staccato: risolto con checkout di main.)
