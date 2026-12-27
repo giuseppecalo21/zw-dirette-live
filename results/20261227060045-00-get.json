@@ -1,0 +1,59 @@
+{
+  "file": "20261227060045-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T06:01:00+00:00",
+  "response": [
+    {
+      "id": 388344,
+      "date": "2026-12-27T07:00:56",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aew-collision-holiday-bash-26-12-2026/",
+      "title": {
+        "raw": "RISULTATI: AEW Collision Holiday Bash 26.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388346,
+      "categories": [
+        10805,
+        2
+      ],
+      "tags": [
+        15173,
+        5936,
+        16907,
+        18638,
+        10984,
+        17071,
+        11178,
+        13617
+      ]
+    },
+    {
+      "id": 388342,
+      "date": "2026-12-24T21:00:00",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-main-event-23-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE Main Event 23.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388343,
+      "categories": [
+        2,
+        53
+      ],
+      "tags": [
+        5622,
+        17028,
+        6133,
+        17870,
+        818,
+        15025,
+        14558,
+        457
+      ]
+    }
+  ]
+}
