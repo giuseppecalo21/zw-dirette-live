@@ -1,0 +1,12 @@
+{
+  "file": "20261227013333-02-b4.json",
+  "action": "add_update",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-27T01:33:52+00:00",
+  "response": {
+    "created": true,
+    "id": 506,
+    "url": "https://zonawrestling.net/diretta-live-aew-collision-del-26-12-2026/#update-506"
+  }
+}
