@@ -1,0 +1,44 @@
+{
+  "file": "20261227115349-07-g8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T11:54:27+00:00",
+  "response": [
+    {
+      "date": "2026-12-25T16:04:39",
+      "link": "https://zonawrestling.net/wwe-netflix-rimuove-la-prova-andata-in-onda-a-raw/",
+      "title": {
+        "rendered": "WWE: Netflix rimuove la prova andata in onda a Raw"
+      }
+    },
+    {
+      "date": "2026-12-23T19:05:43",
+      "link": "https://zonawrestling.net/wwe-penta-favorito-per-lultima-wrestlemania-di-rey-mysterio/",
+      "title": {
+        "rendered": "WWE: Penta favorito per l&#8217;ultima WrestleMania di Rey Mysterio"
+      }
+    },
+    {
+      "date": "2026-12-23T08:21:43",
+      "link": "https://zonawrestling.net/wwe-i-946-sono-la-storia-di-successo-del-2026-per-chi-lavora-nel-backstage/",
+      "title": {
+        "rendered": "WWE: I 946 sono la storia di successo del 2026 per chi lavora nel backstage"
+      }
+    },
+    {
+      "date": "2026-12-22T09:46:18",
+      "link": "https://zonawrestling.net/wwe-unaltra-vittoria-per-i-946-che-hanno-la-meglio-su-evans-penta-e-los-americanos/",
+      "title": {
+        "rendered": "WWE: Un&#8217;altra vittoria per i 946 che hanno la meglio su Evans, Penta e Los Americanos"
+      }
+    },
+    {
+      "date": "2026-12-22T06:59:33",
+      "link": "https://zonawrestling.net/risultati-wwe-raw-21-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Raw 21.12.2026"
+      }
+    }
+  ]
+}

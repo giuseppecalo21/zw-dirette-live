@@ -1,0 +1,44 @@
+{
+  "file": "20261227115349-03-g4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T11:54:14+00:00",
+  "response": [
+    {
+      "date": "2026-12-27T10:18:23",
+      "link": "https://zonawrestling.net/wwe-bayley-perde-la-title-shot-al-madison-square-garden-liv-morgan-commenta-la-decisione-della-compagnia/",
+      "title": {
+        "rendered": "WWE: Bayley perde la title shot al Madison Square Garden, Liv Morgan commenta la decisione della compagnia"
+      }
+    },
+    {
+      "date": "2026-12-25T18:30:38",
+      "link": "https://zonawrestling.net/wwe-a-stephanie-vaquer-sarebbe-stato-assicurato-che-la-hiedra-non-sarebbe-apparsa-negli-show-wwe/",
+      "title": {
+        "rendered": "WWE: A Stephanie Vaquer sarebbe stato assicurato che La Hiedra non sarebbe apparsa negli show WWE"
+      }
+    },
+    {
+      "date": "2026-12-23T09:53:02",
+      "link": "https://zonawrestling.net/wwe-kendal-grey-respinge-lassalto-di-thea-hail-e-resta-campionessa/",
+      "title": {
+        "rendered": "WWE: Kendal Grey respinge l&#8217;assalto di Thea Hail e resta campionessa"
+      }
+    },
+    {
+      "date": "2026-12-22T10:28:41",
+      "link": "https://zonawrestling.net/liv-morgan-incorona-kelani-jordan-avra-un-impatto-enorme-nel-main-roster/",
+      "title": {
+        "rendered": "Liv Morgan incorona Kelani Jordan: &#8220;Avrà un impatto enorme nel main roster&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-22T10:00:00",
+      "link": "https://zonawrestling.net/wwe-iyo-sky-doveva-arrivare-da-campionessa-a-wrestlemania-43/",
+      "title": {
+        "rendered": "WWE: IYO SKY doveva arrivare da campionessa a WrestleMania 43"
+      }
+    }
+  ]
+}

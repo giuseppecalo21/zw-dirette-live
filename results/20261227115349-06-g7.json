@@ -1,0 +1,44 @@
+{
+  "file": "20261227115349-06-g7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T11:54:23+00:00",
+  "response": [
+    {
+      "date": "2026-12-27T10:18:23",
+      "link": "https://zonawrestling.net/wwe-bayley-perde-la-title-shot-al-madison-square-garden-liv-morgan-commenta-la-decisione-della-compagnia/",
+      "title": {
+        "rendered": "WWE: Bayley perde la title shot al Madison Square Garden, Liv Morgan commenta la decisione della compagnia"
+      }
+    },
+    {
+      "date": "2026-12-27T08:42:42",
+      "link": "https://zonawrestling.net/wwe-ultimo-match-rey-mysterio-madison-square-garden/",
+      "title": {
+        "rendered": "WWE: Ecco come è andato l&#8217;ultimo match di Rey Mysterio nell&#8217;iconica Madison Square Garden"
+      }
+    },
+    {
+      "date": "2026-12-24T07:03:01",
+      "link": "https://zonawrestling.net/aew-offerta-importante-pronta-per-bayley/",
+      "title": {
+        "rendered": "AEW: Offerta importante pronta per Bayley"
+      }
+    },
+    {
+      "date": "2026-12-22T15:47:20",
+      "link": "https://zonawrestling.net/wwe-bayley-in-scadenza-entro-poche-settimane-nessun-rinnovo-firmato/",
+      "title": {
+        "rendered": "WWE: Bayley in scadenza entro poche settimane, nessun rinnovo firmato"
+      }
+    },
+    {
+      "date": "2026-12-22T08:44:04",
+      "link": "https://zonawrestling.net/wwe-solo-sikoa-vuole-riprendersi-la-cintura-di-roman-da-royce-keys-ecco-cosa-e-successo-nel-main-event-di-raw/",
+      "title": {
+        "rendered": "WWE: Solo vuole riprendere la cintura di Reigns da Royce Keys, finisce in umiliazione il main event di Raw"
+      }
+    }
+  ]
+}

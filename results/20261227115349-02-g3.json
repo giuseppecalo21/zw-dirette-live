@@ -1,0 +1,44 @@
+{
+  "file": "20261227115349-02-g3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T11:54:11+00:00",
+  "response": [
+    {
+      "date": "2026-12-23T08:21:43",
+      "link": "https://zonawrestling.net/wwe-i-946-sono-la-storia-di-successo-del-2026-per-chi-lavora-nel-backstage/",
+      "title": {
+        "rendered": "WWE: I 946 sono la storia di successo del 2026 per chi lavora nel backstage"
+      }
+    },
+    {
+      "date": "2026-12-23T08:00:00",
+      "link": "https://zonawrestling.net/wwe-flop-10-del-2026-le-piu-grandi-delusioni-dellanno/",
+      "title": {
+        "rendered": "WWE Flop 10 del 2026 – Le più grandi delusioni dell&#8217;anno"
+      }
+    },
+    {
+      "date": "2026-12-22T18:59:03",
+      "link": "https://zonawrestling.net/wwe-clamoroso-errore-a-raw-mandata-in-onda-la-prova-invece-del-segmento-corretto/",
+      "title": {
+        "rendered": "WWE: Clamoroso errore a Raw, mandata in onda la prova invece del segmento corretto"
+      }
+    },
+    {
+      "date": "2026-12-22T08:44:04",
+      "link": "https://zonawrestling.net/wwe-solo-sikoa-vuole-riprendersi-la-cintura-di-roman-da-royce-keys-ecco-cosa-e-successo-nel-main-event-di-raw/",
+      "title": {
+        "rendered": "WWE: Solo vuole riprendere la cintura di Reigns da Royce Keys, finisce in umiliazione il main event di Raw"
+      }
+    },
+    {
+      "date": "2026-12-22T06:59:33",
+      "link": "https://zonawrestling.net/risultati-wwe-raw-21-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Raw 21.12.2026"
+      }
+    }
+  ]
+}

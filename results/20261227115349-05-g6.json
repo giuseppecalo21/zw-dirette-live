@@ -1,0 +1,44 @@
+{
+  "file": "20261227115349-05-g6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T11:54:20+00:00",
+  "response": [
+    {
+      "date": "2026-11-05T13:22:46",
+      "link": "https://zonawrestling.net/nxt-04-11-2026-grayson-waller-lascia-senza-fiato-cm-punk/",
+      "title": {
+        "rendered": "NXT 04.11.2026 Grayson Waller lascia senza fiato CM Punk"
+      }
+    },
+    {
+      "date": "2026-10-26T11:30:20",
+      "link": "https://zonawrestling.net/aaa-the-undertaker-annuncia-il-primo-show-del-2027-tutti-i-dettagli-sullo-show-di-acapulco/",
+      "title": {
+        "rendered": "AAA: The Undertaker annuncia il primo show del 2027, tutti i dettagli sullo show di Acapulco"
+      }
+    },
+    {
+      "date": "2026-10-25T13:23:27",
+      "link": "https://zonawrestling.net/video-aaa-heroes-immortales-del-24-10-2026/",
+      "title": {
+        "rendered": "VIDEO: AAA Heroes Immortales del 24.10.2026"
+      }
+    },
+    {
+      "date": "2026-10-25T06:30:10",
+      "link": "https://zonawrestling.net/risultati-aaa-heroes-inmortales-2026-prima-serata/",
+      "title": {
+        "rendered": "RISULTATI: AAA Héroes Inmortales 2026, prima serata"
+      }
+    },
+    {
+      "date": "2026-10-23T22:48:11",
+      "link": "https://zonawrestling.net/wrestling-tv-streaming-weekend-23-25-ottobre-2026/",
+      "title": {
+        "rendered": "Wrestling nel weekend in TV e streaming: Héroes Inmortales, Super Jr. Tag League, Women&#8217;s Grand Prix e tanto altro"
+      }
+    }
+  ]
+}
