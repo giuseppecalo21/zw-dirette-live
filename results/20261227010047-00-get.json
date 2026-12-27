@@ -1,0 +1,17 @@
+{
+  "file": "20261227010047-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-27T01:01:02+00:00",
+  "response": [
+    {
+      "id": 388341,
+      "status": "publish",
+      "link": "https://zonawrestling.net/diretta-live-aew-collision-del-26-12-2026/",
+      "title": {
+        "rendered": "DIRETTA LIVE: AEW Collision del 26.12.2026"
+      }
+    }
+  ]
+}
