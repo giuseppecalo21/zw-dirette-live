@@ -1,0 +1,44 @@
+{
+  "file": "20261228235444-08-p31.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-28T23:55:28+00:00",
+  "response": [
+    {
+      "date": "2026-12-11T09:31:18",
+      "link": "https://zonawrestling.net/wwe-smackdown-11-dicembre-2026-tutti-i-match-e-le-novita-della-puntata/",
+      "title": {
+        "rendered": "WWE: SmackDown 11 dicembre 2026, tutti i match e le novità della puntata"
+      }
+    },
+    {
+      "date": "2026-12-07T00:56:48",
+      "link": "https://zonawrestling.net/risultati-aaa-on-fox-05-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AAA on FOX 05.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-05T08:47:36",
+      "link": "https://zonawrestling.net/smackdown-04-12-2026-dovera-il-capitano/",
+      "title": {
+        "rendered": "SmackDown 04.12.2026 Dov&#8217;era il capitano?"
+      }
+    },
+    {
+      "date": "2026-12-04T19:00:16",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-rockford-03-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event Rockford 03.12.2026"
+      }
+    },
+    {
+      "date": "2026-11-26T06:56:51",
+      "link": "https://zonawrestling.net/risultati-wwe-main-event-25-11-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Main Event 25.11.2026"
+      }
+    }
+  ]
+}

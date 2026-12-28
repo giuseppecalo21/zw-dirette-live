@@ -1,0 +1,44 @@
+{
+  "file": "20261228235444-03-p26.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-28T23:55:10+00:00",
+  "response": [
+    {
+      "date": "2026-12-27T20:02:16",
+      "link": "https://zonawrestling.net/wwe-cody-rhodes-cade-gabbia-wilkes-barre/",
+      "title": {
+        "rendered": "WWE: Cody Rhodes cade di faccia dal tetto della gabbia e sanguina"
+      }
+    },
+    {
+      "date": "2026-12-27T13:00:54",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-madison-square-garden-26-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Madison Square Garden 26.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-27T10:18:23",
+      "link": "https://zonawrestling.net/wwe-bayley-perde-la-title-shot-al-madison-square-garden-liv-morgan-commenta-la-decisione-della-compagnia/",
+      "title": {
+        "rendered": "WWE: Bayley perde la title shot al Madison Square Garden, Liv Morgan commenta la decisione della compagnia"
+      }
+    },
+    {
+      "date": "2026-12-27T08:42:42",
+      "link": "https://zonawrestling.net/wwe-ultimo-match-rey-mysterio-madison-square-garden/",
+      "title": {
+        "rendered": "WWE: Ecco come è andato l&#8217;ultimo match di Rey Mysterio nell&#8217;iconica Madison Square Garden"
+      }
+    },
+    {
+      "date": "2026-12-24T07:03:01",
+      "link": "https://zonawrestling.net/aew-offerta-importante-pronta-per-bayley/",
+      "title": {
+        "rendered": "AEW: Offerta importante pronta per Bayley"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "20261228235444-04-p27.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-28T23:55:14+00:00",
+  "response": [
+    {
+      "date": "2026-12-26T21:00:00",
+      "link": "https://zonawrestling.net/risultati-cmll-funcion-especial-de-navidad-25-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Función Especial de Navidad 25.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-22T12:54:53",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-21-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 21.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-22T01:02:49",
+      "link": "https://zonawrestling.net/risultati-cmll-domingo-familiar-20-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Domingo Familiar 20.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-21T02:00:00",
+      "link": "https://zonawrestling.net/risultati-cmll-sabado-de-coliseo-19-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Sábado de Coliseo 19.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-15T12:54:55",
+      "link": "https://zonawrestling.net/risultati-cmll-lunes-clasico-14-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Lunes Clásico 14.12.2026"
+      }
+    }
+  ]
+}
