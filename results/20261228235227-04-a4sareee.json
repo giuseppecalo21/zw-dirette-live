@@ -1,0 +1,12 @@
+{
+  "file": "20261228235227-04-a4sareee.json",
+  "action": "fetch",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-28T23:52:44+00:00",
+  "response": {
+    "bytes": 125533,
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "body_file": "20261228235227-04-a4sareee.body"
+}
