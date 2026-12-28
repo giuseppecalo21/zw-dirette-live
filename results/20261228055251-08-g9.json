@@ -1,0 +1,54 @@
+{
+  "file": "20261228055251-08-g9.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-28T05:53:13+00:00",
+  "response": [
+    {
+      "id": 3794,
+      "count": 4,
+      "name": "Booker"
+    },
+    {
+      "id": 11155,
+      "count": 162,
+      "name": "booker t"
+    },
+    {
+      "id": 173,
+      "count": 223,
+      "name": "Booker T."
+    },
+    {
+      "id": 9328,
+      "count": 5,
+      "name": "bookert"
+    },
+    {
+      "id": 19012,
+      "count": 2,
+      "name": "Brady Booker"
+    },
+    {
+      "id": 14140,
+      "count": 1,
+      "name": "head booker"
+    },
+    {
+      "id": 10795,
+      "count": 2,
+      "name": "head booker Raw"
+    },
+    {
+      "id": 18913,
+      "count": 1,
+      "name": "King Booker"
+    },
+    {
+      "id": 180,
+      "count": 1,
+      "name": "WWE. Booker T"
+    }
+  ]
+}
