@@ -1,0 +1,24 @@
+{
+  "file": "20261228235942-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-28T23:59:54+00:00",
+  "response": [
+    {
+      "id": 388511,
+      "date": "2026-12-29T00:59:33",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-sareee-ism-chapter-xiii-2026/",
+      "title": {
+        "raw": "RISULTATI: Sareee-ISM Chapter XIII 2026"
+      },
+      "author": 1,
+      "featured_media": 388512,
+      "categories": [
+        52,
+        2
+      ]
+    }
+  ]
+}
