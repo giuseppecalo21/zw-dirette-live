@@ -1,0 +1,50 @@
+{
+  "file": "20261229115330-01-g2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-29T11:53:46+00:00",
+  "response": [
+    {
+      "id": 387978,
+      "date": "2026-12-21T06:58:47",
+      "link": "https://zonawrestling.net/risultati-greektown-wrestling-11th-anniversary-2026/",
+      "title": {
+        "rendered": "RISULTATI: Greektown Wrestling 11th Anniversary 2026"
+      },
+      "tags": [
+        1459,
+        826,
+        11682,
+        11129,
+        10982
+      ]
+    },
+    {
+      "id": 388183,
+      "date": "2026-12-20T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-19-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 19.12.2026"
+      },
+      "tags": [
+        11832,
+        14672,
+        264,
+        11428,
+        13261
+      ]
+    },
+    {
+      "id": 387762,
+      "date": "2026-12-13T12:00:00",
+      "link": "https://zonawrestling.net/risultati-nwa-powerrr-12-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NWA Powerrr 12.12.2026"
+      },
+      "tags": [
+        264
+      ]
+    }
+  ]
+}
