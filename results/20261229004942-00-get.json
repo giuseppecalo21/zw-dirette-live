@@ -1,0 +1,33 @@
+{
+  "file": "20261229004942-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-29T00:50:00+00:00",
+  "response": [
+    {
+      "id": 388527,
+      "date": "2026-12-29T01:47:52",
+      "link": "https://zonawrestling.net/diretta-live-wwe-raw-del-28-12-2026/",
+      "title": {
+        "rendered": "DIRETTA LIVE: WWE Raw del 28.12.2026"
+      }
+    },
+    {
+      "id": 387601,
+      "date": "2026-12-16T08:16:34",
+      "link": "https://zonawrestling.net/wwe-iyo-sky-fuori-per-gran-parte-del-2027-dopo-lattacco-al-performance-center/",
+      "title": {
+        "rendered": "WWE: IYO SKY fuori per gran parte del 2027 dopo l&#8217;attacco al Performance Center?"
+      }
+    },
+    {
+      "id": 387467,
+      "date": "2026-12-14T14:25:17",
+      "link": "https://zonawrestling.net/wwe-la-knight-batte-jd-mcdonagh-a-raw-con-una-bft-in-volo/",
+      "title": {
+        "rendered": "WWE: LA Knight batte JD McDonagh a Raw con una BFT in volo"
+      }
+    }
+  ]
+}
