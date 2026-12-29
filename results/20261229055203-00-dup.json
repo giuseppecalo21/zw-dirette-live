@@ -1,0 +1,129 @@
+{
+  "file": "20261229055203-00-dup.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-29T05:52:21+00:00",
+  "response": [
+    {
+      "id": 388517,
+      "date": "2026-12-29T01:01:56",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Holiday Live Tour Hampton 27.12.2026"
+      }
+    },
+    {
+      "id": 388514,
+      "date": "2026-12-29T01:01:03",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Domingo Familiar 27.12.2026"
+      }
+    },
+    {
+      "id": 388511,
+      "date": "2026-12-29T00:59:33",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: Sareee-ISM Chapter XIII 2026"
+      }
+    },
+    {
+      "id": 388505,
+      "date": "2026-12-28T21:40:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: SIW Christmas Chaos Parte 1"
+      }
+    },
+    {
+      "id": 388408,
+      "date": "2026-12-27T19:02:30",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AAA Live Event Sacramento 26.12.2026"
+      }
+    },
+    {
+      "id": 388405,
+      "date": "2026-12-27T19:01:32",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Sábado de Coliseo 26.12.2026"
+      }
+    },
+    {
+      "id": 388378,
+      "date": "2026-12-27T13:00:54",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Holiday Live Tour Madison Square Garden 26.12.2026"
+      }
+    },
+    {
+      "id": 388375,
+      "date": "2026-12-27T12:58:35",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AAA Guerra de Titanes 2026, seconda serata"
+      }
+    },
+    {
+      "id": 388344,
+      "date": "2026-12-27T07:00:56",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Collision Holiday Bash 26.12.2026"
+      }
+    },
+    {
+      "id": 388402,
+      "date": "2026-12-26T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: CMLL Función Especial de Navidad 25.12.2026"
+      }
+    },
+    {
+      "id": 388283,
+      "date": "2026-12-26T06:55:53",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE SmackDown 25.12.2026"
+      }
+    },
+    {
+      "id": 388423,
+      "date": "2026-12-25T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: TNA iMPACT 24.12.2026"
+      }
+    },
+    {
+      "id": 388231,
+      "date": "2026-12-25T06:56:01",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: ROH TV 24.12.2026"
+      }
+    },
+    {
+      "id": 388342,
+      "date": "2026-12-24T21:00:00",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: WWE Main Event 23.12.2026"
+      }
+    },
+    {
+      "id": 388198,
+      "date": "2026-12-24T06:55:38",
+      "status": "publish",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite Holiday Bash 23.12.2026"
+      }
+    }
+  ]
+}
