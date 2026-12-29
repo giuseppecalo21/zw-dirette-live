@@ -1,0 +1,59 @@
+{
+  "file": "20261229235822-08-g9.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-29T23:58:59+00:00",
+  "response": [
+    {
+      "id": 2783,
+      "count": 23,
+      "name": "HIDEKI SUZUKI"
+    },
+    {
+      "id": 844,
+      "count": 33,
+      "name": "KOTARO SUZUKI"
+    },
+    {
+      "id": 4083,
+      "count": 1,
+      "name": "KOTARU SUZUKI"
+    },
+    {
+      "id": 3833,
+      "count": 81,
+      "name": "MINORU SUZUKI"
+    },
+    {
+      "id": 12820,
+      "count": 12,
+      "name": "SUZU SUZUKI"
+    },
+    {
+      "id": 3492,
+      "count": 1,
+      "name": "SUZUK-GUN"
+    },
+    {
+      "id": 3505,
+      "count": 78,
+      "name": "SUZUKI-GUN"
+    },
+    {
+      "id": 7731,
+      "count": 1,
+      "name": "SUZUKI-GUN KILLER ELITE SQUAD"
+    },
+    {
+      "id": 6147,
+      "count": 1,
+      "name": "SUZUKI-GUN. CHO KIBOU-GUN"
+    },
+    {
+      "id": 5517,
+      "count": 1,
+      "name": "SUZUKY-GUN"
+    }
+  ]
+}
