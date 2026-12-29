@@ -1,0 +1,44 @@
+{
+  "file": "20261229055352-04-s5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-29T05:54:19+00:00",
+  "response": [
+    {
+      "date": "2026-12-29T03:17:12",
+      "link": "https://zonawrestling.net/raw-28-12-2026-last-show-of-the-year/",
+      "title": {
+        "rendered": "Raw 28.12.2026 Last show of the year"
+      }
+    },
+    {
+      "date": "2026-12-28T16:10:54",
+      "link": "https://zonawrestling.net/wwe-raw-annunciato-un-match-titolato-di-coppia-e-altre-tre-sfide-per-lultima-puntata-del-2026/",
+      "title": {
+        "rendered": "WWE: Raw, annunciato un match titolato di coppia e altre tre sfide per l&#8217;ultima puntata del 2026"
+      }
+    },
+    {
+      "date": "2026-12-27T13:00:54",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-madison-square-garden-26-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Madison Square Garden 26.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-25T16:04:39",
+      "link": "https://zonawrestling.net/wwe-netflix-rimuove-la-prova-andata-in-onda-a-raw/",
+      "title": {
+        "rendered": "WWE: Netflix rimuove la prova andata in onda a Raw"
+      }
+    },
+    {
+      "date": "2026-12-24T08:00:00",
+      "link": "https://zonawrestling.net/royce-keys-e-un-futuro-campione-mondiale/",
+      "title": {
+        "rendered": "Royce Keys è un futuro campione mondiale?"
+      }
+    }
+  ]
+}
