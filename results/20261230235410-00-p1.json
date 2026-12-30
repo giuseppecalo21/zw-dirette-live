@@ -1,0 +1,37 @@
+{
+  "file": "20261230235410-00-p1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T23:54:38+00:00",
+  "response": [
+    {
+      "date": "2026-12-29T08:23:34",
+      "link": "https://zonawrestling.net/wwe-jacob-fatu-torna-a-raw-e-attacca-seth-rollins-ufficiale-il-match-a-chicago/",
+      "title": {
+        "rendered": "WWE: Jacob Fatu torna a Raw e attacca Seth Rollins, ufficiale il match a Chicago"
+      }
+    },
+    {
+      "date": "2026-12-29T06:56:33",
+      "link": "https://zonawrestling.net/risultati-wwe-raw-28-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Raw 28.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-29T03:17:12",
+      "link": "https://zonawrestling.net/raw-28-12-2026-last-show-of-the-year/",
+      "title": {
+        "rendered": "Raw 28.12.2026 Last show of the year"
+      }
+    },
+    {
+      "date": "2026-12-29T01:01:56",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-hampton-27-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Hampton 27.12.2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "file": "20261230235410-07-p8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T23:55:01+00:00",
+  "response": [
+    {
+      "date": "2026-12-29T01:01:56",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-hampton-27-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Hampton 27.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-26T12:14:28",
+      "link": "https://zonawrestling.net/smackdown-25-12-2026-il-colpo-di-grazia-di-babbo-natale/",
+      "title": {
+        "rendered": "SmackDown 25.12.2026 Il colpo di grazia di Babbo Natale"
+      }
+    },
+    {
+      "date": "2026-12-26T10:04:19",
+      "link": "https://zonawrestling.net/wwe-kevin-owens-scaglia-un-albero-di-natale-su-sami-zayn-poi-cody-rhodes-vince-il-12-man-tag/",
+      "title": {
+        "rendered": "WWE: Kevin Owens scaglia un albero di Natale su Sami Zayn, poi Cody Rhodes vince il 12-man tag"
+      }
+    },
+    {
+      "date": "2026-12-26T06:55:53",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-25-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 25.12.2026"
+      }
+    }
+  ]
+}
