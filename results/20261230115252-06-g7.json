@@ -1,0 +1,44 @@
+{
+  "file": "20261230115252-06-g7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T11:53:19+00:00",
+  "response": [
+    {
+      "date": "2026-12-30T08:08:10",
+      "link": "https://zonawrestling.net/wwe-myles-borne-batte-tony-dangelo-nel-last-man-standing-e-chiude-il-2026-di-nxt/",
+      "title": {
+        "rendered": "WWE: Myles Borne batte Tony D&#8217;Angelo nel Last Man Standing e chiude il 2026 di NXT"
+      }
+    },
+    {
+      "date": "2026-12-30T08:00:00",
+      "link": "https://zonawrestling.net/preview-wrestle-kingdom-21-il-giappone-rivuole-il-suo-wrestling/",
+      "title": {
+        "rendered": "Preview Wrestle Kingdom 21 – Il Giappone rivuole il suo wrestling"
+      }
+    },
+    {
+      "date": "2026-12-30T03:36:37",
+      "link": "https://zonawrestling.net/nxt-29-12-2026-lultimo-wrestler-in-piedi-nel-2026/",
+      "title": {
+        "rendered": "NXT 29.12.2026 L&#8217;ultimo wrestler in piedi del 2026"
+      }
+    },
+    {
+      "date": "2026-12-27T19:02:30",
+      "link": "https://zonawrestling.net/risultati-aaa-live-event-sacramento-26-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AAA Live Event Sacramento 26.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-26T10:04:19",
+      "link": "https://zonawrestling.net/wwe-kevin-owens-scaglia-un-albero-di-natale-su-sami-zayn-poi-cody-rhodes-vince-il-12-man-tag/",
+      "title": {
+        "rendered": "WWE: Kevin Owens scaglia un albero di Natale su Sami Zayn, poi Cody Rhodes vince il 12-man tag"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "20261230115252-01-g2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T11:53:07+00:00",
+  "response": [
+    {
+      "date": "2026-12-30T08:00:00",
+      "link": "https://zonawrestling.net/preview-wrestle-kingdom-21-il-giappone-rivuole-il-suo-wrestling/",
+      "title": {
+        "rendered": "Preview Wrestle Kingdom 21 – Il Giappone rivuole il suo wrestling"
+      }
+    },
+    {
+      "date": "2026-12-26T21:00:00",
+      "link": "https://zonawrestling.net/risultati-cmll-funcion-especial-de-navidad-25-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: CMLL Función Especial de Navidad 25.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-25T15:55:54",
+      "link": "https://zonawrestling.net/gail-kim-la-tna-ha-fatto-una-frittata-enorme-con-mustafa-ali/",
+      "title": {
+        "rendered": "Gail Kim: &#8220;La TNA ha fatto una frittata enorme con Mustafa Ali&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-24T16:19:07",
+      "link": "https://zonawrestling.net/tna-gli-ultimi-match-di-mustafa-ali-devono-ancora-andare-in-onda/",
+      "title": {
+        "rendered": "TNA: Gli ultimi match di Mustafa Ali devono ancora andare in onda"
+      }
+    },
+    {
+      "date": "2026-12-24T11:31:04",
+      "link": "https://zonawrestling.net/dynamite-23-12-2026-il-mio-nome-e-konosuke-takeshita/",
+      "title": {
+        "rendered": "Dynamite 23.12.2026 Il mio nome è Konosuke Takeshita"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file": "20261230115252-04-g5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T11:53:13+00:00",
+  "response": [
+    {
+      "id": 14215,
+      "count": 1,
+      "name": "AGUILA DORADA"
+    },
+    {
+      "id": 953,
+      "count": 77,
+      "name": "MASCARA DORADA"
+    }
+  ]
+}
