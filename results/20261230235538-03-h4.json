@@ -1,0 +1,14 @@
+{
+  "file": "20261230235538-03-h4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T23:55:54+00:00",
+  "response": [
+    {
+      "id": 125,
+      "count": 129,
+      "name": "KOTA IBUSHI"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "file": "20261230235538-07-t-kushida.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T23:55:58+00:00",
+  "response": [
+    {
+      "id": 2284,
+      "count": 110,
+      "name": "KUSHIDA"
+    },
+    {
+      "id": 14447,
+      "count": 0,
+      "name": "kushida fired"
+    },
+    {
+      "id": 14446,
+      "count": 1,
+      "name": "kushida left"
+    },
+    {
+      "id": 2313,
+      "count": 1,
+      "name": "NJPW KUSHIDA"
+    }
+  ]
+}

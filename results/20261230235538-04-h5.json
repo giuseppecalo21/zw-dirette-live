@@ -1,0 +1,19 @@
+{
+  "file": "20261230235538-04-h5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T23:55:55+00:00",
+  "response": [
+    {
+      "id": 2351,
+      "count": 1,
+      "name": "EL TEXANO Jr. LA PARKA"
+    },
+    {
+      "id": 700,
+      "count": 39,
+      "name": "LA PARKA"
+    }
+  ]
+}
