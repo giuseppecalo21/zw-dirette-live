@@ -7,58 +7,60 @@
 <script data-cfasync="false">window.ramp = window.ramp || {};window.ramp.que = window.ramp.que || [];</script>
 
 	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
-	<title>NJPW Radio Crazy Results (12/26/26): Three Matches At Festival</title>
-	<meta name="description" content="Three matches were presented by New Japan Pro-Wrestling at the rock festival Radio Crazy. The full results are in the article." />
-	<link rel="canonical" href="https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" />
+	<title>GLEAT Results (12/30/26): Kota Ibushi Appears, AAA&#039;s La Parka</title>
+	<meta name="description" content="GLEAT held a show on December 30th, and there were eight matches on the card. Kota Ibushi was the presenter of the UWF World Title bout." />
+	<link rel="canonical" href="https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" />
 	<meta property="og:locale" content="en_US" />
 	<meta property="og:type" content="article" />
-	<meta property="og:title" content="NJPW Radio Crazy Results (12/26/26): Three Matches At Festival" />
-	<meta property="og:description" content="Three matches were presented by New Japan Pro-Wrestling at the rock festival Radio Crazy. The full results are in the article." />
-	<meta property="og:url" content="https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival?xv=20261230185156" />
+	<meta property="og:title" content="GLEAT Results (12/30/26): Kota Ibushi Appears, AAA&#039;s La Parka" />
+	<meta property="og:description" content="GLEAT held a show on December 30th, and there were eight matches on the card. Kota Ibushi was the presenter of the UWF World Title bout." />
+	<meta property="og:url" content="https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured?xv=20261230164152" />
 	<meta property="og:site_name" content="Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="article:published_time" content="2026-12-30T18:51:56+00:00" />
-	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15141330/Untitled-Design-17.jpg?v=20261230185156" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15141330/Untitled-Design-17.jpg?v=20261230185156" />
-	<meta property="og:image:width" content="1280" />
-	<meta property="og:image:height" content="720" />
+	<meta property="article:published_time" content="2026-12-30T16:41:52+00:00" />
+	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura.jpg?v=20261230164152" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura.jpg?v=20261230164152" />
+	<meta property="og:image:width" content="1920" />
+	<meta property="og:image:height" content="1080" />
 	<meta property="og:image:type" content="image/jpeg" />
 	<meta name="author" content="Andrew Thompson" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15141330/Untitled-Design-17.jpg?v=20261230185156" />
+	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura.jpg?v=20261230164152" />
 	<meta name="twitter:creator" content="@Fightful" />
 	<meta name="twitter:site" content="@Fightful" />
 	<meta name="twitter:label1" content="Written by" />
 	<meta name="twitter:data1" content="Andrew Thompson" />
 	<meta name="twitter:label2" content="Est. reading time" />
-	<meta name="twitter:data2" content="1 minute" />
+	<meta name="twitter:data2" content="2 minutes" />
 	<script type="application/ld+json" class="yoast-schema-graph">{
 	    "@context": "https:\/\/schema.org",
 	    "@graph": [
 	        {
 	            "@type": "NewsArticle",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/#article",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/#article",
 	            "isPartOf": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/"
 	            },
 	            "author": {
 	                "name": "Andrew Thompson",
 	                "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/5eb9615bad9a71c40a41113542fe2850"
 	            },
-	            "headline": "NJPW Radio Crazy Results (12\/26\/26): Three Matches At Rock Festival",
-	            "datePublished": "2026-12-30T18:51:56+00:00",
+	            "headline": "GLEAT Results (12\/30\/26): Kota Ibushi Appears, AAA&#8217;s La Parka In Action, Marigold Wrestlers Featured",
+	            "datePublished": "2026-12-30T16:41:52+00:00",
 	            "mainEntityOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/"
 	            },
-	            "wordCount": 125,
+	            "wordCount": 232,
 	            "publisher": {
 	                "@id": "https:\/\/www.fightful.com\/#organization"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/15141330\/Untitled-Design-17.jpg",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/30111717\/Takanori-Ito-Kota-Ibushi-Naoya-Nomura.jpg",
 	            "keywords": [
-	                "NJPW",
-	                "njpw radio crazy"
+	                "aaa",
+	                "gleat",
+	                "Kota Ibushi",
+	                "la parka"
 	            ],
 	            "articleSection": [
 	                "Wrestling"
@@ -67,30 +69,30 @@
 	        },
 	        {
 	            "@type": "WebPage",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/",
-	            "url": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/",
-	            "name": "NJPW Radio Crazy Results (12\/26\/26): Three Matches At Festival",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/",
+	            "url": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/",
+	            "name": "GLEAT Results (12\/30\/26): Kota Ibushi Appears, AAA's La Parka",
 	            "isPartOf": {
 	                "@id": "https:\/\/www.fightful.com\/#website"
 	            },
 	            "primaryImageOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/#primaryimage"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/15141330\/Untitled-Design-17.jpg",
-	            "datePublished": "2026-12-30T18:51:56+00:00",
-	            "description": "Three matches were presented by New Japan Pro-Wrestling at the rock festival Radio Crazy. The full results are in the article.",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/30111717\/Takanori-Ito-Kota-Ibushi-Naoya-Nomura.jpg",
+	            "datePublished": "2026-12-30T16:41:52+00:00",
+	            "description": "GLEAT held a show on December 30th, and there were eight matches on the card. Kota Ibushi was the presenter of the UWF World Title bout.",
 	            "breadcrumb": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/#breadcrumb"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/#breadcrumb"
 	            },
 	            "inLanguage": "en-US",
 	            "potentialAction": [
 	                {
 	                    "@type": "ReadAction",
 	                    "target": [
-	                        "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/"
+	                        "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/"
 	                    ]
 	                }
 	            ]
@@ -98,16 +100,16 @@
 	        {
 	            "@type": "ImageObject",
 	            "inLanguage": "en-US",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/#primaryimage",
-	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/15141330\/Untitled-Design-17.jpg",
-	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/15141330\/Untitled-Design-17.jpg",
-	            "width": 1280,
-	            "height": 720,
-	            "caption": "Shota Umino, YOH, Oleg Boltin, Master Wato"
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/#primaryimage",
+	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/30111717\/Takanori-Ito-Kota-Ibushi-Naoya-Nomura.jpg",
+	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/30111717\/Takanori-Ito-Kota-Ibushi-Naoya-Nomura.jpg",
+	            "width": 1920,
+	            "height": 1080,
+	            "caption": "Takanori Ito, Kota Ibushi, Naoya Nomura"
 	        },
 	        {
 	            "@type": "BreadcrumbList",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival\/#breadcrumb",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured\/#breadcrumb",
 	            "itemListElement": [
 	                {
 	                    "@type": "ListItem",
@@ -118,7 +120,7 @@
 	                {
 	                    "@type": "ListItem",
 	                    "position": 2,
-	                    "name": "NJPW Radio Crazy Results (12\/26\/26): Three Matches At Rock Festival"
+	                    "name": "GLEAT Results (12\/30\/26): Kota Ibushi Appears, AAA&#8217;s La Parka In Action, Marigold Wrestlers Featured"
 	                }
 	            ]
 	        },
@@ -225,8 +227,8 @@
 				--tie-buttons-color: #0070bb;--tie-buttons-text: #ffffff;--tie-buttons-hover-color: #003e89;--tie-buttons-hover-text: #FFFFFF;
 			}
 		</style>
-	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fnjpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fnjpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival%2F&#038;format=xml" />
+	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fgleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fgleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured%2F&#038;format=xml" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" /><style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
@@ -287,7 +289,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1798674745&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1798674768&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -332,7 +334,7 @@ gtag("set", "developer_id.dZTNiMT", true);
 gtag("config", "GT-MQP9FZ6");
 //# sourceURL=google_gtagjs-js-after
 </script>
-<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/346206" /><link rel='shortlink' href='https://www.fightful.com/?p=346206' />
+<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/346178" /><link rel='shortlink' href='https://www.fightful.com/?p=346178' />
     <style id="fightful-bluesky-share-icon">
         .share-links .share-btn-icon.tie-icon-bluesky {
             background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjUzMCIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogPHBhdGggZD0ibTEzNS43MiA0NC4wM2M2Ni40OTYgNDkuOTIxIDEzOC4wMiAxNTEuMTQgMTY0LjI4IDIwNS40NiAyNi4yNjItNTQuMzE2IDk3Ljc4Mi0xNTUuNTQgMTY0LjI4LTIwNS40NiA0Ny45OC0zNi4wMjEgMTI1LjcyLTYzLjg5MiAxMjUuNzIgMjQuNzk1IDAgMTcuNzEyLTEwLjE1NSAxNDguNzktMTYuMTExIDE3MC4wNy0yMC43MDMgNzMuOTg0LTk2LjE0NCA5Mi44NTQtMTYzLjI1IDgxLjQzMyAxMTcuMyAxOS45NjQgMTQ3LjE0IDg2LjA5MiA4Mi42OTcgMTUyLjIyLTEyMi4zOSAxMjUuNTktMTc1LjkxLTMxLjUxMS0xODkuNjMtNzEuNzY2LTIuNTE0LTcuMzc5Ny0zLjY5MDQtMTAuODMyLTMuNzA3Ny03Ljg5NjQtMC4wMTc0LTIuOTM1Ny0xLjE5MzcgMC41MTY2OS0zLjcwNzcgNy44OTY0LTEzLjcxNCA0MC4yNTUtNjcuMjMzIDE5Ny4zNi0xODkuNjMgNzEuNzY2LTY0LjQ0NC02Ni4xMjgtMzQuNjA1LTEzMi4yNiA4Mi42OTctMTUyLjIyLTY3LjEwOCAxMS40MjEtMTQyLjU1LTcuNDQ5MS0xNjMuMjUtODEuNDMzLTUuOTU2Mi0yMS4yODItMTYuMTExLTE1Mi4zNi0xNi4xMTEtMTcwLjA3IDAtODguNjg3IDc3Ljc0Mi02MC44MTYgMTI1LjcyLTI0Ljc5NXoiIGZpbGw9IiMxMTg1ZmUiLz4KPC9zdmc+Cg==');
@@ -362,7 +364,7 @@ gtag("config", "GT-MQP9FZ6");
 <meta name="msapplication-TileImage" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/05/27195652/favicon.png" />
 </head>
 
-<body id="tie-body" class="wp-singular post-template-default single single-post postid-346206 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
+<body id="tie-body" class="wp-singular post-template-default single single-post postid-346178 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
 
 <div id="pw-stickytop-mobile"></div>
 
@@ -490,7 +492,7 @@ gtag("config", "GT-MQP9FZ6");
 <li id="menu-item-216386" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-216386"><a title="Podcasts" href="/podcasts-shows/">Podcasts</a></li>
 <li id="menu-item-181594" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181594"><a title="Gaming" href="/gaming/">Gaming</a></li>
 <li id="menu-item-181537" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181537"><a title="SHOP" href="https://shop.fightful.com">SHOP</a></li>
-<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9uanB3LXJhZGlvLWNyYXp5LXJlc3VsdHMtMTItMjYtMjYtdGhyZWUtbWF0Y2hlcy1hdC1yb2NrLWZlc3RpdmFsXC8ifQ%3D%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fnjpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
+<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9nbGVhdC1yZXN1bHRzLTEyLTMwLTI2LWtvdGEtaWJ1c2hpLWFwcGVhcnMtYWFhcy1sYS1wYXJrYS1pbi1hY3Rpb24tbWFyaWdvbGQtd3Jlc3RsZXJzLWZlYXR1cmVkXC8ifQ%3D%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fgleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
 </ul></div>					</div><!-- .main-menu /-->
 
 					<ul class="components"></ul><!-- Components -->
@@ -518,9 +520,9 @@ gtag("config", "GT-MQP9FZ6");
 
 		<span class="post-cat-wrap"><a class="post-cat tie-cat-3" href="https://www.fightful.com/./wrestling/">Wrestling</a></span>
 		<h1 class="post-title entry-title">
-			NJPW Radio Crazy Results (12/26/26): Three Matches At Rock Festival		</h1>
+			GLEAT Results (12/30/26): Kota Ibushi Appears, AAA&#8217;s La Parka In Action, Marigold Wrestlers Featured		</h1>
 
-		<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-325"><span class="meta-author"><a href="https://www.fightful.com/authors/andrewthompson/" class="author-name tie-icon" title="Andrew Thompson">Andrew Thompson</a></span></span></span>December 30, 2026, 1:51 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
+		<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-325"><span class="meta-author"><a href="https://www.fightful.com/authors/andrewthompson/" class="author-name tie-icon" title="Andrew Thompson">Andrew Thompson</a></span></span></span>December 30, 2026, 11:41 am</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
 
 	
 	
@@ -531,54 +533,64 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival&#038;url=https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured&#038;url=https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival%20https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured%20https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
 
-		<div  class="featured-area"><div class="featured-area-inner"><img width="1280" height="720" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15141330/Untitled-Design-17.jpg" class="attachment- size- wp-post-image" alt="Shota Umino, YOH, Oleg Boltin, Master Wato" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15141330/Untitled-Design-17.jpg 1280w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15141330/Untitled-Design-17-300x169.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15141330/Untitled-Design-17-1024x576.jpg 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15141330/Untitled-Design-17-768x432.jpg 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15141330/Untitled-Design-17-390x220.jpg 390w" sizes="(max-width: 1280px) 100vw, 1280px" /></div></div>		
+		<div  class="featured-area"><div class="featured-area-inner"><img width="1920" height="1080" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura.jpg" class="attachment- size- wp-post-image" alt="Takanori Ito, Kota Ibushi, Naoya Nomura" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura.jpg 1920w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura-300x169.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura-1024x576.jpg 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura-768x432.jpg 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura-1536x864.jpg 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30111717/Takanori-Ito-Kota-Ibushi-Naoya-Nomura-390x220.jpg 390w" sizes="(max-width: 1920px) 100vw, 1920px" /></div></div>		
 		
 		<div class="entry-content entry clearfix">
 
-									<p>The wrestling action at Radio Crazy.</p>
-<p>New Japan Pro-Wrestling is regularly invited to have a presence at the annual rock festival Radio Crazy. They presented three matches on December 26th at INTEX Osaka.</p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
+									<p>An appearance from Kota Ibushi at the GLEAT show.</p>
+<p>There were 1,067 people in attendance at GLEAT&#8217;s final show of 2026 on December 30th. The show took place at Korakuen Hall in Tokyo, Japan.</p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
 	
 </div></div></div>
-<p>Below are the results from the event:</p>
+<p>There was a LIDET UWF Championship match between Takanori Ito and Naoya Nomura, and the special presenter of the belt was Kota Ibushi.</p>
+<blockquote class="twitter-tweet">
+<p dir="ltr" lang="ja">【12.30後楽園】<br />
+LIDET UWF世界王座戦<br />
+飯伏幸太が立会人として登場！#GLEAT https://t.co/a0OT68v7iC</p>
+<p>— GLEAT(グレイト)公式｜リデットエンターテインメント (@GLEAT0701) <a href="https://x.com/GLEAT0701/status/2138229518112567552?ref_src=twsrc%5Etfw">December 30, 2026</a></p></blockquote>
+<p>Below are the full results:</p>
 <ul>
-<li>Tatsuya Matsumoto &amp; Taisei Nakahara def. Yushin Hatazawa &amp; Shion Obata</li>
-<li>Yuya Uemura def. KUSHIDA</li>
-<li>Shota Umino &amp; YOH def. Oleg Boltin &amp; Master Wato</li>
+<li>Ryuma Sekimo &amp; Yuya Aoki def. Takehiro Yamamura &amp; Minoru Tanaka</li>
+<li><strong>10-Person Tag Team Match</strong>: Tetsuya Ido, Kapii, Kouki Iwasaki, Shota Nakagawa &amp; Minoru Suzuki def. MICHIKO, Junjie, Keiichi Sato, Kohei Kinoshita &amp; Kendo Kashin</li>
+<li>Hayato Tamura, Ryuichi Kawakami &amp; Quiet Storm def. CIMA, Shigehiro Irie &amp; Super Crazy</li>
+<li><strong>Eight-Woman Tag Team Match</strong>: Miku Aono, Seri Yamaoka, Komomo Minami &amp; Kizuna Tanaka def. Marika Kobashi, Unagi Sayaka, Chanyota &amp; Yuna Manase</li>
+<li><strong>LIDET UWF Championship</strong>: Takanori Ito (c) def. Naoya Nomura</li>
+<li>Kaito Ishida, Soma Watanabe &amp; KAZMA SAKAMOTO def. Atsushi Kotoge, Mohammed Yone &amp; Kid Lykos #2</li>
+<li><strong>Three-Way Tag Team Match</strong>: Takehiro Yamamura &amp; Luigi Primo def. ARASHI &amp; Takashi Daimonji  and La Parka &amp; Van Vert Jack</li>
+<li>Kotaro Suzuki &amp; El Lindaman def. Naomichi Marufuji &amp; T-Hawk</li>
 </ul>
-<p>Next up on the docket for New Japan is Wrestle Kingdom 21 on January 4th at the Tokyo Dome. The show will be headlined by Kenny Omega challenging Yota Tsuji for the IWGP Heavyweight Championship.</p>
-<p>Another AEW versus NJPW bout on the night will see AEW World Champion MJF versus Ryohei Oiwa.</p>
+<p>To keep up with the results from around the wrestling world, head over to <a href="https://www.fightful.com/wrestling/results/">Fightful&#8217;s results section</a>.</p>
 
 			<div class="stream-item stream-item-below-post-content"><div class="stream-item-size" style=""><div class="article-ad">
 	
-</div></div></div><div class="post-bottom-meta post-bottom-tags post-tags-classic"><div class="post-bottom-meta-title"><span class="tie-icon-tags" aria-hidden="true"></span> Tags</div><span class="tagcloud"><a href="https://www.fightful.com/tag/njpw/" rel="tag">NJPW</a> <a href="https://www.fightful.com/tag/njpw-radio-crazy/" rel="tag">njpw radio crazy</a></span></div>
+</div></div></div><div class="post-bottom-meta post-bottom-tags post-tags-classic"><div class="post-bottom-meta-title"><span class="tie-icon-tags" aria-hidden="true"></span> Tags</div><span class="tagcloud"><a href="https://www.fightful.com/tag/aaa/" rel="tag">aaa</a> <a href="https://www.fightful.com/tag/gleat/" rel="tag">gleat</a> <a href="https://www.fightful.com/tag/kota-ibushi/" rel="tag">Kota Ibushi</a> <a href="https://www.fightful.com/tag/la-parka/" rel="tag">la parka</a></span></div>
 		</div><!-- .entry-content /-->
 		<div class="cmb-audio">
 					</div>
 						<div id="post-extra-info">
 			<div class="theiaStickySidebar">
-				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-325"><span class="meta-author"><a href="https://www.fightful.com/authors/andrewthompson/" class="author-name tie-icon" title="Andrew Thompson">Andrew Thompson</a></span></span></span>December 30, 2026, 1:51 pm</span></div><!-- .post-meta -->
+				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-325"><span class="meta-author"><a href="https://www.fightful.com/authors/andrewthompson/" class="author-name tie-icon" title="Andrew Thompson">Andrew Thompson</a></span></span></span>December 30, 2026, 11:41 am</span></div><!-- .post-meta -->
 
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival&#038;url=https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured&#038;url=https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival%20https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured%20https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -596,13 +608,13 @@ gtag("config", "GT-MQP9FZ6");
 							<span> Share</span>
 						</div>
 						
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival&#038;url=https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured&#038;url=https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival%20https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured%20https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -615,33 +627,33 @@ gtag("config", "GT-MQP9FZ6");
 
 		<div class="prev-next-post-nav container-wrapper media-overlay">
 			<div class="tie-col-xs-6 prev-post">
-				<a href="https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04065310/HYq3lMFW8AAl-UT-390x220.png" class="post-thumb lazy" rel="prev">
+				<a href="https://www.fightful.com/wrestling/will-ospreay-shares-that-he-spent-almost-a-month-flying-in-2026/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/10065222/maxresdefault-57-390x220.jpg" class="post-thumb lazy" rel="prev">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">WWE Holiday Live Tour Results From Nashville, TN (12/29)</span>
+							<span class="screen-reader-text">Will Ospreay Shares That He Spent Almost A Month Flying In 2026</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29/" rel="prev">
-					<h3 class="post-title">WWE Holiday Live Tour Results From Nashville, TN (12/29)</h3>
+				<a href="https://www.fightful.com/wrestling/will-ospreay-shares-that-he-spent-almost-a-month-flying-in-2026/" rel="prev">
+					<h3 class="post-title">Will Ospreay Shares That He Spent Almost A Month Flying In 2026</h3>
 				</a>
 			</div>
 
 			
 			<div class="tie-col-xs-6 next-post">
-				<a href="https://www.fightful.com/wrestling/diamond-dallas-page-i-would-think-that-john-cena-would-headline-the-2027-wwe-hall-of-fame/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/17123302/maxresdefault-113-390x220.jpg" class="post-thumb lazy" rel="next">
+				<a href="https://www.fightful.com/wrestling/kenny-omega-reveals-he-had-a-book-deal-on-the-table/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30061446/Untitled-Project-1-390x220.jpg" class="post-thumb lazy" rel="next">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">Diamond Dallas Page: I Would Think That John Cena Would Headline The 2027 WWE Hall Of Fame</span>
+							<span class="screen-reader-text">Kenny Omega Reveals He Had A Book Deal On The Table</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/diamond-dallas-page-i-would-think-that-john-cena-would-headline-the-2027-wwe-hall-of-fame/" rel="next">
-					<h3 class="post-title">Diamond Dallas Page: I Would Think That John Cena Would Headline The 2027 WWE Hall Of Fame</h3>
+				<a href="https://www.fightful.com/wrestling/kenny-omega-reveals-he-had-a-book-deal-on-the-table/" rel="next">
+					<h3 class="post-title">Kenny Omega Reveals He Had A Book Deal On The Table</h3>
 				</a>
 			</div>
 
@@ -795,22 +807,22 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-mobile" class="share-buttons share-buttons-mobile">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival&#038;url=https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured&#038;url=https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://api.whatsapp.com/send?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival%20https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
+				<a href="https://api.whatsapp.com/send?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured%20https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-whatsapp"></span> <span class="screen-reader-text">WhatsApp</span>
 				</a>
-				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/&text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
+				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/&text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
 					<span class="share-btn-icon tie-icon-paper-plane"></span> <span class="screen-reader-text">Telegram</span>
 				</a>
-				<a href="viber://forward?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival%20https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
+				<a href="viber://forward?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured%20https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-phone"></span> <span class="screen-reader-text">Viber</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=NJPW%20Radio%20Crazy%20Results%20%2812%2F26%2F26%29%3A%20Three%20Matches%20At%20Rock%20Festival%20https://www.fightful.com/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=GLEAT%20Results%20%2812%2F30%2F26%29%3A%20Kota%20Ibushi%20Appears%2C%20AAA%E2%80%99s%20La%20Parka%20In%20Action%2C%20Marigold%20Wrestlers%20Featured%20https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -908,7 +920,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/njpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival/?zwts=20261230235224"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/?zwts=20261230235248"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -917,7 +929,7 @@ gtag("config", "GT-MQP9FZ6");
             .ptrn-button{display:block !important;;margin-top:20px !important;margin-bottom:20px !important;}
             .ptrn-button img {width: 272px; height:42px;}
             .patreon-msg {-webkit-border-radius: 6px;-moz-border-radius: 6px;-ms-border-radius: 6px;-o-border-radius: 6px;border-radius: 6px;padding:8px;margin-bottom:20px!important;display:block;border:1px solid #E6461A;background-color:#484848;color:#ffffff;}
-        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fnjpw-radio-crazy-results-12-26-26-three-matches-at-rock-festival" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
+        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Fgleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
 			
 			<button type="submit" class="button fullwidth login-submit">Log In</button>
 
@@ -946,7 +958,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="fightful-views-js-after">
 (function(){
-  var pid = 346206; if(!pid) return;
+  var pid = 346178; if(!pid) return;
   var key = 'pv_'+pid;
 
   function hasMark(){
@@ -1002,5 +1014,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-30 18:52:25 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-30 18:52:49 by W3 Total Cache
 -->
