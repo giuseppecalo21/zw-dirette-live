@@ -1,0 +1,122 @@
+{
+  "file": "20261230000551-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T00:06:16+00:00",
+  "response": [
+    {
+      "id": 388608,
+      "date": "2026-12-30T01:04:37",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-new-wave-wrestling-brendan-white-birthday-bash-2026/",
+      "title": {
+        "raw": "RISULTATI: New Wave Wrestling Brendan White's Birthday Bash 2026"
+      },
+      "author": 1,
+      "featured_media": 388609,
+      "categories": [
+        52,
+        2
+      ],
+      "tags": [
+        10093,
+        6808
+      ]
+    },
+    {
+      "id": 388604,
+      "date": "2026-12-30T01:04:02",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wrestling-open-ri-unfinished-business-28-12-2026/",
+      "title": {
+        "raw": "RISULTATI: Wrestling Open RI Unfinished Business (Beyond Wrestling) 28.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388605,
+      "categories": [
+        52,
+        2
+      ],
+      "tags": [
+        3802,
+        12596
+      ]
+    },
+    {
+      "id": 388602,
+      "date": "2026-12-30T01:03:12",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-stardom-dream-queendom-2026/",
+      "title": {
+        "raw": "RISULTATI: STARDOM Dream Queendom 2026"
+      },
+      "author": 1,
+      "featured_media": 388603,
+      "categories": [
+        2,
+        14933
+      ],
+      "tags": [
+        12214,
+        14257,
+        14490,
+        11900,
+        13473,
+        612,
+        12820,
+        15350
+      ]
+    },
+    {
+      "id": 388535,
+      "date": "2026-12-29T06:56:33",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-raw-28-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE Raw 28.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388536,
+      "categories": [
+        2,
+        53
+      ],
+      "tags": [
+        18859,
+        2227,
+        14526,
+        13417,
+        6758,
+        7669,
+        14444,
+        750
+      ]
+    },
+    {
+      "id": 388517,
+      "date": "2026-12-29T01:01:56",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-hampton-27-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE Holiday Live Tour Hampton 27.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388518,
+      "categories": [
+        2,
+        53
+      ],
+      "tags": [
+        1887,
+        3456,
+        297,
+        11564,
+        11899,
+        3587,
+        10146,
+        13862
+      ]
+    }
+  ]
+}
