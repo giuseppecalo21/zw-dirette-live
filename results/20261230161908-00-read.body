@@ -7,24 +7,24 @@
 <script data-cfasync="false">window.ramp = window.ramp || {};window.ramp.que = window.ramp.que || [];</script>
 
 	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
-	<title>AEW Dynamite Results (11/11/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
-	<meta name="description" content="Full results for the November 11, 2026, edition of AEW Dynamite on TBS live from the Maverik Center in West Valley City, Utah." />
-	<link rel="canonical" href="https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" />
+	<title>AEW Dynamite Results (12/16/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News</title>
+	<meta name="description" content="Full results for the December 16, 2026, edition of AEW Dynamite on TBS live from the OG&amp;E Coliseum in Oklahoma City, Oklahoma." />
+	<link rel="canonical" href="https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" />
 	<meta property="og:locale" content="en_US" />
 	<meta property="og:type" content="article" />
-	<meta property="og:title" content="AEW Dynamite Results (11/11/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="og:description" content="Full results for the November 11, 2026, edition of AEW Dynamite on TBS live from the Maverik Center in West Valley City, Utah." />
-	<meta property="og:url" content="https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more?xv=20261112040355" />
+	<meta property="og:title" content="AEW Dynamite Results (12/16/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
+	<meta property="og:description" content="Full results for the December 16, 2026, edition of AEW Dynamite on TBS live from the OG&amp;E Coliseum in Oklahoma City, Oklahoma." />
+	<meta property="og:url" content="https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more?xv=20261217045639" />
 	<meta property="og:site_name" content="Fightful | WWE News, AEW News, Pro Wrestling Backstage News" />
-	<meta property="article:published_time" content="2026-11-12T00:15:00+00:00" />
-	<meta property="article:modified_time" content="2026-11-12T04:03:55+00:00" />
-	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6.jpg?v=20261112040355" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6.jpg?v=20261112040355" />
+	<meta property="article:published_time" content="2026-12-17T00:46:09+00:00" />
+	<meta property="article:modified_time" content="2026-12-17T04:56:39+00:00" />
+	<meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh.jpg?v=20261217045639" /><meta property="og:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh.jpg?v=20261217045639" />
 	<meta property="og:image:width" content="1920" />
 	<meta property="og:image:height" content="1080" />
 	<meta property="og:image:type" content="image/jpeg" />
 	<meta name="author" content="Luis Pulido" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6.jpg?v=20261112040355" />
+	<meta name="twitter:image" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh.jpg?v=20261217045639" />
 	<meta name="twitter:creator" content="@Fightful" />
 	<meta name="twitter:site" content="@Fightful" />
 	<meta name="twitter:label1" content="Written by" />
@@ -36,28 +36,28 @@
 	    "@graph": [
 	        {
 	            "@type": "NewsArticle",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/#article",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/#article",
 	            "isPartOf": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/"
 	            },
 	            "author": {
 	                "name": "Luis Pulido",
 	                "@id": "https:\/\/www.fightful.com\/#\/schema\/person\/b8c3d25189e2b973e55d8335df83801d"
 	            },
-	            "headline": "AEW Dynamite Results (11\/11\/2026): Will Ospreay &amp; Kyle Fletcher Face-to-Face, Merecedes Mone &amp; Jay White vs. Death Riders, More",
-	            "datePublished": "2026-11-12T00:15:00+00:00",
-	            "dateModified": "2026-11-12T04:03:55+00:00",
+	            "headline": "AEW Dynamite Results (12\/16\/2026): AEW Honors Jim Ross, Two Title Matches, More",
+	            "datePublished": "2026-12-17T00:46:09+00:00",
+	            "dateModified": "2026-12-17T04:56:39+00:00",
 	            "mainEntityOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/"
 	            },
-	            "wordCount": 539,
+	            "wordCount": 513,
 	            "publisher": {
 	                "@id": "https:\/\/www.fightful.com\/#organization"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/11\/07222548\/HWkmnJXW0AATIJ6.jpg",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/08200858\/HZDlLfvWkAA-bwh.jpg",
 	            "articleSection": [
 	                "Wrestling"
 	            ],
@@ -65,31 +65,31 @@
 	        },
 	        {
 	            "@type": "WebPage",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/",
-	            "url": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/",
-	            "name": "AEW Dynamite Results (11\/11\/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/",
+	            "url": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/",
+	            "name": "AEW Dynamite Results (12\/16\/2026) - Fightful | WWE News, AEW News, Pro Wrestling Backstage News",
 	            "isPartOf": {
 	                "@id": "https:\/\/www.fightful.com\/#website"
 	            },
 	            "primaryImageOfPage": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/#primaryimage"
 	            },
 	            "image": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/#primaryimage"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/#primaryimage"
 	            },
-	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/11\/07222548\/HWkmnJXW0AATIJ6.jpg",
-	            "datePublished": "2026-11-12T00:15:00+00:00",
-	            "dateModified": "2026-11-12T04:03:55+00:00",
-	            "description": "Full results for the November 11, 2026, edition of AEW Dynamite on TBS live from the Maverik Center in West Valley City, Utah.",
+	            "thumbnailUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/08200858\/HZDlLfvWkAA-bwh.jpg",
+	            "datePublished": "2026-12-17T00:46:09+00:00",
+	            "dateModified": "2026-12-17T04:56:39+00:00",
+	            "description": "Full results for the December 16, 2026, edition of AEW Dynamite on TBS live from the OG&E Coliseum in Oklahoma City, Oklahoma.",
 	            "breadcrumb": {
-	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/#breadcrumb"
+	                "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/#breadcrumb"
 	            },
 	            "inLanguage": "en-US",
 	            "potentialAction": [
 	                {
 	                    "@type": "ReadAction",
 	                    "target": [
-	                        "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/"
+	                        "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/"
 	                    ]
 	                }
 	            ]
@@ -97,16 +97,16 @@
 	        {
 	            "@type": "ImageObject",
 	            "inLanguage": "en-US",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/#primaryimage",
-	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/11\/07222548\/HWkmnJXW0AATIJ6.jpg",
-	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/11\/07222548\/HWkmnJXW0AATIJ6.jpg",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/#primaryimage",
+	            "url": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/08200858\/HZDlLfvWkAA-bwh.jpg",
+	            "contentUrl": "https:\/\/d1fcaprh3kb5t7.cloudfront.net\/wp-content\/uploads\/2026\/12\/08200858\/HZDlLfvWkAA-bwh.jpg",
 	            "width": 1920,
 	            "height": 1080,
-	            "caption": "Will Ospreay, Kyle Fletcher, AEW Dynamite\/Collision"
+	            "caption": "Mick Foley, Jim Ross, Sting"
 	        },
 	        {
 	            "@type": "BreadcrumbList",
-	            "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more\/#breadcrumb",
+	            "@id": "https:\/\/www.fightful.com\/wrestling\/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more\/#breadcrumb",
 	            "itemListElement": [
 	                {
 	                    "@type": "ListItem",
@@ -117,7 +117,7 @@
 	                {
 	                    "@type": "ListItem",
 	                    "position": 2,
-	                    "name": "AEW Dynamite Results (11\/11\/2026): Will Ospreay &amp; Kyle Fletcher Face-to-Face, Merecedes Mone &amp; Jay White vs. Death Riders, More"
+	                    "name": "AEW Dynamite Results (12\/16\/2026): AEW Honors Jim Ross, Two Title Matches, More"
 	                }
 	            ]
 	        },
@@ -224,8 +224,8 @@
 				--tie-buttons-color: #0070bb;--tie-buttons-text: #ffffff;--tie-buttons-hover-color: #003e89;--tie-buttons-hover-text: #FFFFFF;
 			}
 		</style>
-	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Faew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more%2F" />
-<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Faew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more%2F&#038;format=xml" />
+	<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Faew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fightful.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Faew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more%2F&#038;format=xml" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" /><style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
@@ -286,7 +286,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1798647537&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1798647559&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -331,7 +331,7 @@ gtag("set", "developer_id.dZTNiMT", true);
 gtag("config", "GT-MQP9FZ6");
 //# sourceURL=google_gtagjs-js-after
 </script>
-<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/338639" /><link rel='shortlink' href='https://www.fightful.com/?p=338639' />
+<link rel="https://api.w.org/" href="https://www.fightful.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fightful.com/wp-json/wp/v2/posts/344403" /><link rel='shortlink' href='https://www.fightful.com/?p=344403' />
     <style id="fightful-bluesky-share-icon">
         .share-links .share-btn-icon.tie-icon-bluesky {
             background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjUzMCIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogPHBhdGggZD0ibTEzNS43MiA0NC4wM2M2Ni40OTYgNDkuOTIxIDEzOC4wMiAxNTEuMTQgMTY0LjI4IDIwNS40NiAyNi4yNjItNTQuMzE2IDk3Ljc4Mi0xNTUuNTQgMTY0LjI4LTIwNS40NiA0Ny45OC0zNi4wMjEgMTI1LjcyLTYzLjg5MiAxMjUuNzIgMjQuNzk1IDAgMTcuNzEyLTEwLjE1NSAxNDguNzktMTYuMTExIDE3MC4wNy0yMC43MDMgNzMuOTg0LTk2LjE0NCA5Mi44NTQtMTYzLjI1IDgxLjQzMyAxMTcuMyAxOS45NjQgMTQ3LjE0IDg2LjA5MiA4Mi42OTcgMTUyLjIyLTEyMi4zOSAxMjUuNTktMTc1LjkxLTMxLjUxMS0xODkuNjMtNzEuNzY2LTIuNTE0LTcuMzc5Ny0zLjY5MDQtMTAuODMyLTMuNzA3Ny03Ljg5NjQtMC4wMTc0LTIuOTM1Ny0xLjE5MzcgMC41MTY2OS0zLjcwNzcgNy44OTY0LTEzLjcxNCA0MC4yNTUtNjcuMjMzIDE5Ny4zNi0xODkuNjMgNzEuNzY2LTY0LjQ0NC02Ni4xMjgtMzQuNjA1LTEzMi4yNiA4Mi42OTctMTUyLjIyLTY3LjEwOCAxMS40MjEtMTQyLjU1LTcuNDQ5MS0xNjMuMjUtODEuNDMzLTUuOTU2Mi0yMS4yODItMTYuMTExLTE1Mi4zNi0xNi4xMTEtMTcwLjA3IDAtODguNjg3IDc3Ljc0Mi02MC44MTYgMTI1LjcyLTI0Ljc5NXoiIGZpbGw9IiMxMTg1ZmUiLz4KPC9zdmc+Cg==');
@@ -361,7 +361,7 @@ gtag("config", "GT-MQP9FZ6");
 <meta name="msapplication-TileImage" content="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/05/27195652/favicon.png" />
 </head>
 
-<body id="tie-body" class="wp-singular post-template-default single single-post postid-338639 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
+<body id="tie-body" class="wp-singular post-template-default single single-post postid-344403 single-format-standard wp-theme-jannah wrapper-has-shadow block-head-1 magazine2 is-thumb-overlay-disabled is-desktop is-header-layout-1 sidebar-right has-sidebar post-layout-1 narrow-title-narrow-media is-standard-format has-mobile-share hide_share_post_top hide_share_post_bottom">
 
 <div id="pw-stickytop-mobile"></div>
 
@@ -489,7 +489,7 @@ gtag("config", "GT-MQP9FZ6");
 <li id="menu-item-216386" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-216386"><a title="Podcasts" href="/podcasts-shows/">Podcasts</a></li>
 <li id="menu-item-181594" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181594"><a title="Gaming" href="/gaming/">Gaming</a></li>
 <li id="menu-item-181537" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-181537"><a title="SHOP" href="https://shop.fightful.com">SHOP</a></li>
-<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9hZXctZHluYW1pdGUtcmVzdWx0cy0xMS0xMS0yMDI2LXdpbGwtb3NwcmVheS1reWxlLWZsZXRjaGVyLWZhY2UtdG8tZmFjZS1tZXJlY2VkZXMtbW9uZS1qYXktd2hpdGUtdnMtZGVhdGgtcmlkZXJzLW1vcmVcLyJ9&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Faew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
+<li id="menu-item-181616" class="nav-select menu-item menu-item-type-custom menu-item-object-custom menu-item-181616"><a class="ptrn-login" href="https://patreon.com/oauth2/authorize?response_type=code&#038;client_id=6QQWCCXNzoOYa5-KgXzwrmKioUR9ElnxN_xNb-B0_3WeNYnaccgHjrF49eUmNmxD&#038;scope=identity+identity%5Bemail%5D&#038;redirect_uri=https%3A%2F%2Fwww.fightful.com%2Fpatreon-authorization%2F&#038;state=eyJmaW5hbF9yZWRpcmVjdF91cmkiOiJodHRwczpcL1wvd3d3LmZpZ2h0ZnVsLmNvbVwvd3Jlc3RsaW5nXC9hZXctZHluYW1pdGUtcmVzdWx0cy0xMi0xNi0yMDI2LWFldy1ob25vcnMtamltLXJvc3MtdHdvLXRpdGxlLW1hdGNoZXMtbW9yZVwvIn0%3D&#038;utm_source=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Faew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more%2F&#038;utm_medium=patreon_wordpress_plugin&#038;utm_campaign=1581698&#038;utm_term=&#038;utm_content=login_button">Login with Patreon</a></li>
 </ul></div>					</div><!-- .main-menu /-->
 
 					<ul class="components"></ul><!-- Components -->
@@ -517,10 +517,10 @@ gtag("config", "GT-MQP9FZ6");
 
 		<span class="post-cat-wrap"><a class="post-cat tie-cat-3" href="https://www.fightful.com/./wrestling/">Wrestling</a></span>
 		<h1 class="post-title entry-title">
-			AEW Dynamite Results (11/11/2026): Will Ospreay &amp; Kyle Fletcher Face-to-Face, Merecedes Mone &amp; Jay White vs. Death Riders, More		</h1>
+			AEW Dynamite Results (12/16/2026): AEW Honors Jim Ross, Two Title Matches, More		</h1>
 
-					<h2 class="entry-sub-title">AEW Dynamite Results (11/11/2026): Will Ospreay & Kyle Fletcher Face-to-Face, Merecedes Mone & Jay White vs. Death Riders, More</h2>
-			<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>November 11, 2026, 7:15 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
+					<h2 class="entry-sub-title">AEW Dynamite Results (12/16/2026): AEW Honors Jim Ross, Two Title Matches, More</h2>
+			<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>December 16, 2026, 7:46 pm</span></div><!-- .post-meta -->	</div><!-- .entry-header /-->
 
 	
 	
@@ -531,72 +531,79 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More&#038;url=https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More&#038;url=https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
 
-		<div  class="featured-area"><div class="featured-area-inner"><img width="1920" height="1080" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6.jpg" class="attachment- size- wp-post-image" alt="Will Ospreay, Kyle Fletcher, AEW Dynamite/Collision" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6.jpg 1920w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6-300x169.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6-1024x576.jpg 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6-768x432.jpg 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6-1536x864.jpg 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07222548/HWkmnJXW0AATIJ6-390x220.jpg 390w" sizes="(max-width: 1920px) 100vw, 1920px" /></div></div>		
+		<div  class="featured-area"><div class="featured-area-inner"><img width="1920" height="1080" src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh.jpg" class="attachment- size- wp-post-image" alt="Mick Foley, Jim Ross, Sting" decoding="async" fetchpriority="high" srcset="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh.jpg 1920w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh-300x169.jpg 300w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh-1024x576.jpg 1024w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh-768x432.jpg 768w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh-1536x864.jpg 1536w, https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08200858/HZDlLfvWkAA-bwh-390x220.jpg 390w" sizes="(max-width: 1920px) 100vw, 1920px" /></div></div>		
 		
 		<div class="entry-content entry clearfix">
 
-									<p><span style="font-weight: 400">Full results for the November 11, 2026, edition of AEW Dynamite on TBS live from the Maverik Center in West Valley City, Utah.</span><span id="more-338639"></span></p>
-<p><span style="font-weight: 400">On November 11, 2026, All Elite Wrestling hosted a new episode of Dynamite on the Maverik Center in West Valley City, Utah</span></p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
+									<p><span style="font-weight: 400">Full results for the December 16, 2026, edition of AEW Dynamite on TBS live from the OG&amp;E Coliseum in Oklahoma City, Oklahoma.</span><span id="more-344403"></span></p>
+<p><span style="font-weight: 400">On December 16, 2026, All Elite Wrestling hosted a new episode of Dynamite on the OG&amp;E Coliseum in Oklahoma City, Oklahoma.</span></p><div class="stream-item stream-item-in-post stream-item-inline-post aligncenter"><div class="stream-item-size" style=""><div class="article-ad">
 	
 </div></div></div>
-<p><span style="font-weight: 400">Will Ospreay &amp; Kyle Fletcher </span><span style="font-weight: 400">headlined the show. The full results of the show are listed below.</span></p>
-<p><em><strong>AEW Dynamite (11/11/2026).</strong></em></p>
+<p><span style="font-weight: 400">Bandido vs. Hangman Page </span><span style="font-weight: 400">headlined the show. The full results of the show are listed below.</span></p>
+<p><em><strong>AEW Dynamite (12/16/2026).</strong></em></p>
 <ul>
-<li style="font-weight: 400"><span style="font-weight: 400">Will Ospreay and Kyle Fletcher face-to-face</span></li>
-<li style="font-weight: 400"><span style="font-weight: 400">Brodido (Bandido and Brody King) vs. New Level (Austin Creed and Kofi)</span></li>
-<li style="font-weight: 400"><span style="font-weight: 400">Mixed Tag Team: Mercedes Mone and Jay White vs. Marina Shafir and Jon Moxley</span></li>
-<li style="font-weight: 400"><span style="font-weight: 400">AEW National Championship: Tommaso Ciampa (c) vs. “Speedball” Mike Bailey</span></li>
-<li style="font-weight: 400"><span style="font-weight: 400">Match 5 of Best of Five Series: FTR (Dax Harwood &amp; Cash Wheeler) vs. Motor City Machine Guns (Alex Shelley &amp; Chris Sabin).</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">Continental Classic Gold League: Kevin Knight vs. Mike Bailey</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">Continental Classic Gold League: Jon Moxley vs. Nick Wayne</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">Continental Classic Blue League: Adam Page vs. Brody King</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">Continental Classic Blue League: Jay White vs. Bandido</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">Continental Classic Blue League: Ricochet vs. Konosuke Takeshita</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">AEW will honor Jim Ross; Sting and Mick Foley to appear</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">Adam Copeland sit-down with Mick Foley</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">Kyle Fletcher and MJF face-to-face</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">Starlight Kid &amp; Marina Shafir vs. Sisters of Sin (Julia Hart and Skye Blue)</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">Eight-Man Tag: The Dangerous New Level and Ilja Dragunov vs. Mark Davis, Jake Doyle, Brian Cage &amp; El Clon</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">AEW TNT Championship: Darby Allin (c) vs. Wardlow</span></li>
+<li style="font-weight: 400"><span style="font-weight: 400">AEW TBS Championship: Queen Aminata (c) vs. Thunder Rosa.</span></li>
 </ul>
 <p><!--more--></p>
 <h3 style="text-align: center"><em><strong>First Hour.</strong></em></h3>
 <ul>
-<li>A vignette featured Will Ospreay &amp; Adam Copeland after AEW Blood and Guts.</li>
-<li>Will Ospreay &amp; Kyle Fletcher had a face-to-face ahead of their match on AEW Full Gear. Fletcher thanked Ospreay for the lessons, but said he would be the one to end Ospreay&#8217;s reign. Ospreay mentioned that Fletcher had improved a lot since their last encounter. After showing footage of All In London, Ospreay asked Fletcher how he really felt after winning the title, and Fletcher said he was jealous but knew what would come next for him. Fletcher then VOWED to take everything from Ospreay. Ospreay remained composed and, despite being slapped by Fletcher, said he would prove to Fletcher he was on another level.</li>
-<li><strong>Brodido (Bandido and Brody King) vs. New Level (Austin Creed and Kofi) ended in a Count-out.</strong></li>
-<li>Wrathlander &amp; Brawling Birds argued backstage following Blood &amp; Guts.</li>
-<li><strong>David Finlay def. Orange Cassidy.</strong></li>
-<li>Andrade El Idolo said he was not happy about losing the AEW National Title, but now had his eyes on the World Title.</li>
+<li>AEW honored Jim Ross to kick off the show.</li>
+<li><strong>Continental Classic Gold League: Jon Moxley def. Nick Wayne.</strong></li>
+<li>MJF asked Big Stoke to climb the ladder for him on Worlds End, but Stoke said no&#8230; unless MJF gave him his sister&#8217;s phone number.</li>
+<li><strong>Continental Classic Blue League: Konosuke Takeshita def. Ricochet.</strong></li>
+<li>Athena confronted Brawling Birds &amp; Wrathlander backstage, saying she would be there to pick up the bones.</li>
 </ul>
 <p><!--more--></p>
-<h3 style="text-align: center"><em><strong>Second Hour.</strong></em></h3>
+<h3 style="text-align: center"><strong><em>Second Hour.</em></strong></h3>
 <ul>
-<li>Big Stoke cut a promo saying FTR will win the Best of 5 Series.</li>
-<li><strong>Persephone (w/ Britt Baker) def. Gypsy Mac.</strong></li>
-<li>Hangman Page &amp; Brodido were interviewed backstage, with Bandido saying Swerve Strickland &amp; New Level will meet their fate on AEW Full Gear.</li>
-<li><strong>Match 5 of Best of Five Series: Motor City Machine Guns (Alex Shelley &amp; Chris Sabin) def. FTR (Dax Harwood &amp; Cash Wheeler.</strong></li>
-<li><strong>AEW National Championship: Tommaso Ciampa (c) def. “Speedball” Mike Bailey to retain the title.</strong>
+<li>Kyle Fletcher &amp; MJF met face-to-face. MJF poked fun at Fletcher, but Fletcher told him he wasn&#8217;t the same guy he faced in 2023. Fletcher then said that if Max was the Devil, he was the Savior sent by the Wrestling Gods to save the world from MJF.</li>
+<li>Brodido &amp; Hangman Page were interviewed backstage ahead of their Continental Classic Matches.</li>
+<li><strong>TNT Championship: Darby Allin (c) def. Wardlow to retain the title.</strong></li>
+<li>Ilja Dragunov &amp; Dangerous New Level had a promo ahead of their match against the Don Callis Family later tonight.</li>
+<li><strong>TBS Championship: Queen Aminata (c) def. Thunder Rosa to retain the title.</strong>
 <ul>
-<li>Ilja Dragunov vs. Ciampa was announced for AEW Full Gear after the match.</li>
+<li>Divine Dominion laid out both after the match.</li>
 </ul>
 </li>
+<li><strong>Continental Classic Blue League: Adam Page def. Brody King.</strong></li>
 </ul>
 <p><!--more--></p>
 <h3 style="text-align: center"><em><strong>Third Hour.</strong></em></h3>
 <ul>
-<li><strong>Mixed Tag Team: Marina Shafir and Jon Moxley def. Mercedes Mone and Jay White.</strong>
+<li>Mick Foley spoke with Adam Copeland at his home. Foley told Cope to keep the AEW World Title in his mind.</li>
+<li>Kazuchika Okada reacted to the promo and said &#8220;Aw dude&#8221;, and told Cope to retire.</li>
+<li><strong>Eight-Man Tag: The Dangerous New Level and Ilja Dragunov def. Mark Davis, Jake Doyle, Brian Cage &amp; El Clon.</strong>
 <ul>
-<li>The Conglomeration, Death Riders &amp; The Cut brawled after the match.</li>
+<li>DCF laid out Dangerous New Level &amp; Ilja after the match.</li>
 </ul>
 </li>
-<li><strong>The Elite (Jack Perry, Matt Jackson &amp; Nick Jackson) vs. Kevin Knight, El Clon &amp; Brian Cage.</strong></li>
-<li>Divine Dominion said they would bring the violence following their loss on Blood and Guts.</li>
-<li>Young Bucks &amp; Jack Perry were interviewed backstage, with Perry wanting a rematch with Samoa Joe.</li>
-<li><strong>Wardlow def. Nick Comorotto.</strong></li>
-<li><strong>ROH World Tag Team Championship Match: Sky Team (Mistico &amp; Mascara Dorada) (c) vs. The Swirl (Blake Christian &amp; Lee Johnson).</strong></li>
+<li><strong>Continental Classic Gold League: Kevin Knight vs. Mike Bailey Ended in a Time-Limit Draw.</strong></li>
+<li><strong>Continental Classic Blue League: Jay White def. Bandido</strong></li>
+<li><strong>Starlight Kid &amp; Marina Shafir def. Sisters of Sin (Julia Hart and Skye Blue)</strong></li>
 </ul>
-<p><span style="font-weight: 400">&#8211; Check out the post-show podcast for a full review of the show on Fightful&#8217;s <a href="https://www.youtube.com/@Fightful/streams">YouTube</a> &amp; <a href="https://twitch.tv/fightfulgaming">Twitch</a> channels. You can check Fightful&#8217;s Results Section <a href="https://fightful.com/wrestling/results">here</a>.</span></p>
+<p><span style="font-weight: 400">&#8211; Check out the post-show podcast for a full review of the show on Fightful&#8217;s <a href="https://www.youtube.com/@Fightful/streams">YouTube</a> &amp; <a href="https://www.twitch.tv/fightfulgaming">Twitch</a> channels. You can check Fightful&#8217;s Results Section <a href="http://fightful.com/wrestling/results">here</a>.</span></p>
 
 			<div class="stream-item stream-item-below-post-content"><div class="stream-item-size" style=""><div class="article-ad">
 	
@@ -606,18 +613,18 @@ gtag("config", "GT-MQP9FZ6");
 					</div>
 						<div id="post-extra-info">
 			<div class="theiaStickySidebar">
-				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>November 11, 2026, 7:15 pm</span></div><!-- .post-meta -->
+				<!-- Debug: post_date value = '', type = NULL --><div class="single-post-meta post-meta clearfix"><span class="author-meta single-author no-avatars"><span class="meta-item meta-author-wrapper meta-author-364"><span class="meta-author"><a href="https://www.fightful.com/authors/luispulido/" class="author-name tie-icon" title="Luis Pulido">Luis Pulido</a></span></span></span>December 16, 2026, 7:46 pm</span></div><!-- .post-meta -->
 
 		<div id="share-buttons-top" class="share-buttons share-buttons-top">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More&#038;url=https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More&#038;url=https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -635,13 +642,13 @@ gtag("config", "GT-MQP9FZ6");
 							<span> Share</span>
 						</div>
 						
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More&#038;url=https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More&#038;url=https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -654,33 +661,33 @@ gtag("config", "GT-MQP9FZ6");
 
 		<div class="prev-next-post-nav container-wrapper media-overlay">
 			<div class="tie-col-xs-6 prev-post">
-				<a href="https://www.fightful.com/wrestling/fred-rosser-reflects-on-njpw-academy-closure-the-memories-will-live-with-me-forever/" style="" data-bg="https://img.youtube.com/vi/Oxjp0D56cms/maxresdefault.jpg" class="post-thumb lazy" rel="prev">
+				<a href="https://www.fightful.com/wrestling/injury-update-on-dante-martin/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16192136/Screenshot-2026-12-16-at-7.21.19-PM-390x220.png" class="post-thumb lazy" rel="prev">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">Fred Rosser Reflects On NJPW Academy Closure, &#039;The Memories Will Live With Me Forever&#039;</span>
+							<span class="screen-reader-text">Injury Update On Dante Martin</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/fred-rosser-reflects-on-njpw-academy-closure-the-memories-will-live-with-me-forever/" rel="prev">
-					<h3 class="post-title">Fred Rosser Reflects On NJPW Academy Closure, &#039;The Memories Will Live With Me Forever&#039;</h3>
+				<a href="https://www.fightful.com/wrestling/injury-update-on-dante-martin/" rel="prev">
+					<h3 class="post-title">Injury Update On Dante Martin</h3>
 				</a>
 			</div>
 
 			
 			<div class="tie-col-xs-6 next-post">
-				<a href="https://www.fightful.com/wrestling/kyle-fletcher-takes-credit-for-breaking-will-ospreays-neck-in-heated-promo-on-aew-dynamite/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/11204555/HW41xMiWYAAKjW_-390x220.jpg" class="post-thumb lazy" rel="next">
+				<a href="https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete/" style="" data-bg="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/10153717/WWE-Worlds-Collide-Doomsday-December-15-645x370-1-390x220.png" class="post-thumb lazy" rel="next">
 					<div class="post-thumb-overlay-wrap">
 						<div class="post-thumb-overlay">
 							<span class="tie-icon tie-media-icon"></span>
-							<span class="screen-reader-text">Kyle Fletcher Takes Credit For Breaking Will Ospreay&#039;s Neck In Heated Promo On AEW Dynamite</span>
+							<span class="screen-reader-text">WWE Worlds Collide: Doomsday Results (12/16): Cody Rhodes, Kevin Owens Compete</span>
 						</div>
 					</div>
 				</a>
 
-				<a href="https://www.fightful.com/wrestling/kyle-fletcher-takes-credit-for-breaking-will-ospreays-neck-in-heated-promo-on-aew-dynamite/" rel="next">
-					<h3 class="post-title">Kyle Fletcher Takes Credit For Breaking Will Ospreay&#039;s Neck In Heated Promo On AEW Dynamite</h3>
+				<a href="https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete/" rel="next">
+					<h3 class="post-title">WWE Worlds Collide: Doomsday Results (12/16): Cody Rhodes, Kevin Owens Compete</h3>
 				</a>
 			</div>
 
@@ -834,22 +841,22 @@ gtag("config", "GT-MQP9FZ6");
 		<div id="share-buttons-mobile" class="share-buttons share-buttons-mobile">
 			<div class="share-links  icons-only">
 				
-				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
+				<a href="https://www.facebook.com/sharer.php?u=https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="Facebook" target="_blank" class="facebook-share-btn " data-raw="https://www.facebook.com/sharer.php?u={post_link}">
 					<span class="share-btn-icon tie-icon-facebook"></span> <span class="screen-reader-text">Facebook</span>
 				</a>
-				<a href="https://twitter.com/intent/tweet?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More&#038;url=https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
+				<a href="https://twitter.com/intent/tweet?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More&#038;url=https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="X" target="_blank" class="twitter-share-btn " data-raw="https://twitter.com/intent/tweet?text={post_title}&amp;url={post_link}">
 					<span class="share-btn-icon tie-icon-twitter"></span> <span class="screen-reader-text">X</span>
 				</a>
-				<a href="https://api.whatsapp.com/send?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
+				<a href="https://api.whatsapp.com/send?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="WhatsApp" target="_blank" class="whatsapp-share-btn " data-raw="https://api.whatsapp.com/send?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-whatsapp"></span> <span class="screen-reader-text">WhatsApp</span>
 				</a>
-				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/&text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
+				<a href="https://telegram.me/share/url?url=https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/&text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More" rel="external noopener nofollow" title="Telegram" target="_blank" class="telegram-share-btn " data-raw="https://telegram.me/share/url?url={post_link}&text={post_title}">
 					<span class="share-btn-icon tie-icon-paper-plane"></span> <span class="screen-reader-text">Telegram</span>
 				</a>
-				<a href="viber://forward?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
+				<a href="viber://forward?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="Viber" target="_blank" class="viber-share-btn " data-raw="viber://forward?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-phone"></span> <span class="screen-reader-text">Viber</span>
 				</a>
-				<a href="https://bsky.app/intent/compose?text=AEW%20Dynamite%20Results%20%2811%2F11%2F2026%29%3A%20Will%20Ospreay%20%26%20Kyle%20Fletcher%20Face-to-Face%2C%20Merecedes%20Mone%20%26%20Jay%20White%20vs.%20Death%20Riders%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
+				<a href="https://bsky.app/intent/compose?text=AEW%20Dynamite%20Results%20%2812%2F16%2F2026%29%3A%20AEW%20Honors%20Jim%20Ross%2C%20Two%20Title%20Matches%2C%20More%20https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/" rel="external noopener nofollow" title="Bluesky" target="_blank" class="bluesky-share-btn bluesky-share-btn " data-raw="https://bsky.app/intent/compose?text={post_title}%20{post_link}">
 					<span class="share-btn-icon tie-icon-bluesky"></span> <span class="screen-reader-text">Bluesky</span>
 				</a>			</div><!-- .share-links /-->
 		</div><!-- .share-buttons /-->
@@ -947,7 +954,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/aew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more/?zwts=20261230161856"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/?zwts=20261230161919"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -956,7 +963,7 @@ gtag("config", "GT-MQP9FZ6");
             .ptrn-button{display:block !important;;margin-top:20px !important;margin-bottom:20px !important;}
             .ptrn-button img {width: 272px; height:42px;}
             .patreon-msg {-webkit-border-radius: 6px;-moz-border-radius: 6px;-ms-border-radius: 6px;-o-border-radius: 6px;border-radius: 6px;padding:8px;margin-bottom:20px!important;display:block;border:1px solid #E6461A;background-color:#484848;color:#ffffff;}
-        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Faew-dynamite-results-11-11-2026-will-ospreay-kyle-fletcher-face-to-face-merecedes-mone-jay-white-vs-death-riders-more" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
+        </style><a href="https://www.fightful.com/patreon-flow/?patreon-login=yes&#038;patreon-final-redirect=https%3A%2F%2Fwww.fightful.com%2Fwrestling%2Faew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more" class="ptrn-button"><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20272%2042%22%3E%3C%2Fsvg%3E" data-src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/img/patreon-login-1x.png" width="272" height="42" alt="Login with Patreon" /></a></div>
 			
 			<button type="submit" class="button fullwidth login-submit">Log In</button>
 
@@ -971,7 +978,7 @@ gtag("config", "GT-MQP9FZ6");
 		</div><!-- .tie-popup-container /-->
 	</div><!-- .tie-popup /-->
 	<script id="patreon-wordpress-js-js" src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/js/app.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
-<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612300418"></script>
+<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202612300419"></script>
 <script id="tie-scripts-js-extra">
 var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.php","is_side_aside_light":"","is_taqyeem_active":"","is_sticky_video":"1","mobile_menu_top":"","mobile_menu_active":"area_1","mobile_menu_parent":"","lightbox_all":"true","lightbox_gallery":"true","lightbox_skin":"dark","lightbox_thumb":"horizontal","lightbox_arrows":"true","is_singular":"1","autoload_posts":"","reading_indicator":"true","lazyload":"","select_share":"true","select_share_twitter":"true","select_share_facebook":"true","select_share_linkedin":"","select_share_email":"","facebook_app_id":"5303202981","twitter_username":"","responsive_tables":"true","ad_blocker_detector":"","sticky_behavior":"default","sticky_desktop":"true","sticky_mobile":"true","sticky_mobile_behavior":"default","ajax_loader":"\u003Cdiv class=\"loader-overlay\"\u003E\n\t\t\t\t\u003Cdiv class=\"spinner\"\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce1\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce2\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce3\"\u003E \u003C/div\u003E\n\t\t\t\t\u003C/div\u003E\n\t\t\t\u003C/div\u003E","type_to_search":"","lang_no_results":"Nothing Found","sticky_share_mobile":"true","sticky_share_post":"","sticky_share_post_menu":""};
 //# sourceURL=tie-scripts-js-extra
@@ -985,7 +992,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="fightful-views-js-after">
 (function(){
-  var pid = 338639; if(!pid) return;
+  var pid = 344403; if(!pid) return;
   var key = 'pv_'+pid;
 
   function hasMark(){
@@ -1041,5 +1048,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2026-12-30 11:18:58 by W3 Total Cache
+Served from: www.fightful.com @ 2026-12-30 11:19:20 by W3 Total Cache
 -->
