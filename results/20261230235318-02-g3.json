@@ -1,0 +1,99 @@
+{
+  "file": "20261230235318-02-g3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T23:53:33+00:00",
+  "response": [
+    {
+      "id": 335363,
+      "date": "2024-10-15T22:46:26",
+      "link": "https://zonawrestling.net/tna-ospite-internazionale-per-bound-for-glory/",
+      "title": {
+        "rendered": "TNA: Ospite internazionale per Bound for Glory"
+      },
+      "categories": [
+        15053,
+        9547
+      ],
+      "tags": [
+        3052,
+        11457,
+        137
+      ]
+    },
+    {
+      "id": 334655,
+      "date": "2024-10-07T14:02:29",
+      "link": "https://zonawrestling.net/aew-ricochet-fa-ritorno-in-giappone-nella-gleat/",
+      "title": {
+        "rendered": "AEW: Ricochet fa ritorno in Giappone nella GLEAT"
+      },
+      "categories": [
+        10805,
+        53
+      ],
+      "tags": [
+        10650,
+        359
+      ]
+    },
+    {
+      "id": 334651,
+      "date": "2024-10-07T13:56:41",
+      "link": "https://zonawrestling.net/tna-i-rascalz-sono-i-nuovi-campioni-di-coppia-in-gleat/",
+      "title": {
+        "rendered": "TNA: I Rascalz sono i nuovi campioni di coppia in GLEAT"
+      },
+      "categories": [
+        9547,
+        53
+      ],
+      "tags": [
+        12182,
+        137
+      ]
+    },
+    {
+      "id": 334153,
+      "date": "2024-09-29T21:46:42",
+      "link": "https://zonawrestling.net/foto-kenny-omega-e-kota-ibushi-carichissimi-il-ritorno-dei-golden-lovers-in-aew-si-avvicina/",
+      "title": {
+        "rendered": "FOTO: Kenny Omega e Kota Ibushi carichissimi, il ritorno dei Golden Lovers in AEW si avvicina?"
+      },
+      "categories": [
+        10805,
+        46,
+        53
+      ],
+      "tags": [
+        10650,
+        15629,
+        639,
+        125
+      ]
+    },
+    {
+      "id": 289476,
+      "date": "2023-02-05T19:30:00",
+      "link": "https://zonawrestling.net/njpw-primi-atleti-annunciati-per-lall-star-jr-festival/",
+      "title": {
+        "rendered": "NJPW: Primi atleti annunciati  per l&#8217;All Star Jr Festival"
+      },
+      "categories": [
+        52,
+        45,
+        10273
+      ],
+      "tags": [
+        112,
+        917,
+        10263,
+        123,
+        650,
+        2558,
+        2799
+      ]
+    }
+  ]
+}

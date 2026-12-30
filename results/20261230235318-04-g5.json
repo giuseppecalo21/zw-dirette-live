@@ -1,0 +1,49 @@
+{
+  "file": "20261230235318-04-g5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T23:53:41+00:00",
+  "response": [
+    {
+      "id": 388320,
+      "date": "2026-12-30T08:00:00",
+      "link": "https://zonawrestling.net/preview-wrestle-kingdom-21-il-giappone-rivuole-il-suo-wrestling/",
+      "title": {
+        "rendered": "Preview Wrestle Kingdom 21 – Il Giappone rivuole il suo wrestling"
+      }
+    },
+    {
+      "id": 388621,
+      "date": "2026-12-30T07:46:20",
+      "link": "https://zonawrestling.net/kenny-omega-ho-provato-per-anni-a-far-lavorare-insieme-aew-e-wwe/",
+      "title": {
+        "rendered": "Kenny Omega: &#8220;Ho provato per anni a far lavorare insieme AEW e WWE&#8221;"
+      }
+    },
+    {
+      "id": 388495,
+      "date": "2026-12-28T19:28:02",
+      "link": "https://zonawrestling.net/ospreay-wrestle-kingdom-21-piani-saltati-henare-newman/",
+      "title": {
+        "rendered": "NJPW: Ecco i piani saltati per Will Ospreay a Wrestle Kingdom 21"
+      }
+    },
+    {
+      "id": 388224,
+      "date": "2026-12-24T18:15:26",
+      "link": "https://zonawrestling.net/stardom-marina-shafir-sfida-syuri-per-il-titolo-iwgp/",
+      "title": {
+        "rendered": "STARDOM: Marina Shafir sfida Syuri per il titolo IWGP"
+      }
+    },
+    {
+      "id": 388209,
+      "date": "2026-12-24T09:27:06",
+      "link": "https://zonawrestling.net/mjf-questa-partnership-e-troppo-generosa-con-la-new-japan/",
+      "title": {
+        "rendered": "MJF: &#8220;Questa partnership è troppo generosa con la New Japan&#8221;"
+      }
+    }
+  ]
+}

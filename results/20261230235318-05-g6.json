@@ -1,0 +1,94 @@
+{
+  "file": "20261230235318-05-g6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T23:53:42+00:00",
+  "response": [
+    {
+      "id": 388013,
+      "date": "2026-12-21T18:54:22",
+      "link": "https://zonawrestling.net/risultati-njpw-road-to-tokyo-dome-21-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW Road to Tokyo Dome 21.12.2026"
+      },
+      "tags": [
+        11054,
+        123,
+        18884,
+        2685,
+        14661,
+        7378,
+        14238,
+        12515
+      ]
+    },
+    {
+      "id": 387945,
+      "date": "2026-12-20T18:56:55",
+      "link": "https://zonawrestling.net/risultati-njpw-road-to-tokyo-dome-20-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW Road to Tokyo Dome 20.12.2026"
+      },
+      "tags": [
+        8587,
+        123,
+        2685,
+        1716,
+        18207,
+        719
+      ]
+    },
+    {
+      "id": 387888,
+      "date": "2026-12-19T16:02:00",
+      "link": "https://zonawrestling.net/risultati-njpw-road-to-tokyo-dome-19-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW Road to Tokyo Dome 19.12.2026"
+      },
+      "tags": [
+        3533,
+        13939,
+        8587,
+        123,
+        2685,
+        1716,
+        14238,
+        719
+      ]
+    },
+    {
+      "id": 387381,
+      "date": "2026-12-13T18:54:06",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-13-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 13.12.2026"
+      },
+      "tags": [
+        17522,
+        19043,
+        123,
+        2272,
+        8738,
+        719
+      ]
+    },
+    {
+      "id": 387135,
+      "date": "2026-12-10T18:55:17",
+      "link": "https://zonawrestling.net/risultati-njpw-world-tag-league-10-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NJPW World Tag League 10.12.2026"
+      },
+      "tags": [
+        17522,
+        19043,
+        13939,
+        7549,
+        123,
+        18207,
+        8738
+      ]
+    }
+  ]
+}
