@@ -1,0 +1,12 @@
+{
+  "file": "20261230012421-01-b2.json",
+  "action": "add_update",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2026-12-30T01:24:57+00:00",
+  "response": {
+    "created": true,
+    "id": 531,
+    "url": "https://zonawrestling.net/diretta-live-wwe-nxt-del-29-12-2026/#update-531"
+  }
+}
