@@ -1,0 +1,31 @@
+{
+  "file": "20261230115649-00-v1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T11:57:03+00:00",
+  "response": [
+    {
+      "id": 388650,
+      "date": "2026-12-30T12:56:03",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-cmll-martes-de-arena-mexico-29-12-2026/",
+      "title": {
+        "raw": "RISULTATI: CMLL Martes de Arena México 29.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388651,
+      "categories": [
+        16187,
+        2
+      ],
+      "tags": [
+        3273,
+        18526,
+        112,
+        3593,
+        953
+      ]
+    }
+  ]
+}
