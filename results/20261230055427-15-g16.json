@@ -1,0 +1,13 @@
+{
+  "file": "20261230055427-15-g16.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T05:55:06+00:00",
+  "response": {
+    "link": "https://zonawrestling.net/diretta-live-wwe-nxt-del-29-12-2026/",
+    "title": {
+      "rendered": "DIRETTA LIVE: WWE NXT del 29.12.2026"
+    }
+  }
+}

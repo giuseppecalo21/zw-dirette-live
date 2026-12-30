@@ -1,0 +1,30 @@
+{
+  "file": "20261230055427-00-g1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T05:54:42+00:00",
+  "response": [
+    {
+      "date": "2026-12-23T07:01:36",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-22-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 22.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-16T06:58:58",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-15-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 15.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-13T06:57:37",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-tlc-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT TLC 2026"
+      }
+    }
+  ]
+}

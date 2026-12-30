@@ -1,0 +1,44 @@
+{
+  "file": "20261230055427-04-g5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T05:54:55+00:00",
+  "response": [
+    {
+      "date": "2026-12-30T03:36:37",
+      "link": "https://zonawrestling.net/nxt-29-12-2026-lultimo-wrestler-in-piedi-nel-2026/",
+      "title": {
+        "rendered": "NXT 29.12.2026 L&#8217;ultimo wrestler in piedi del 2026"
+      }
+    },
+    {
+      "date": "2026-12-23T10:40:26",
+      "link": "https://zonawrestling.net/wwe-lizzy-rain-e-shiloh-hill-trionfano-nel-caotico-christmas-chaos-mixed-tag-team-match/",
+      "title": {
+        "rendered": "WWE: Lizzy Rain e Shiloh Hill trionfano nel caotico Christmas Chaos Mixed Tag Team Match"
+      }
+    },
+    {
+      "date": "2026-12-23T07:01:36",
+      "link": "https://zonawrestling.net/risultati-wwe-nxt-22-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE NXT 22.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-23T03:39:56",
+      "link": "https://zonawrestling.net/nxt-22-12-2026-ladro-di-un-samoano-consegna-quella-cintura-al-legittimo-proprietario/",
+      "title": {
+        "rendered": "NXT 22.12.2026 Ladro di un samoano, consegna quella cintura al legittimo proprietario"
+      }
+    },
+    {
+      "date": "2026-12-20T21:29:15",
+      "link": "https://zonawrestling.net/charlotte-flair-izzi-dame-diventera-una-grande-protagonista/",
+      "title": {
+        "rendered": "Charlotte Flair: &#8220;Izzi Dame diventerà una grande protagonista&#8221;"
+      }
+    }
+  ]
+}
