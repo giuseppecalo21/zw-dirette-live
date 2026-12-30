@@ -1,0 +1,14 @@
+{
+  "file": "20261230175309-07-q15.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T17:53:30+00:00",
+  "response": [
+    {
+      "id": 18674,
+      "count": 35,
+      "name": "Cruz Montana"
+    }
+  ]
+}

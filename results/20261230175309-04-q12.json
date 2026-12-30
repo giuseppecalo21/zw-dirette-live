@@ -1,0 +1,29 @@
+{
+  "file": "20261230175309-04-q12.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T17:53:27+00:00",
+  "response": [
+    {
+      "id": 4376,
+      "count": 1,
+      "name": "Jey &amp; Jimmy Uso;- Arnold Schwarzenegger"
+    },
+    {
+      "id": 2415,
+      "count": 276,
+      "name": "Jimmy Uso"
+    },
+    {
+      "id": 10771,
+      "count": 2,
+      "name": "Jimmy Uso arrestato"
+    },
+    {
+      "id": 448,
+      "count": 2,
+      "name": "Jimmy Usos"
+    }
+  ]
+}

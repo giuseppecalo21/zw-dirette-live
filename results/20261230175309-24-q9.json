@@ -1,0 +1,19 @@
+{
+  "file": "20261230175309-24-q9.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T17:53:51+00:00",
+  "response": [
+    {
+      "id": 5622,
+      "count": 117,
+      "name": "Big Cass"
+    },
+    {
+      "id": 5258,
+      "count": 1,
+      "name": "Big Cassy"
+    }
+  ]
+}

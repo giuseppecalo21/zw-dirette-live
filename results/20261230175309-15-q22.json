@@ -1,0 +1,19 @@
+{
+  "file": "20261230175309-15-q22.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T17:53:38+00:00",
+  "response": [
+    {
+      "id": 2060,
+      "count": 7,
+      "name": "Detroit"
+    },
+    {
+      "id": 16482,
+      "count": 1,
+      "name": "DETROIT SPORTS COMMISSION"
+    }
+  ]
+}
