@@ -1,0 +1,37 @@
+{
+  "file": "20261230235706-01-k2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T23:57:22+00:00",
+  "response": [
+    {
+      "date": "2026-09-21T19:23:13",
+      "link": "https://zonawrestling.net/kota-ibushi-il-mio-ritorno-al-wrestling-e-quasi-impossibile/",
+      "title": {
+        "rendered": "Kota Ibushi: &#8220;Il mio ritorno al wrestling è quasi impossibile&#8221;"
+      }
+    },
+    {
+      "date": "2026-09-19T15:21:06",
+      "link": "https://zonawrestling.net/aew-kota-ibushi-rivela-di-assumere-da-un-anno-un-farmaco-usato-per-i-malati-di-tumore/",
+      "title": {
+        "rendered": "AEW: Kota Ibushi rivela di assumere da un anno un farmaco usato per i malati di tumore"
+      }
+    },
+    {
+      "date": "2026-09-15T17:00:00",
+      "link": "https://zonawrestling.net/il-g1-climax-che-vorrei/",
+      "title": {
+        "rendered": "Il G1 Climax che vorrei"
+      }
+    },
+    {
+      "date": "2026-09-04T23:11:21",
+      "link": "https://zonawrestling.net/aew-dave-meltzer-da-65-stelle-a-kenny-omega-contro-will-ospreay-il-secondo-miglior-match-che-abbia-mai-visto/",
+      "title": {
+        "rendered": "AEW: Dave Meltzer dà 6,5 stelle a Kenny Omega contro Will Ospreay, &#8220;il secondo miglior match che abbia mai visto&#8221;"
+      }
+    }
+  ]
+}
