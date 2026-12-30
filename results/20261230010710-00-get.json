@@ -1,0 +1,36 @@
+{
+  "file": "20261230010710-00-get.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-30T01:07:27+00:00",
+  "response": [
+    {
+      "id": 388611,
+      "date": "2026-12-30T02:06:20",
+      "status": "publish",
+      "link": "https://zonawrestling.net/diretta-live-wwe-nxt-del-29-12-2026/",
+      "title": {
+        "rendered": "DIRETTA LIVE: WWE NXT del 29.12.2026"
+      }
+    },
+    {
+      "id": 388131,
+      "date": "2026-12-23T02:07:27",
+      "status": "publish",
+      "link": "https://zonawrestling.net/diretta-live-wwe-nxt-del-22-12-2026/",
+      "title": {
+        "rendered": "DIRETTA LIVE: WWE NXT del 22.12.2026"
+      }
+    },
+    {
+      "id": 387879,
+      "date": "2026-12-19T20:56:46",
+      "status": "publish",
+      "link": "https://zonawrestling.net/wwe-cody-rhodes-verso-il-primo-match-a-nxt-dal-2014-in-coppia-con-zilla-fatu/",
+      "title": {
+        "rendered": "WWE: Cody Rhodes verso il primo match a NXT dal 2014, in coppia con Zilla Fatu"
+      }
+    }
+  ]
+}
