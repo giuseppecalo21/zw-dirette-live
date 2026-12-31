@@ -1,0 +1,12 @@
+{
+  "file": "20261231000939-00-u2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-31T00:09:53+00:00",
+  "response": {
+    "id": 388668,
+    "status": "draft",
+    "link": "https://zonawrestling.net/?p=388668"
+  }
+}
