@@ -1,0 +1,19 @@
+{
+  "file": "20261231235234-23-q23.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-31T23:53:04+00:00",
+  "response": [
+    {
+      "id": 1887,
+      "count": 285,
+      "name": "Baron Corbin"
+    },
+    {
+      "id": 5211,
+      "count": 1,
+      "name": "Baron Corbin vs Tommy Dreamer"
+    }
+  ]
+}
