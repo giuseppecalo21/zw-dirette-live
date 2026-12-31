@@ -1,0 +1,44 @@
+{
+  "file": "20261231235332-27-q27.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2026-12-31T23:54:17+00:00",
+  "response": [
+    {
+      "id": 591,
+      "count": 254,
+      "name": "Charlotte"
+    },
+    {
+      "id": 3456,
+      "count": 715,
+      "name": "Charlotte Flair"
+    },
+    {
+      "id": 5626,
+      "count": 1,
+      "name": "Charlotte Flair hot"
+    },
+    {
+      "id": 18191,
+      "count": 0,
+      "name": "Charlotte Flait"
+    },
+    {
+      "id": 5625,
+      "count": 1,
+      "name": "Charlotte NXT"
+    },
+    {
+      "id": 5792,
+      "count": 3,
+      "name": "charlotte wwe"
+    },
+    {
+      "id": 7992,
+      "count": 1,
+      "name": "WWE Charlotte DanaBrooke Natalya BeckyLynch"
+    }
+  ]
+}
