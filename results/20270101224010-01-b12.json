@@ -1,0 +1,12 @@
+{
+  "file": "20270101224010-01-b12.json",
+  "action": "add_update",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2027-01-01T22:40:22+00:00",
+  "response": {
+    "created": true,
+    "id": 556,
+    "url": "https://zonawrestling.net/diretta-live-aew-dynamite-del-01-01-2027/#update-556"
+  }
+}
