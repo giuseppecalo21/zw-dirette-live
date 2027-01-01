@@ -1,0 +1,44 @@
+{
+  "file": "20270101055503-09-u10.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T05:55:31+00:00",
+  "response": [
+    {
+      "date": "2026-12-30T08:00:00",
+      "link": "https://zonawrestling.net/preview-wrestle-kingdom-21-il-giappone-rivuole-il-suo-wrestling/",
+      "title": {
+        "rendered": "Preview Wrestle Kingdom 21 – Il Giappone rivuole il suo wrestling"
+      }
+    },
+    {
+      "date": "2026-11-27T08:23:53",
+      "link": "https://zonawrestling.net/collision-26-11-2026-la-risposta-e-no/",
+      "title": {
+        "rendered": "Collision 26.11.2026 La risposta è no"
+      }
+    },
+    {
+      "date": "2026-11-15T17:00:00",
+      "link": "https://zonawrestling.net/mlw-basta-passi-falsi/",
+      "title": {
+        "rendered": "MLW: Basta passi falsi"
+      }
+    },
+    {
+      "date": "2026-09-23T08:00:00",
+      "link": "https://zonawrestling.net/new-japan-pro-wrestling-il-2026-e-linizio-della-nuova-era/",
+      "title": {
+        "rendered": "New Japan Pro Wrestling, il 2026 e l&#8217;inizio della nuova era"
+      }
+    },
+    {
+      "date": "2026-03-20T17:47:37",
+      "link": "https://zonawrestling.net/addio-a-chuck-norris-a-86-anni-il-suo-legame-con-il-wrestling-da-survivor-series-alla-wcw/",
+      "title": {
+        "rendered": "Addio a Chuck Norris a 86 anni: il suo legame con il wrestling da Survivor Series alla WCW"
+      }
+    }
+  ]
+}

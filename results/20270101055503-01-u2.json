@@ -1,0 +1,14 @@
+{
+  "file": "20270101055503-01-u2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T05:55:22+00:00",
+  "response": [
+    {
+      "id": 6524,
+      "count": 1,
+      "name": "YUUKA"
+    }
+  ]
+}

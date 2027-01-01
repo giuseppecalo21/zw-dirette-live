@@ -1,0 +1,19 @@
+{
+  "file": "20270101055503-06-u7.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T05:55:27+00:00",
+  "response": [
+    {
+      "id": 15907,
+      "count": 1,
+      "name": "Tennesse Titans"
+    },
+    {
+      "id": 17490,
+      "count": 1,
+      "name": "Tuesday Night Titans"
+    }
+  ]
+}

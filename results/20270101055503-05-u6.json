@@ -1,0 +1,14 @@
+{
+  "file": "20270101055503-05-u6.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T05:55:26+00:00",
+  "response": [
+    {
+      "id": 2280,
+      "count": 65,
+      "name": "DAISUKE SEKIMOTO"
+    }
+  ]
+}
