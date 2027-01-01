@@ -1,0 +1,54 @@
+{
+  "file": "20270101055941-00-v2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T05:59:54+00:00",
+  "response": [
+    {
+      "id": 388724,
+      "date": "2027-01-01T06:58:30",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-ice-ribbon-ribbonmania-2026/",
+      "title": {
+        "raw": "RISULTATI: Ice Ribbon RibbonMania 2026"
+      },
+      "author": 1,
+      "featured_media": 388725,
+      "categories": [
+        52,
+        2
+      ]
+    },
+    {
+      "id": 222408,
+      "date": "2020-12-31T20:30:15",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-ice-ribbon-new-ice-ribbon-1090-ribbonmania-2020-31-12-2020/",
+      "title": {
+        "raw": "RISULTATI: Ice Ribbon \"New Ice Ribbon #1090 - RibbonMania 2020\" 31.12.2020"
+      },
+      "author": 319,
+      "featured_media": 222409,
+      "categories": [
+        52,
+        45,
+        2
+      ]
+    },
+    {
+      "id": 77467,
+      "date": "2016-01-01T22:55:55",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-ice-ribbon-new-ice-ribbon-700-ribbonmania-2015-31122015/",
+      "title": {
+        "raw": "RISULTATI: Ice Ribbon \"New Ice Ribbon #700 - RibbonMania 2015\" 31/12/2015"
+      },
+      "author": 319,
+      "featured_media": 77470,
+      "categories": [
+        2
+      ]
+    }
+  ]
+}
