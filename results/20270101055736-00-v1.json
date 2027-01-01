@@ -1,0 +1,54 @@
+{
+  "file": "20270101055736-00-v1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T05:57:46+00:00",
+  "response": [
+    {
+      "id": 388721,
+      "date": "2027-01-01T06:57:17",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-ajpw-new-years-eve-2026/",
+      "title": {
+        "raw": "RISULTATI: AJPW New Year's Eve 2026"
+      },
+      "author": 1,
+      "featured_media": 388722,
+      "categories": [
+        52,
+        2
+      ]
+    },
+    {
+      "id": 388717,
+      "date": "2027-01-01T01:01:27",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-columbus-30-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE Holiday Live Tour Columbus 30.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388718,
+      "categories": [
+        2,
+        53
+      ]
+    },
+    {
+      "id": 388714,
+      "date": "2027-01-01T01:00:20",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-pittsburgh-30-12-2026/",
+      "title": {
+        "raw": "RISULTATI: WWE Holiday Live Tour Pittsburgh 30.12.2026"
+      },
+      "author": 1,
+      "featured_media": 388715,
+      "categories": [
+        2,
+        53
+      ]
+    }
+  ]
+}
