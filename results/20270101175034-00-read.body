@@ -256,7 +256,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 <link rel='stylesheet' id='ctf_styles-css' href='https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/css/ctf-styles.min.css?ver=2.5.0' media='all' />
 <link rel='stylesheet' id='patreon-wordpress-css-css' href='https://www.fightful.com/wp-content/plugins/patreon-connect/assets/css/app.css?ver=1.13.1' media='all' />
-<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1798804243&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
+<link rel='stylesheet' id='wpdp-style2-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/front-styles.css?t=1798825844&#038;ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='wpdp-style3-css' href='https://www.fightful.com/wp-content/plugins/wp-datepicker/css/jquery-ui.css?ver=ed159972a26e9ed658c048efba97ab9a' media='all' />
 <link rel='stylesheet' id='tie-css-base-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/base.min.css?ver=7.3.0' media='all' />
 <link rel='stylesheet' id='tie-css-styles-css' href='https://www.fightful.com/wp-content/themes/jannah/assets/css/style.min.css?ver=7.3.0' media='all' />
@@ -282,7 +282,7 @@ jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","curr
 //# sourceURL=jquery-ui-datepicker-js-after
 </script>
 <script id="wpdp-scripts2-js-extra">
-var wpdp_obj = {"nonce":"1497aa5455","wpml_current_language":null};
+var wpdp_obj = {"nonce":"70c1846c44","wpml_current_language":null};
 //# sourceURL=wpdp-scripts2-js-extra
 </script>
 <script id="wpdp-scripts2-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/scripts-front.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
@@ -625,7 +625,7 @@ gtag("config", "GT-MQP9FZ6");
                     </div>
                     <div class="twitter-feed">
 <!-- Custom Twitter Feeds by Smash Balloon -->
-<div id="ctf"  class="ctf ctf-type-usertimeline  ctf-styles ctf-feed-3 ctf-list ctf-regular-style ctf-rebranded-x"  data-ctfshortcode="{&quot;feed&quot;:&quot;3&quot;}"  data-ctfdisablelinks="false" data-ctflinktextcolor="#" data-ctfmaxmedia="4" data-ctfimagecols="auto" data-header-size="small" data-feedid="3" data-postid="181560"  data-feed="3" data-ctfintents="1" data-ctfneeded="-16">
+<div id="ctf"  class="ctf ctf-type-usertimeline  ctf-styles ctf-feed-3 ctf-list ctf-regular-style ctf-rebranded-x"  data-ctfshortcode="{&quot;feed&quot;:&quot;3&quot;}"  data-ctfdisablelinks="false" data-ctflinktextcolor="#" data-ctfmaxmedia="4" data-ctfimagecols="auto" data-header-size="small" data-feedid="3" data-postid="181560"  data-feed="3" data-ctf-flags="locator" data-ctfintents="1" data-ctfneeded="-16">
 	
     
 <div class="ctf-header ctf-no-bio" style="##" >
@@ -999,6 +999,48 @@ gtag("config", "GT-MQP9FZ6");
 
                         
                             <div class="latest-post-item">
+                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/shinjiro-otani-35th-anniversary-show-results-1-1-27-sareee-cima-hartley-jackson-in-action/">
+                                        <div class="image-container">
+                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14190313/HZhm87sbAAAl1AO-e1797293039214.jpg"
+                                                alt="Shinjiro Otani 35th Anniversary Show Results (1/1/27): Sareee, CIMA &amp; Hartley Jackson In Action">
+                                        </div>
+                                    </a>
+                                
+                                <div class="featured-text">
+                                    <div class="title"><a
+                                            href="https://www.fightful.com/wrestling/shinjiro-otani-35th-anniversary-show-results-1-1-27-sareee-cima-hartley-jackson-in-action/">Shinjiro Otani 35th Anniversary Show Results (1/1/27): Sareee, CIMA &amp; Hartley Jackson In Action</a>
+                                    </div>
+                                    <div class="post-excerpt">A celebration of Shinjiro Otani. 777 people were in attendance at Korakuen...</div>
+                                    <div class="post-meta">
+                                        <span class="post-date">January 1, 2027 10:23 am</span>
+                                                                                    | <span class="post-author">By Andrew Thompson</span>
+                                                                            </div>
+                                </div>
+                            </div><!-- /latest-post-item -->
+
+                        
+                            <div class="latest-post-item">
+                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/noah-the-new-year-results-1-1-27-kaito-kiyomiyas-first-defense-of-ghc-heavyweight-title/">
+                                        <div class="image-container">
+                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/26062200/noalogo.jpeg"
+                                                alt="NOAH The New Year Results (1/1/27): Kaito Kiyomiya&#8217;s First Defense Of GHC Heavyweight Title">
+                                        </div>
+                                    </a>
+                                
+                                <div class="featured-text">
+                                    <div class="title"><a
+                                            href="https://www.fightful.com/wrestling/noah-the-new-year-results-1-1-27-kaito-kiyomiyas-first-defense-of-ghc-heavyweight-title/">NOAH The New Year Results (1/1/27): Kaito Kiyomiya&#8217;s First Defense Of GHC Heavyweight Title</a>
+                                    </div>
+                                    <div class="post-excerpt">Kaito Kiyomiya begins his fourth reign. Korakuen Hall was sold out on...</div>
+                                    <div class="post-meta">
+                                        <span class="post-date">January 1, 2027 9:53 am</span>
+                                                                                    | <span class="post-author">By Andrew Thompson</span>
+                                                                            </div>
+                                </div>
+                            </div><!-- /latest-post-item -->
+
+                        
+                            <div class="latest-post-item">
                                                                     <a class="featured-image" href="https://www.fightful.com/wrestling/ice-ribbon-ribbonmania-results-12-31-26-icexinfinity-title-defense-sareee-in-action/">
                                         <div class="image-container">
                                             <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31222538/iceribbon_ogp.jpg"
@@ -1271,57 +1313,15 @@ gtag("config", "GT-MQP9FZ6");
                             </div><!-- /latest-post-item -->
 
                         
-                            <div class="latest-post-item">
-                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/stardom-dream-queendom-results-12-29-26-rina-captures-world-of-stardom-title/">
-                                        <div class="image-container">
-                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/29100818/HatLVIzXwAAzIGJ-scaled.jpg"
-                                                alt="Stardom Dream Queendom Results (12/29/26): Rina Captures World Of Stardom Title">
-                                        </div>
-                                    </a>
-                                
-                                <div class="featured-text">
-                                    <div class="title"><a
-                                            href="https://www.fightful.com/wrestling/stardom-dream-queendom-results-12-29-26-rina-captures-world-of-stardom-title/">Stardom Dream Queendom Results (12/29/26): Rina Captures World Of Stardom Title</a>
-                                    </div>
-                                    <div class="post-excerpt">Rina is now on top. Ryōgoku Sumo Hall in Tokyo, Japan, played...</div>
-                                    <div class="post-meta">
-                                        <span class="post-date">December 29, 2026 10:19 am</span>
-                                                                                    | <span class="post-author">By Andrew Thompson</span>
-                                                                            </div>
-                                </div>
-                            </div><!-- /latest-post-item -->
-
-                        
-                            <div class="latest-post-item">
-                                                                    <a class="featured-image" href="https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28/">
-                                        <div class="image-container">
-                                            <img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25211841/HabiGioaAAEbu6o-768x431.jpeg"
-                                                alt="WWE SmackDown Spoilers For 1/1 (Taped On 12/28)">
-                                        </div>
-                                    </a>
-                                
-                                <div class="featured-text">
-                                    <div class="title"><a
-                                            href="https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28/">WWE SmackDown Spoilers For 1/1 (Taped On 12/28)</a>
-                                    </div>
-                                    <div class="post-excerpt">WWE taped the January 1 episode of WWE SmackDown on December 28...</div>
-                                    <div class="post-meta">
-                                        <span class="post-date">December 28, 2026 11:59 pm</span>
-                                                                                    | <span class="post-author">By Jeremy Lambert</span>
-                                                                            </div>
-                                </div>
-                            </div><!-- /latest-post-item -->
-
-                        
                     </div><!-- /latest-posts-list -->
 
                     <div class="pagination">
                         <span aria-current="page" class="page-numbers current">1</span>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202701011250&#038;zwts=20270101115043">2</a>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=3&#038;nocache=202701011250&#038;zwts=20270101115043">3</a>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;zwts=20270101175044">2</a>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=3&#038;zwts=20270101175044">3</a>
 <span class="page-numbers dots">&hellip;</span>
-<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=950&#038;nocache=202701011250&#038;zwts=20270101115043">950</a>
-<a class="next page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;nocache=202701011250&#038;zwts=20270101115043">>></a>                    </div>
+<a class="page-numbers" href="https://www.fightful.com/wrestling/results/?paged=951&#038;zwts=20270101175044">951</a>
+<a class="next page-numbers" href="https://www.fightful.com/wrestling/results/?paged=2&#038;zwts=20270101175044">>></a>                    </div>
 
                 </div><!-- /list-container -->
             </div><!-- /posts-container -->
@@ -1349,7 +1349,7 @@ gtag("config", "GT-MQP9FZ6");
 	<div class="the-subtitle"><h3>LATEST WRESTLING PODCAST</h3></div>
 </div>
 <div class="sidebar-single">
-	<div class="latest-wrestling-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/watch-this-interview-with-allie-katch-or-youre-homophobic/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/lK9lFcDqV4o/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
+	<div class="latest-wrestling-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/first-wwe-smackdown-aew-dynamite-of-the-new-year-1-1-2027-full-show-review-results/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/rH_Fsu6B51o/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
 </div><div class="clearfix"></div></div><!-- .widget /--><div id="block-115" class="container-wrapper widget widget_block"><div class="widget-title the-global-title">
 	<div class="the-subtitle"><h3>LATEST THE HUMP</h3></div>
 </div>
@@ -1359,7 +1359,7 @@ gtag("config", "GT-MQP9FZ6");
 	<div class="the-subtitle"><h3>LATEST FIGHTFUL OVERBOOKED</h3></div>
 </div>
 <div class="sidebar-single">
-	<div class="fightful-overbooked-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/watch-this-interview-with-allie-katch-or-youre-homophobic/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/lK9lFcDqV4o/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
+	<div class="fightful-overbooked-podcasts sidebar-listing"><div class="podcast-item"><a href="https://www.fightful.com/podcasts/bold-predictions-for-2027-in-the-weeds-1-1-27/" class="sidebar-video"><img class="lazy" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201%201%22%3E%3C%2Fsvg%3E" data-src="https://img.youtube.com/vi/wAcN48h-WN4/maxresdefault.jpg" alt="YouTube Video Thumbnail"></a></div></div>
 </div><div class="clearfix"></div></div><!-- .widget /--><div id="block-117" class="container-wrapper widget widget_block"><div class="widget-title the-global-title">
 <div class="the-subtitle"><h3>RESULTS</h3></div>
 </div>
@@ -1491,7 +1491,7 @@ gtag("config", "GT-MQP9FZ6");
 				<a class="forget-text" href="https://www.fightful.com/hello/?action=lostpassword&redirect_to=https%3A%2F%2Fwww.fightful.com">Forget?</a>
 			</div>
 
-			<input type="hidden" name="redirect_to" value="/wrestling/results/?nocache=202701011250&amp;zwts=20270101115043"/>
+			<input type="hidden" name="redirect_to" value="/wrestling/results/?zwts=20270101175044"/>
 			<label for="rememberme" class="rememberme">
 				<input id="rememberme" name="rememberme" type="checkbox" checked="checked" value="forever" /> Remember me			</label>
 
@@ -1515,7 +1515,7 @@ gtag("config", "GT-MQP9FZ6");
 		</div><!-- .tie-popup-container /-->
 	</div><!-- .tie-popup /-->
 	<style type="text/css" data-ctf-style="3">.ctf-feed-3 .ctf-tweet-actions a{font-size:12px!important;}.ctf-feed-3 .ctf-quoted-tweet{font-size:20px!important;}.ctf-feed-3 .ctf-twitterlink{font-size:9px!important;}.ctf-feed-3.ctf-regular-style .ctf-item, .ctf-feed-3 .ctf-header{border-bottom:1px solid #DDD!important;}</style><script id="patreon-wordpress-js-js" src="https://www.fightful.com/wp-content/plugins/patreon-connect/assets/js/app.js?ver=ed159972a26e9ed658c048efba97ab9a"></script>
-<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202701011150"></script>
+<script id="datepicker-script-auto-js" src="https://www.fightful.com/wp-content/plugins/wp-datepicker/js/wpdp_auto_script.js?ver=202701010550"></script>
 <script id="tie-scripts-js-extra">
 var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.php","is_side_aside_light":"","is_taqyeem_active":"","is_sticky_video":"","mobile_menu_top":"","mobile_menu_active":"area_1","mobile_menu_parent":"","lightbox_all":"true","lightbox_gallery":"true","lightbox_skin":"dark","lightbox_thumb":"horizontal","lightbox_arrows":"true","is_singular":"1","autoload_posts":"","reading_indicator":"true","lazyload":"","select_share":"true","select_share_twitter":"true","select_share_facebook":"true","select_share_linkedin":"","select_share_email":"","facebook_app_id":"5303202981","twitter_username":"","responsive_tables":"true","ad_blocker_detector":"","sticky_behavior":"default","sticky_desktop":"true","sticky_mobile":"true","sticky_mobile_behavior":"default","ajax_loader":"\u003Cdiv class=\"loader-overlay\"\u003E\n\t\t\t\t\u003Cdiv class=\"spinner\"\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce1\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce2\"\u003E\u003C/div\u003E\n\t\t\t\t\t\u003Cdiv class=\"bounce3\"\u003E \u003C/div\u003E\n\t\t\t\t\u003C/div\u003E\n\t\t\t\u003C/div\u003E","type_to_search":"","lang_no_results":"Nothing Found","sticky_share_mobile":"true","sticky_share_post":"","sticky_share_post_menu":""};
 //# sourceURL=tie-scripts-js-extra
@@ -1527,7 +1527,7 @@ var tie = {"is_rtl":"","ajaxurl":"https://www.fightful.com/wp-admin/admin-ajax.p
 <script id="tie-js-desktop-js" src="https://www.fightful.com/wp-content/themes/jannah/assets/js/desktop.min.js?ver=7.3.0"></script>
 <script id="twitter-widgets-single-js" src="https://platform.twitter.com/widgets.js"></script>
 <script id="ctf_scripts-js-extra">
-var ctfOptions = {"ajax_url":"https://www.fightful.com/wp-admin/admin-ajax.php","nonce":"faa45d0941","font_method":"svg","placeholder":"https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/img/placeholder.png","resized_url":"https://www.fightful.com/wp-content/uploads/sb-twitter-feed-images/"};
+var ctfOptions = {"ajax_url":"https://www.fightful.com/wp-admin/admin-ajax.php","nonce":"7f8b28c1bc","font_method":"svg","placeholder":"https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/img/placeholder.png","resized_url":"https://www.fightful.com/wp-content/uploads/sb-twitter-feed-images/"};
 //# sourceURL=ctf_scripts-js-extra
 </script>
 <script id="ctf_scripts-js" src="https://www.fightful.com/wp-content/plugins/custom-twitter-feeds-pro/js/ctf-scripts.min.js?ver=2.5.0"></script>
@@ -1566,5 +1566,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 Lazy Loading
 
-Served from: www.fightful.com @ 2027-01-01 06:50:44 by W3 Total Cache
+Served from: www.fightful.com @ 2027-01-01 12:50:46 by W3 Total Cache
 -->
