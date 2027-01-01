@@ -1,0 +1,14 @@
+{
+  "file": "20270101055217-13-t8.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T05:53:06+00:00",
+  "response": [
+    {
+      "id": 16036,
+      "count": 12,
+      "name": "Saito Brothers"
+    }
+  ]
+}

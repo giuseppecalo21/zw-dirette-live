@@ -1,0 +1,14 @@
+{
+  "file": "20270101055217-08-t3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T05:53:01+00:00",
+  "response": [
+    {
+      "id": 12448,
+      "count": 12,
+      "name": "YUMA AOYAGI"
+    }
+  ]
+}
