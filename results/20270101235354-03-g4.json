@@ -1,0 +1,44 @@
+{
+  "file": "20270101235354-03-g4.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T23:54:12+00:00",
+  "response": [
+    {
+      "date": "2026-12-17T17:00:00",
+      "link": "https://zonawrestling.net/the-ajpw-odyssey-14/",
+      "title": {
+        "rendered": "The AJPW Odyssey #14"
+      }
+    },
+    {
+      "date": "2022-04-12T00:56:09",
+      "link": "https://zonawrestling.net/terribile-infortunio-per-shinjiro-otani-si-teme-la-paralisi/",
+      "title": {
+        "rendered": "Terribile infortunio per Shinjiro Otani, si teme la paralisi"
+      }
+    },
+    {
+      "date": "2021-05-03T22:01:55",
+      "link": "https://zonawrestling.net/risultati-ajpw-champion-carnival-2021-03-05-2021-day-10/",
+      "title": {
+        "rendered": "RISULTATI: AJPW &#8220;Champion Carnival 2021&#8221; 03.05.2021 (Day #10)"
+      }
+    },
+    {
+      "date": "2021-04-30T20:52:32",
+      "link": "https://zonawrestling.net/risultati-ajpw-champion-carnival-2021-29-04-2021-day-9/",
+      "title": {
+        "rendered": "RISULTATI: AJPW &#8220;Champion Carnival 2021&#8221; 29.04.2021 (Day #9)"
+      }
+    },
+    {
+      "date": "2021-04-28T22:20:19",
+      "link": "https://zonawrestling.net/risultati-ajpw-champion-carnival-2021-28-04-2021-day-8/",
+      "title": {
+        "rendered": "RISULTATI: AJPW &#8220;Champion Carnival 2021&#8221; 28.04.2021 (Day #8)"
+      }
+    }
+  ]
+}

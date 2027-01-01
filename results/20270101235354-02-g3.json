@@ -1,0 +1,44 @@
+{
+  "file": "20270101235354-02-g3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T23:54:09+00:00",
+  "response": [
+    {
+      "date": "2027-01-01T00:57:51",
+      "link": "https://zonawrestling.net/risultati-noah-the-new-year-2026/",
+      "title": {
+        "rendered": "RISULTATI: NOAH The New Year 2026"
+      }
+    },
+    {
+      "date": "2026-12-31T13:35:35",
+      "link": "https://zonawrestling.net/noah-tetsuya-naito-perde-il-ghc-world-championship/",
+      "title": {
+        "rendered": "NOAH: Tetsuya Naito perde il GHC world championship"
+      }
+    },
+    {
+      "date": "2026-12-30T08:00:00",
+      "link": "https://zonawrestling.net/preview-wrestle-kingdom-21-il-giappone-rivuole-il-suo-wrestling/",
+      "title": {
+        "rendered": "Preview Wrestle Kingdom 21 – Il Giappone rivuole il suo wrestling"
+      }
+    },
+    {
+      "date": "2026-12-20T18:59:06",
+      "link": "https://zonawrestling.net/risultati-noah-lethal-odyssey-20-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: NOAH Lethal Odyssey 20.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-07T18:55:06",
+      "link": "https://zonawrestling.net/risultati-noah-legacy-rise-2026/",
+      "title": {
+        "rendered": "RISULTATI: NOAH Legacy Rise 2026"
+      }
+    }
+  ]
+}

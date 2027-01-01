@@ -1,0 +1,58 @@
+{
+  "file": "20270101235354-01-g2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-01T23:54:06+00:00",
+  "response": [
+    {
+      "id": 388711,
+      "date": "2027-01-01T00:57:51",
+      "link": "https://zonawrestling.net/risultati-noah-the-new-year-2026/",
+      "title": {
+        "rendered": "RISULTATI: NOAH The New Year 2026"
+      },
+      "tags": [
+        5775,
+        14130,
+        14840,
+        14491,
+        12051,
+        2746,
+        16850,
+        16922
+      ]
+    },
+    {
+      "id": 388511,
+      "date": "2026-12-29T00:59:33",
+      "link": "https://zonawrestling.net/risultati-sareee-ism-chapter-xiii-2026/",
+      "title": {
+        "rendered": "RISULTATI: Sareee-ISM Chapter XIII 2026"
+      },
+      "tags": [
+        13050,
+        12877,
+        612
+      ]
+    },
+    {
+      "id": 388231,
+      "date": "2026-12-25T06:56:01",
+      "link": "https://zonawrestling.net/risultati-roh-tv-24-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: ROH TV 24.12.2026"
+      },
+      "tags": [
+        7871,
+        12298,
+        14352,
+        742,
+        15485,
+        13086,
+        148,
+        1948
+      ]
+    }
+  ]
+}
