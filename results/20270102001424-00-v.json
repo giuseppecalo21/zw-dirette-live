@@ -1,0 +1,39 @@
+{
+  "file": "20270102001424-00-v.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T00:14:32+00:00",
+  "response": [
+    {
+      "id": 388777,
+      "status": "publish",
+      "author": 1,
+      "featured_media": 388776,
+      "categories": [
+        2,
+        50
+      ]
+    },
+    {
+      "id": 388775,
+      "status": "publish",
+      "author": 1,
+      "featured_media": 388774,
+      "categories": [
+        52,
+        2
+      ]
+    },
+    {
+      "id": 388773,
+      "status": "publish",
+      "author": 1,
+      "featured_media": 388772,
+      "categories": [
+        15876,
+        2
+      ]
+    }
+  ]
+}
