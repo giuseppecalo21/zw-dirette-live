@@ -1,16 +1,15 @@
 # Risultati automatici – ultimo giro
 
-Ora: 02/01/2027 07:05 (ora italiana). Canale: Make (scenario 9888949, funzionante). Letture tramite GitHub.
+Ora: 02/01/2027 12:50 (ora italiana). Canale: nessuna pubblicazione in questo giro (Make non chiamato). Letture tramite GitHub.
 
 ## Pubblicati
-- WWE SmackDown 01.01.2027: https://zonawrestling.net/risultati-wwe-smackdown-01-01-2027/ (ID 388781, immagine 388782, categorie 2+53, autore 1). Match Fightful 7, seconda fonte Wrestleview 7, terza fonte Wrestling Inc (spoiler report) per il main event; righe elenco 7.
-  Nota: Cody Rhodes vs Baron Corbin = no contest per Fightful e Wrestling Inc, vittoria per squalifica di Rhodes per Wrestleview: seguito 2 su 3 (no contest). La diretta live sul sito (basata su Wrestleview) potrebbe riportare la squalifica.
-  Componenti Bakusai (Shinsuke Nakamura e Kyoki), War Raiders, Street Profits e Fatal Influence presi da Wrestleview.
-- AEW Dynamite New Year's Smash 01.01.2027: https://zonawrestling.net/risultati-aew-dynamite-new-years-smash-01-01-2027/ (ID 388784, immagine 388785, categorie 2+10805, autore 1). Match Fightful 5, seconda fonte Wrestleview 5, righe 5. Nessun blocco unico con Collision.
+- Nessuno.
 
 ## Non pubblicati
+- WWE House Show St. Paul (Grand Casino Arena) 01.01.2027 (Fightful, pubblicato 02/01 06:07 UTC): DA VERIFICARE: WWE House Show St. Paul 01.01.2027, The Bloodline vs. 946 (otto uomini), vittoria della Bloodline per squalifica (interferenza di Royce Keys) senza conferma ufficiale né Cagematch. Show completo: 7 match in Fightful, 7 nei due resoconti di prowrestling.net (Chris Ketchmark e "Tom from St. Paul"), tutti concordi su vincitori e squalifica. Il sito WWE non riporta i live event; Cagematch non trovato per questa data. Da riprovare al prossimo giro (se ancora senza conferma, al secondo giro si pubblica seguendo le fonti concordi).
+  Fonti: https://prowrestling.net/site/2027/01/01/wwe-in-st-paul-results-1-1-cody-rhodes-vs-baron-corbin-in-a-street-fight-ken-patera-honored-chad-gable-vs-ethan-page-for-the-ic-title-the-bloodline-vs-the-946-gunther-vs-kevin-owens/ e il "second report" dello stesso sito.
 - Wrestling Open The Last Stand 31.12: DA VERIFICARE (già segnalato): Discovery Gauntlet Stan Michael vs. Kwesi Asante, manca ancora il vincitore in Fightful.
-- Già pubblicati: ROH TV 31.12, NOAH The New Year, Shinjiro Otani 35th Anniversary, Ice Ribbon, AJPW, NOAH 31.12, WWE Holiday Live Tour (Columbus, Pittsburgh, Nashville, Detroit). NJPW Radio Crazy fuori finestra. GLEAT 30.12 escluso (richiesta di Giuseppe).
+- Già pubblicati: WWE SmackDown 01.01, AEW Dynamite New Year's Smash 01.01, ROH TV 31.12, NOAH The New Year, Shinjiro Otani 35th Anniversary, Ice Ribbon, AJPW, NOAH 31.12, WWE Holiday Live Tour (Columbus, Pittsburgh, Nashville). NJPW Radio Crazy fuori finestra. GLEAT 30.12 escluso (richiesta di Giuseppe).
 
 ## Errori
-- Nessuno. (Letture lanciate in parallelo si sono sovrapposte sul git locale: rilanciate in sequenza.)
+- Nessuno.
