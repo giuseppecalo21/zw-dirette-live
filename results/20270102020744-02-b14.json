@@ -1,0 +1,12 @@
+{
+  "file": "20270102020744-02-b14.json",
+  "action": "add_update",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2027-01-02T02:07:55+00:00",
+  "response": {
+    "created": true,
+    "id": 576,
+    "url": "https://zonawrestling.net/diretta-live-wwe-smackdown-del-01-01-2027/#update-576"
+  }
+}
