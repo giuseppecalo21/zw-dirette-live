@@ -1,0 +1,32 @@
+{
+  "file": "20270102001233-00-risultato-2.json",
+  "action": "create_post_image",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2027-01-02T00:13:14+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 388774,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2027/01/02/risultati-shinjiro-otani-35th-anniversary-show-2027.jpg"
+    },
+    "post": {
+      "id": 388775,
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-shinjiro-otani-35th-anniversary-show-2027/",
+      "slug": "risultati-shinjiro-otani-35th-anniversary-show-2027",
+      "date": "2027-01-02T01:12:59",
+      "featured_media": 388774,
+      "categories": [
+        52,
+        2
+      ],
+      "tags": [
+        1289,
+        12877,
+        1522
+      ],
+      "title": "RISULTATI: Shinjiro Otani 35th Anniversary Show 2027"
+    }
+  }
+}
