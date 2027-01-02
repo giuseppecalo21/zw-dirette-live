@@ -1,0 +1,44 @@
+{
+  "file": "20270102055449-00-b1.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:54:59+00:00",
+  "response": [
+    {
+      "date": "2027-01-01T22:11:30",
+      "link": "https://zonawrestling.net/montez-ford-il-2026-e-stato-forse-lanno-piu-bello-della-mia-vita/",
+      "title": {
+        "rendered": "Montez Ford: &#8220;Il 2026 è stato forse l&#8217;anno più bello della mia vita&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-26T12:14:28",
+      "link": "https://zonawrestling.net/smackdown-25-12-2026-il-colpo-di-grazia-di-babbo-natale/",
+      "title": {
+        "rendered": "SmackDown 25.12.2026 Il colpo di grazia di Babbo Natale"
+      }
+    },
+    {
+      "date": "2026-12-26T10:24:00",
+      "link": "https://zonawrestling.net/wwe-hornswoggle-torna-a-smackdown-e-aiuta-danhausen-a-battere-ricky-saints/",
+      "title": {
+        "rendered": "WWE: Hornswoggle torna a SmackDown e aiuta Danhausen a battere Ricky Saints"
+      }
+    },
+    {
+      "date": "2026-12-24T21:00:00",
+      "link": "https://zonawrestling.net/risultati-wwe-main-event-23-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Main Event 23.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-22T08:29:35",
+      "link": "https://zonawrestling.net/wwe-tutti-gli-spoiler-della-puntata-di-smackdown-del-25-dicembre-2026/",
+      "title": {
+        "rendered": "WWE: Tutti gli spoiler della puntata di SmackDown del 25 dicembre 2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "file": "20270102055449-01-b2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:55:00+00:00",
+  "response": [
+    {
+      "title": {
+        "rendered": "WWE: Importante spoiler dalle registrazioni di SmackDown"
+      },
+      "content": {
+        "rendered": "<p class=\"wp-block-paragraph\">Secondo la scaletta interna della registrazione di <strong>SmackDown</strong> riportata da <strong>411mania</strong> su indicazione di <strong>Fightful Select</strong>, nella puntata del 1° gennaio 2027 <strong>Charlotte Flair</strong> batte <strong>Jacy Jayne</strong> e vince il titolo degli Stati Uniti femminile. La puntata è stata registrata lunedì 28 dicembre alla <strong>Benchmark International Arena</strong> di Tampa, subito dopo <strong>Raw</strong>, e andrà in onda venerdì 1° gennaio.</p>\n\n<p class=\"wp-block-paragraph\">La sfida nasce dall&#8217;accordo trovato nel backstage della puntata del 25 dicembre: <a href=\"https://zonawrestling.net/wwe-charlotte-flair-espulsa-dal-bordo-ring-tatum-paxley-batte-nia-jax-e-ora-ce-jacy-jayne/\">Charlotte Flair ha chiesto a Jacy Jayne di mettere in palio il titolo degli Stati Uniti e Jayne ha accettato, a condizione che in cambio le Fatal Influence ottenessero un match per i titoli di coppia</a>. <strong>Jacy Jayne</strong> era campionessa dal 14 agosto e il 26 dicembre aveva raggiunto 134 giorni di regno, il più lungo nella breve storia della cintura, superando <strong>Giulia</strong>. Per Charlotte Flair, già campionessa di coppia con <strong>Tatum Paxley</strong>, sarebbe il primo regno con questa cintura, da doppia campionessa.</p>\n\n<p class=\"wp-block-paragraph\">La stessa scaletta fissa già il passo successivo: <a href=\"https://zonawrestling.net/wwe-tutti-gli-spoiler-della-puntata-di-smackdown-del-25-dicembre-2026/\">nella puntata dell&#8217;8 gennaio Charlotte Flair e Tatum Paxley difenderanno i titoli di coppia femminili contro le Fatal Influence</a>, come previsto dall&#8217;accordo di Natale.</p>",
+        "protected": false
+      }
+    }
+  ]
+}

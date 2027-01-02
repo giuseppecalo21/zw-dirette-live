@@ -1,0 +1,44 @@
+{
+  "file": "20270102055449-02-b3.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:55:01+00:00",
+  "response": [
+    {
+      "date": "2026-12-31T01:01:36",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-nashville-29-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Nashville 29.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-29T01:01:56",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-hampton-27-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Hampton 27.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-26T06:55:53",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-25-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 25.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-19T06:56:50",
+      "link": "https://zonawrestling.net/risultati-wwe-smackdown-18-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE SmackDown 18.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-16T00:55:45",
+      "link": "https://zonawrestling.net/risultati-wwe-live-event-brisbane-15-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Live Event Brisbane 15.12.2026"
+      }
+    }
+  ]
+}
