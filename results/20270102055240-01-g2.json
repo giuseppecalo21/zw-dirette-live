@@ -1,0 +1,31 @@
+{
+  "file": "20270102055240-01-g2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:52:52+00:00",
+  "response": [
+    {
+      "date": "2027-01-02T01:53:00",
+      "link": "https://zonawrestling.net/diretta-live-wwe-smackdown-del-01-01-2027/",
+      "title": {
+        "rendered": "DIRETTA LIVE: WWE SmackDown del 01.01.2027"
+      },
+      "content": {
+        "rendered": "<p>Benvenuti alla diretta testuale della prima puntata del 2027 di SmackDown, in onda dalla Benchmark International Arena di Tampa, in Florida.</p>\n<p>Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>\n",
+        "protected": false
+      }
+    },
+    {
+      "date": "2026-12-26T01:48:16",
+      "link": "https://zonawrestling.net/diretta-live-wwe-smackdown-del-25-12-2026/",
+      "title": {
+        "rendered": "DIRETTA LIVE: WWE SmackDown del 25.12.2026"
+      },
+      "content": {
+        "rendered": "<p>Benvenuti alla diretta testuale della puntata natalizia di SmackDown, in onda dalla Capital One Arena di Washington. Di seguito la cronaca della serata, aggiornata segmento per segmento.</p>\n",
+        "protected": false
+      }
+    }
+  ]
+}
