@@ -1,0 +1,14 @@
+{
+  "file": "20270102055357-12-t13.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:54:13+00:00",
+  "response": [
+    {
+      "id": 13171,
+      "count": 95,
+      "name": "konosuke takeshita"
+    }
+  ]
+}

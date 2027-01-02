@@ -1,0 +1,19 @@
+{
+  "file": "20270102055357-01-t2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:54:05+00:00",
+  "response": [
+    {
+      "id": 3456,
+      "count": 716,
+      "name": "Charlotte Flair"
+    },
+    {
+      "id": 5626,
+      "count": 1,
+      "name": "Charlotte Flair hot"
+    }
+  ]
+}

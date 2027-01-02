@@ -1,0 +1,19 @@
+{
+  "file": "20270102055357-04-t5.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:54:07+00:00",
+  "response": [
+    {
+      "id": 1887,
+      "count": 286,
+      "name": "Baron Corbin"
+    },
+    {
+      "id": 5211,
+      "count": 1,
+      "name": "Baron Corbin vs Tommy Dreamer"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "20270102055357-19-t20.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:54:22+00:00",
+  "response": [
+    {
+      "date": "2027-01-01T09:31:56",
+      "link": "https://zonawrestling.net/video-aew-halftime-havoc-stadium-stampede-sul-campo-dellonion-holiday-bowl/",
+      "title": {
+        "rendered": "VIDEO: AEW Halftime Havoc, Stadium Stampede sul campo dell&#8217;Onion Holiday Bowl"
+      }
+    },
+    {
+      "date": "2026-12-29T23:20:33",
+      "link": "https://zonawrestling.net/wwe-perche-saltato-liv-morgan-bayley-madison-square-garden/",
+      "title": {
+        "rendered": "WWE: Ecco perché è saltato Liv Morgan contro Bayley al Madison Square Garden"
+      }
+    },
+    {
+      "date": "2026-12-27T07:00:56",
+      "link": "https://zonawrestling.net/risultati-aew-collision-holiday-bash-26-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Collision Holiday Bash 26.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-24T18:15:26",
+      "link": "https://zonawrestling.net/stardom-marina-shafir-sfida-syuri-per-il-titolo-iwgp/",
+      "title": {
+        "rendered": "STARDOM: Marina Shafir sfida Syuri per il titolo IWGP"
+      }
+    },
+    {
+      "date": "2026-12-24T11:46:56",
+      "link": "https://zonawrestling.net/gcw-wardlow-debutta-a-bloodsport-reborn/",
+      "title": {
+        "rendered": "GCW: Wardlow debutta a Bloodsport Reborn"
+      }
+    }
+  ]
+}

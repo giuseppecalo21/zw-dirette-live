@@ -1,0 +1,44 @@
+{
+  "file": "20270102055357-20-t21.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:54:24+00:00",
+  "response": [
+    {
+      "date": "2027-01-01T01:01:27",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-columbus-30-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Columbus 30.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-31T01:01:36",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-nashville-29-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Nashville 29.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-29T08:26:57",
+      "link": "https://zonawrestling.net/wwe-importante-spoiler-dalle-registrazioni-di-smackdown/",
+      "title": {
+        "rendered": "WWE: Importante spoiler dalle registrazioni di SmackDown"
+      }
+    },
+    {
+      "date": "2026-12-29T01:01:56",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-hampton-27-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Hampton 27.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-26T10:40:00",
+      "link": "https://zonawrestling.net/wwe-charlotte-flair-espulsa-dal-bordo-ring-tatum-paxley-batte-nia-jax-e-ora-ce-jacy-jayne/",
+      "title": {
+        "rendered": "WWE: Charlotte Flair espulsa dal bordo ring, Tatum Paxley batte Nia Jax. E ora c&#8217;è Jacy Jayne"
+      }
+    }
+  ]
+}

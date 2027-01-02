@@ -1,0 +1,44 @@
+{
+  "file": "20270102055357-22-t23.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:54:29+00:00",
+  "response": [
+    {
+      "date": "2026-12-30T17:33:06",
+      "link": "https://zonawrestling.net/stardom-jamie-hayter-sostituisce-marina-shafir-contro-syuri/",
+      "title": {
+        "rendered": "STARDOM: Jamie Hayter sostituisce Marina Shafir contro Syuri"
+      }
+    },
+    {
+      "date": "2026-12-28T08:00:00",
+      "link": "https://zonawrestling.net/aew-le-5-previsioni-per-il-2027/",
+      "title": {
+        "rendered": "AEW: le 5 previsioni per il 2027 "
+      }
+    },
+    {
+      "date": "2026-12-27T07:00:56",
+      "link": "https://zonawrestling.net/risultati-aew-collision-holiday-bash-26-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: AEW Collision Holiday Bash 26.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-24T18:15:26",
+      "link": "https://zonawrestling.net/stardom-marina-shafir-sfida-syuri-per-il-titolo-iwgp/",
+      "title": {
+        "rendered": "STARDOM: Marina Shafir sfida Syuri per il titolo IWGP"
+      }
+    },
+    {
+      "date": "2026-12-21T22:30:00",
+      "link": "https://zonawrestling.net/risultati-gcw-for-all-the-dogs-2026/",
+      "title": {
+        "rendered": "RISULTATI: GCW For All The Dogs 2026"
+      }
+    }
+  ]
+}

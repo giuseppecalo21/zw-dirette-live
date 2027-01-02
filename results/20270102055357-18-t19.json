@@ -1,0 +1,44 @@
+{
+  "file": "20270102055357-18-t19.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T05:54:19+00:00",
+  "response": [
+    {
+      "date": "2026-12-31T11:32:22",
+      "link": "https://zonawrestling.net/occasione-sprecata-con-i-946-arriva-la-dura-critica-di-vince-russo-avrebbero-dovuto-distruggere-il-natale-della-wwe/",
+      "title": {
+        "rendered": "Occasione sprecata con i 946? Arriva la dura critica di Vince Russo: &#8220;Avrebbero dovuto distruggere il Natale della WWE&#8221;"
+      }
+    },
+    {
+      "date": "2026-12-31T01:01:36",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-nashville-29-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Nashville 29.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-29T01:01:56",
+      "link": "https://zonawrestling.net/risultati-wwe-holiday-live-tour-hampton-27-12-2026/",
+      "title": {
+        "rendered": "RISULTATI: WWE Holiday Live Tour Hampton 27.12.2026"
+      }
+    },
+    {
+      "date": "2026-12-27T08:42:42",
+      "link": "https://zonawrestling.net/wwe-ultimo-match-rey-mysterio-madison-square-garden/",
+      "title": {
+        "rendered": "WWE: Ecco come è andato l&#8217;ultimo match di Rey Mysterio nell&#8217;iconica Madison Square Garden"
+      }
+    },
+    {
+      "date": "2026-12-26T10:24:00",
+      "link": "https://zonawrestling.net/wwe-hornswoggle-torna-a-smackdown-e-aiuta-danhausen-a-battere-ricky-saints/",
+      "title": {
+        "rendered": "WWE: Hornswoggle torna a SmackDown e aiuta Danhausen a battere Ricky Saints"
+      }
+    }
+  ]
+}
