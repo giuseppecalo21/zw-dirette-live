@@ -1,13 +1,16 @@
 # Risultati automatici – ultimo giro
 
-Ora: 01/01/2027 18:50 (ora italiana). Canale: nessuna pubblicazione (Make non chiamato). Letture tramite GitHub.
+Ora: 02/01/2027 01:15 (ora italiana). Canale: GitHub (create_post_image). Make non chiamato. Letture tramite GitHub.
 
-## Candidati (ultime 48 ore)
-- NOAH The New Year 01.01.2027 (Korakuen Hall): ANCORA IN ATTESA. Articolo Fightful pubblicato alle 14:53 UTC, ora d'inizio non indicata → regola delle 4 ore dalla pubblicazione non ancora rispettata (ok dalle 18:53 UTC). Elenco completo (8 match, tutti con esito). Da pubblicare al prossimo giro come "RISULTATI: NOAH The New Year 2027" (il 388711 è lo show del 31.12).
-- Shinjiro Otani 35th Anniversary Show 01.01.2027 (Korakuen Hall): ANCORA IN ATTESA. Pubblicato alle 15:23 UTC, inizio non indicato → ok dalle 19:23 UTC. 7 match (dark match compreso, un pareggio per limite di tempo), tutti con esito. Categoria prevista: Altro 52.
-- AJPW New Year's Eve 31.12 (388721), Ice Ribbon RibbonMania 31.12 (388724), NOAH 31.12 (388711), WWE Holiday Live Tour Columbus/Pittsburgh 30.12 (388717, 388714), Nashville/Detroit 29.12, CMLL Martes 29.12, NXT 29.12: già pubblicati.
-- New Wave 28.12, Wrestling Open RI 28.12, NJPW Radio Crazy 26.12: fuori finestra o già gestiti.
-- GLEAT 30.12: rimosso su richiesta di Giuseppe (bozza ID 388668), non ripubblicato.
+## Pubblicati
+- NOAH The New Year 01.01.2027 (Korakuen Hall): https://zonawrestling.net/risultati-noah-the-new-year-2027/ (ID 388773, immagine ok). Match Fightful 8, seconda fonte non richiesta, righe elenco 8.
+- Shinjiro Otani 35th Anniversary Show 01.01.2027: https://zonawrestling.net/risultati-shinjiro-otani-35th-anniversary-show-2027/ (ID 388775, immagine ok, categoria Altro). Match Fightful 7 (dark match compreso, un pareggio per limite di tempo), seconda fonte non richiesta, righe 7.
+- ROH TV 31.12.2026: https://zonawrestling.net/risultati-roh-tv-31-12-2026/ (ID 388777, immagine ok). Match Fightful 9, seconda fonte non trovata (ricerca senza risultati utili), righe 9. Nota: Fightful scrive "Lee Moriarty (c) vs. Oro Annan to retain the title", interpretato come vittoria di Moriarty. Grafia "Cappuccino Jones" (Fightful: "Cappucino").
+
+## Non pubblicati
+- AEW Dynamite New Year's Smash 01.01.2027: ANCORA IN CORSO/APPENA CONCLUSO. article:modified_time 23:43 UTC (meno di 90 minuti) e seconda fonte obbligatoria. Da fare al prossimo giro (5 match in Fightful; serve la seconda fonte).
+- Wrestling Open The Last Stand 31.12 (Worcester, IWTV): DA VERIFICARE: Wrestling Open The Last Stand 31.12, Discovery Gauntlet Stan Michael vs. Kwesi Asante, manca il vincitore (nessuna seconda fonte trovata). Riprovare al prossimo giro.
+- Già pubblicati o fuori finestra: Ice Ribbon, AJPW, NOAH 31.12, WWE Holiday Live Tour (Columbus, Pittsburgh, Nashville, Detroit), CMLL 29.12, NJPW Radio Crazy. GLEAT 30.12 escluso (richiesta di Giuseppe).
 
 ## Errori
-- Nessuno.
+- Un run di GitHub Actions è fallito in "Salva gli esiti" (conflitto con la diretta di Dynamite in corso); le letture sono state rilanciate con successo. Il rerun manuale ha rieseguito anche un set_status della diretta (operazione idempotente).
