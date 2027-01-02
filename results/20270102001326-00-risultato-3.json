@@ -1,0 +1,34 @@
+{
+  "file": "20270102001326-00-risultato-3.json",
+  "action": "create_post_image",
+  "http_status": 201,
+  "ok": true,
+  "processed_at": "2027-01-02T00:14:14+00:00",
+  "response": {
+    "image": {
+      "ok": true,
+      "media_id": 388776,
+      "source_url": "https://zonawrestling.net/wp-content/uploads/2027/01/02/risultati-roh-tv-31-12-2026.jpeg"
+    },
+    "post": {
+      "id": 388777,
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-roh-tv-31-12-2026/",
+      "slug": "risultati-roh-tv-31-12-2026",
+      "date": "2027-01-02T01:14:00",
+      "featured_media": 388776,
+      "categories": [
+        2,
+        50
+      ],
+      "tags": [
+        1876,
+        13428,
+        14910,
+        147,
+        148
+      ],
+      "title": "RISULTATI: ROH TV 31.12.2026"
+    }
+  }
+}
