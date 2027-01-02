@@ -1,0 +1,24 @@
+{
+  "file": "20270102060121-00-v2.json",
+  "action": "get",
+  "http_status": 200,
+  "ok": true,
+  "processed_at": "2027-01-02T06:01:32+00:00",
+  "response": [
+    {
+      "id": 388784,
+      "date": "2027-01-02T07:00:07",
+      "status": "publish",
+      "link": "https://zonawrestling.net/risultati-aew-dynamite-new-years-smash-01-01-2027/",
+      "title": {
+        "raw": "RISULTATI: AEW Dynamite New Year's Smash 01.01.2027"
+      },
+      "author": 1,
+      "featured_media": 388785,
+      "categories": [
+        10805,
+        2
+      ]
+    }
+  ]
+}
